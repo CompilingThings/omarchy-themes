@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Petal: the skin of flowers under the microscope: a geranium petal's veins and the cells on its underside in
+# polarised light, a hollyhock petal, one tiny ribwort plantain flower in dark-field light, a lipstick plant flower and
+# the shepherd's purse seed pod a flower leaves behind. A violet-black background, pale pink-white text, the magenta
+# of the geranium's veins as the accent and the window border turning from it into the cyan between its cells.
+
+accent = "#E856B0"
+selection = "#2A1630"
+muted = "#685A72"
+
+background = "#0B080E"
+dark_background = "#07050A"
+darker_background = "#030204"
+lighter_background = "#1C1424"
+
+foreground = "#F2E8F0"
+dark_foreground = "#A898AE"
+light_foreground = "#D8CCDA"
+bright_foreground = "#FFFFFF"
+
+# The focused window: geranium magenta turning to the cyan between its cells
+hyprland_active_border = "rgba(e856b0ff) rgba(58ccd8ff) 45deg"
+hyprland_inactive_border = "rgba(1c1424cc)"
+
+# red: the red of the lipstick plant's petals, wallpaper 06
+red = "#EC5A6E"
+# orange: a soft orange, kept in the same clear range
+orange = "#EC9A5C"
+# yellow: the glow inside the shepherd's purse pod, wallpaper 06
+yellow = "#E8CC64"
+# green: the green of the shepherd's purse pod, wallpaper 06
+green = "#94CC74"
+# cyan: the cyan between the geranium's cells, wallpaper 02
+cyan = "#58CCD8"
+# blue: the blue-violet of the geranium's cells, wallpaper 02
+blue = "#7C94EC"
+# magenta: the magenta of the geranium's veins, wallpaper 01
+magenta = "#E856B0"
+# brown: the tan of the shepherd's purse seeds, wallpaper 06
+brown = "#B88468"
+
+bright_red = "#F6B4BE"
+bright_yellow = "#F4E4B0"
+bright_green = "#CCE6BC"
+bright_cyan = "#B0E8EE"
+bright_blue = "#C4D0F8"
+bright_magenta = "#F4BCE0"

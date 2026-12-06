@@ -436,6 +436,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `1-flakstad-lofoten` (`src/asciiart.py`), so by Johannes Groll (Unsplash), CC0 1.0 (public domain), like that wallpaper.
 
+## Petal
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-geranium-veins.jpg` | MarekMiś | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:P%C5%82atek_bodziszka.jpg) |
+| `02-geranium-cells.jpg` | MarekMiś | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:P%C5%82atek_bodziszka,_epiderma.jpg) |
+| `03-hollyhock.jpg` | Kirill Mikhaylyuk | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:MKA0006.jpg) |
+| `04-plantain.jpg` | Sylwiaxak | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Plantago_lanceolata_-_flower_-_dark_field_microscopic_photo.jpg) |
+| `05-lipstick-plant.jpg` | Gower | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Aeschynanthus_sp._stamen.jpg) |
+| `06-shepherds-purse.jpg` | Sylwiaxak | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Capsella_bursa-pastoris_-_cross-section_through_seed_pods_-_dark_field_microscopic_photo.jpg) |
+
+`screensaver.txt`: text art of `04-plantain` (`src/asciiart.py`), so by Sylwiaxak, CC BY 4.0, like that wallpaper.
+
 ## Pond Drop
 
 | Wallpaper | By | Licence | Source |

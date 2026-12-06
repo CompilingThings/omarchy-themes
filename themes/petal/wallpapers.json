@@ -1,0 +1,114 @@
+{
+ "accent": "#E0489C",
+ "wallpapers": [
+  {
+   "file": "01-geranium-veins",
+   "by": "MarekMiś",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/P%C5%82atek_bodziszka.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P%C5%82atek_bodziszka.jpg",
+   "title": "GERANIUM PETAL",
+   "line1": "A tiny piece of a geranium petal, three veins running through its cells, in polarised light, at 25x.",
+   "line2": "3 June 2019  ·  Photo: MarekMiś  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "02-geranium-cells",
+   "by": "MarekMiś",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/P%C5%82atek_bodziszka%2C_epiderma.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:P%C5%82atek_bodziszka,_epiderma.jpg",
+   "title": "GERANIUM PETAL CELLS",
+   "line1": "The cells on the underside of a geranium petal, in polarised light, at 400x.",
+   "line2": "4 June 2019  ·  Photo: MarekMiś  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "03-hollyhock",
+   "by": "Kirill Mikhaylyuk",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/MKA0006.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MKA0006.jpg",
+   "title": "HOLLYHOCK PETAL",
+   "line1": "The surface of a pink hollyhock petal, in reflected light.",
+   "line2": "21 October 2020  ·  Photo: Kirill Mikhaylyuk  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "04-plantain",
+   "by": "Sylwiaxak",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Plantago_lanceolata_-_flower_-_dark_field_microscopic_photo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Plantago_lanceolata_-_flower_-_dark_field_microscopic_photo.jpg",
+   "title": "RIBWORT PLANTAIN",
+   "line1": "One flower of ribwort plantain, about 4 mm long, in dark-field light.",
+   "line2": "17 August 2021  ·  Photo: Sylwiaxak  ·  CC BY 4.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.94,
+    "x": 0.42,
+    "y": 0.5
+   }
+  },
+  {
+   "file": "05-lipstick-plant",
+   "by": "Gower",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Aeschynanthus_sp._stamen.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aeschynanthus_sp._stamen.jpg",
+   "title": "LIPSTICK PLANT",
+   "line1": "A lipstick plant flower, its stamens peeking out of the red petals.",
+   "line2": "6 March 2023  ·  Photo: Gower  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "06-shepherds-purse",
+   "by": "Sylwiaxak",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Capsella_bursa-pastoris_-_cross-section_through_seed_pods_-_dark_field_microscopic_photo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Capsella_bursa-pastoris_-_cross-section_through_seed_pods_-_dark_field_microscopic_photo.jpg",
+   "title": "SHEPHERD'S PURSE",
+   "line1": "A shepherd's purse seed pod cut through, its seeds lined up inside, in dark-field light.",
+   "line2": "17 August 2021  ·  Photo: Sylwiaxak  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.48,
+    1
+   ]
+  }
+ ],
+ "screensaver": {
+  "from": "04-plantain",
+  "args": [
+   "--box",
+   "0.18,0.03,0.66,0.97",
+   "--hide",
+   "0.6,0.86,1,1",
+   "--detail",
+   "1",
+   "--mean",
+   "0.4",
+   "--edges",
+   "0.3",
+   "--color",
+   "theme"
+  ]
+ }
+}

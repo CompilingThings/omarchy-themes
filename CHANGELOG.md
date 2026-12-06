@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Petal: six flower close-ups under the microscope from Wikimedia Commons (a geranium petal's veins and its cells in
+  polarised light, a hollyhock petal, a ribwort plantain flower, a lipstick plant flower, a shepherd's purse seed pod);
+  geranium magenta and cell cyan, with its own screensaver
 - Stamen: six flowers' stamens and pistils under the microscope from Wikimedia Commons (a sunflower floret's curled
   stigma, columbine, black chokeberry, hawthorn, a yellow daylily anther shedding pollen, a cherry blossom anther);
   sunflower gold and hawthorn pink, with its own screensaver
