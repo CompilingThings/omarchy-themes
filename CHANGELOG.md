@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Stamen: six flowers' stamens and pistils under the microscope from Wikimedia Commons (a sunflower floret's curled
+  stigma, columbine, black chokeberry, hawthorn, a yellow daylily anther shedding pollen, a cherry blossom anther);
+  sunflower gold and hawthorn pink, with its own screensaver
 - Household: six things from around the house under the microscope from Wikimedia Commons (the back of a pair of
   jeans, a face mask's outer layer in polarised light, nylon stockings, grains of building sand, ibuprofen and caffeine
   crystals); denim indigo and mask gold, with its own screensaver

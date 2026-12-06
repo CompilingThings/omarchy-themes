@@ -2589,6 +2589,60 @@ SPDX-FileCopyrightText = "Brandon Antonio Segura Torres & Priscilla Vieto Bonill
 SPDX-License-Identifier = "CC-BY-SA-4.0"
 
 [[annotations]]
+path = "themes/stamen/backgrounds/01-sunflower.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/stamen/backgrounds/02-columbine.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Alexander Klepnev"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/stamen/backgrounds/03-aronia.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Alexander Klepnev"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/stamen/backgrounds/04-hawthorn.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Alexander Klepnev"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/stamen/backgrounds/05-daylily.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Alexander Klepnev"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/stamen/backgrounds/06-cherry.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Kirill Mikhaylyuk"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["themes/stamen/screensaver.txt", "docs/images/screensavers/stamen.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/stamen/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "docs/images/stamen.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
 path = "themes/stardust/backgrounds/1-helix-nebula.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "NASA, ESA, CSA, STScI, A. Pagan (STScI)"

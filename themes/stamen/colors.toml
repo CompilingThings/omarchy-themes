@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Stamen: the parts of flowers that make and catch pollen, under the microscope: a sunflower floret's curled stigma,
+# the pistil and stamens of columbine, black chokeberry and hawthorn, a yellow daylily anther shedding pollen and a
+# cherry blossom anther. A warm near-black background, cream text, the gold of the sunflower's pollen as the accent
+# and the window border turning from it into the pink of the hawthorn anther.
+
+accent = "#F0B428"
+selection = "#2A2010"
+muted = "#6A6050"
+
+background = "#0A0906"
+dark_background = "#060504"
+darker_background = "#020202"
+lighter_background = "#1C1810"
+
+foreground = "#F2ECDC"
+dark_foreground = "#A89C84"
+light_foreground = "#D8D0BC"
+bright_foreground = "#FFFFFF"
+
+# The focused window: sunflower gold turning to the pink of the hawthorn anther
+hyprland_active_border = "rgba(f0b428ff) rgba(d068a0ff) 45deg"
+hyprland_inactive_border = "rgba(1c1810cc)"
+
+# red: a soft rose, kept in the same clear range
+red = "#E8707C"
+# orange: the orange pollen of the daylily, wallpaper 05
+orange = "#E89430"
+# yellow: the gold of the sunflower's pollen, wallpaper 01
+yellow = "#F0B428"
+# green: the yellow-green of the hawthorn pistil, wallpaper 04
+green = "#B4C850"
+# cyan: a soft teal, kept in the same clear range
+cyan = "#70C8B4"
+# blue: the lilac of the cherry anther's stalk, wallpaper 06
+blue = "#9CA4E0"
+# magenta: the pink of the hawthorn and chokeberry anthers, wallpapers 03 and 04
+magenta = "#D068A0"
+# brown: the tan of the spent columbine anther, wallpaper 02
+brown = "#B08850"
+
+bright_red = "#F4B8BE"
+bright_yellow = "#F8DC94"
+bright_green = "#DCE6A8"
+bright_cyan = "#B8E4DA"
+bright_blue = "#CCD0F2"
+bright_magenta = "#ECB8D4"

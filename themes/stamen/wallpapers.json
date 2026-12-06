@@ -1,0 +1,121 @@
+{
+ "accent": "#F0B428",
+ "screensaver": {
+  "from": "01-sunflower",
+  "args": [
+   "--box",
+   "0.08,0.0,0.88,0.82",
+   "--detail",
+   "1",
+   "--mean",
+   "0.4",
+   "--edges",
+   "0.3",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "01-sunflower",
+   "by": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Detalle_flor_de_girasol.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Detalle_flor_de_girasol.jpg",
+   "title": "SUNFLOWER",
+   "line1": "The tip of one sunflower floret: the stigma's two arms curl open out of the dark tube of anthers.",
+   "line2": "26 February 2025  ·  Photo: Brandon Antonio Segura Torres & Priscilla Vieto Bonilla  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.42,
+    1
+   ]
+  },
+  {
+   "file": "02-columbine",
+   "by": "Alexander Klepnev",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/%D0%90%D0%BA%D0%B2%D0%B8%D0%BB%D0%B5%D0%B3%D0%B8%D1%8F_%D0%BE%D0%B1%D1%8B%D0%BA%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BA%D0%B2%D0%B8%D0%BB%D0%B5%D0%B3%D0%B8%D1%8F_%D0%BE%D0%B1%D1%8B%D0%BA%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F.jpg",
+   "title": "COLUMBINE",
+   "line1": "The pistil and stamens of a columbine flower, under the microscope.",
+   "line2": "22 June 2021  ·  Photo: Alexander Klepnev  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "03-aronia",
+   "by": "Alexander Klepnev",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/%D0%90%D1%80%D0%BE%D0%BD%D0%B8%D1%8F_%D1%87%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D0%BB%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F.tif",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%80%D0%BE%D0%BD%D0%B8%D1%8F_%D1%87%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D0%BB%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F.tif",
+   "title": "BLACK CHOKEBERRY",
+   "line1": "The sticky tip of a pistil (left) and a stamen dusted with its own pollen (right).",
+   "line2": "22 June 2021  ·  Photo: Alexander Klepnev  ·  CC BY 4.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.94,
+    "x": 0.36,
+    "y": 0.5
+   }
+  },
+  {
+   "file": "04-hawthorn",
+   "by": "Alexander Klepnev",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%91%D0%BE%D1%8F%D1%80%D1%8B%D1%88%D0%BD%D0%B8%D0%BA.tif/lossy-page1-3840px-%D0%91%D0%BE%D1%8F%D1%80%D1%8B%D1%88%D0%BD%D0%B8%D0%BA.tif.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%8F%D1%80%D1%8B%D1%88%D0%BD%D0%B8%D0%BA.tif",
+   "title": "HAWTHORN",
+   "line1": "The tip of a pistil (left) and a stamen split open, its pollen spilling out (right).",
+   "line2": "22 June 2021  ·  Photo: Alexander Klepnev  ·  CC BY 4.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.94,
+    "x": 0.36,
+    "y": 0.5
+   }
+  },
+  {
+   "file": "05-daylily",
+   "by": "Alexander Klepnev",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%D0%A2%D1%8B%D1%87%D0%B8%D0%BD%D0%BA%D0%B0_%D0%BB%D0%B8%D0%BB%D0%B5%D0%B9%D0%BD%D0%B8%D0%BA_%D0%B6%D0%B5%D0%BB%D1%82%D1%8B%D0%B9.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%8B%D1%87%D0%B8%D0%BD%D0%BA%D0%B0_%D0%BB%D0%B8%D0%BB%D0%B5%D0%B9%D0%BD%D0%B8%D0%BA_%D0%B6%D0%B5%D0%BB%D1%82%D1%8B%D0%B9.jpg",
+   "title": "YELLOW DAYLILY",
+   "line1": "A daylily stamen, its anther split open and shedding orange pollen, at 9x.",
+   "line2": "22 June 2021  ·  Photo: Alexander Klepnev  ·  CC BY 4.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.96,
+    "x": 0.42,
+    "y": 0.5
+   }
+  },
+  {
+   "file": "06-cherry",
+   "by": "Kirill Mikhaylyuk",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/MKA0011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MKA0011.jpg",
+   "title": "CHERRY BLOSSOM",
+   "line1": "The anther of a cherry blossom, heavy with yellow pollen, on top of its stalk.",
+   "line2": "16 May 2020  ·  Photo: Kirill Mikhaylyuk  ·  CC BY 4.0",
+   "fit": {
+    "field": "#000000",
+    "box": [
+     0,
+     0.15,
+     1,
+     1
+    ],
+    "h": 0.96,
+    "x": 0.42,
+    "y": 0.5
+   }
+  }
+ ]
+}

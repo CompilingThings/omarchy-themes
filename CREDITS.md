@@ -590,6 +590,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `02-spore-rosettes` (`src/asciiart.py`), so by Aurora Storlazzi, CC BY 4.0, like that wallpaper.
 
+## Stamen
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-sunflower.jpg` | Brandon Antonio Segura Torres & Priscilla Vieto Bonilla | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Detalle_flor_de_girasol.jpg) |
+| `02-columbine.jpg` | Alexander Klepnev | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:%D0%90%D0%BA%D0%B2%D0%B8%D0%BB%D0%B5%D0%B3%D0%B8%D1%8F_%D0%BE%D0%B1%D1%8B%D0%BA%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F.jpg) |
+| `03-aronia.jpg` | Alexander Klepnev | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:%D0%90%D1%80%D0%BE%D0%BD%D0%B8%D1%8F_%D1%87%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D0%BB%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F.tif) |
+| `04-hawthorn.jpg` | Alexander Klepnev | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%8F%D1%80%D1%8B%D1%88%D0%BD%D0%B8%D0%BA.tif) |
+| `05-daylily.jpg` | Alexander Klepnev | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:%D0%A2%D1%8B%D1%87%D0%B8%D0%BD%D0%BA%D0%B0_%D0%BB%D0%B8%D0%BB%D0%B5%D0%B9%D0%BD%D0%B8%D0%BA_%D0%B6%D0%B5%D0%BB%D1%82%D1%8B%D0%B9.jpg) |
+| `06-cherry.jpg` | Kirill Mikhaylyuk | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:MKA0011.jpg) |
+
+`screensaver.txt`: text art of `01-sunflower` (`src/asciiart.py`), so by Brandon Antonio Segura Torres & Priscilla Vieto Bonilla, CC BY-SA 4.0, like that wallpaper.
+
 ## Stardust
 
 | Wallpaper | By | Licence | Source |
