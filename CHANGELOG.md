@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Household: six things from around the house under the microscope from Wikimedia Commons (the back of a pair of
+  jeans, a face mask's outer layer in polarised light, nylon stockings, grains of building sand, ibuprofen and caffeine
+  crystals); denim indigo and mask gold, with its own screensaver
 - Animalcule: six photos of pond life under the microscope from Wikimedia Commons, most in dark-field light (a volvox
   ball carrying its young, the green alga Draparnaldia, bell animalcules, a rotifer colony, a tardigrade, a hydra);
   volvox lime and hydra blue, with its own screensaver

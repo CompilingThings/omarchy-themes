@@ -312,6 +312,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `06-heart-panorama` (`src/asciiart.py`), so by Sergio Bertazzo, CC BY-SA 4.0, like that wallpaper.
 
+## Household
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-denim.jpg` | Alexander Klepnev | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:%D0%94%D0%B6%D0%B8%D0%BD%D1%81%D0%BE%D0%B2%D0%B0%D1%8F_%D1%82%D0%BA%D0%B0%D0%BD%D1%8C_(%D0%B8%D0%B7%D0%BD%D0%B0%D0%BD%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%B0).jpg) |
+| `02-face-mask.jpg` | Alexander Klepnev | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:%D0%92%D0%BD%D0%B5%D1%88%D0%BD%D0%B8%D0%B9_%D1%81%D0%BB%D0%BE%D0%B9_%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%BC%D0%B0%D1%81%D0%BA%D0%B8_(%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F).tif) |
+| `03-stockings.jpg` | Alexander Klepnev | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%80%D0%BD%D1%8B%D0%B5_%D1%87%D1%83%D0%BB%D0%BA%D0%B8.jpg) |
+| `04-sand.jpg` | Alexander Klepnev | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%81%D1%87%D0%B8%D0%BD%D0%BA%D0%B8-1._%D0%96%D0%B5%D0%BB%D1%82%D1%8B%D0%B9_%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%81%D0%BE%D0%BA.jpg) |
+| `05-ibuprofen.jpg` | Janek Lass | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Ibuprofen-crystals-polarized-light-microscopy.jpg) |
+| `06-caffeine.jpg` | Zephyris | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:CaffeineCrystals_Fibrous_10xDarkField.jpg) |
+
+`screensaver.txt`: text art of `03-stockings` (`src/asciiart.py`), so by Alexander Klepnev, CC BY 4.0, like that wallpaper.
+
 ## Inner Space
 
 | Wallpaper | By | Licence | Source |

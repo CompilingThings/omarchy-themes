@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Household: things from around the house under the microscope: the back of a pair of jeans, the outer layer of a
+# face mask in polarised light, black nylon stockings, grains of building sand, ibuprofen crystals in polarised light
+# and caffeine growing as fibres. A cool near-black background, pale blue-white text, the indigo of the denim as the
+# accent and the window border turning from it into the gold of the mask's fibres.
+
+accent = "#6A9CEA"
+selection = "#1A2236"
+muted = "#565E70"
+
+background = "#08090C"
+dark_background = "#050609"
+darker_background = "#020203"
+lighter_background = "#151922"
+
+foreground = "#E6EAF2"
+dark_foreground = "#8E96A8"
+light_foreground = "#C8D0DE"
+bright_foreground = "#FFFFFF"
+
+# The focused window: denim indigo turning to the gold of the mask fibres
+hyprland_active_border = "rgba(6a9ceaff) rgba(e8c858ff) 45deg"
+hyprland_inactive_border = "rgba(151922cc)"
+
+# red: a soft red, kept in the same clear range
+red = "#E87068"
+# orange: the orange of the mask's fibres in polarised light, wallpaper 02
+orange = "#E8A04C"
+# yellow: the gold of the ibuprofen crystals, wallpaper 05
+yellow = "#E8C858"
+# green: a soft green, kept in the same clear range
+green = "#9CCC6C"
+# cyan: the pale blue-green edge of the ibuprofen crystals, wallpaper 05
+cyan = "#60C4D0"
+# blue: the indigo of the denim threads, wallpaper 01
+blue = "#6A9CEA"
+# magenta: the violet of the mask fibres where they cross, wallpaper 02
+magenta = "#C488DC"
+# brown: the tan of the sand grains, wallpaper 04
+brown = "#C09060"
+
+bright_red = "#F4B8B2"
+bright_yellow = "#F4E4B0"
+bright_green = "#CCE6B4"
+bright_cyan = "#B0E4EA"
+bright_blue = "#BCD2F6"
+bright_magenta = "#E4C8F0"

@@ -1323,6 +1323,60 @@ SPDX-FileCopyrightText = "Sergio Bertazzo"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
 
 [[annotations]]
+path = "themes/household/backgrounds/01-denim.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Alexander Klepnev"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/household/backgrounds/02-face-mask.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Alexander Klepnev"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/household/backgrounds/03-stockings.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Alexander Klepnev"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/household/backgrounds/04-sand.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Alexander Klepnev"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/household/backgrounds/05-ibuprofen.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Janek Lass"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/household/backgrounds/06-caffeine.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Zephyris"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = ["themes/household/screensaver.txt", "docs/images/screensavers/household.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Alexander Klepnev"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/household/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "Alexander Klepnev"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/images/household.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Alexander Klepnev"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
 path = "themes/inner-space/backgrounds/01-hippocampus.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "Luisa Demarchi, Ilaria Bertocchi, Alessandra Oberto"
