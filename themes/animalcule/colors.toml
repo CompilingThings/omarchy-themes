@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Animalcule: the single cells and tiny animals of pond water under the microscope, most in dark-field light: a
+# volvox ball carrying its young, a green alga's branching tufts, bell animalcules on springy stalks, a rotifer colony
+# on a speck of debris, a tardigrade and a hydra. A near-black background, pale green-white text, the lime of the
+# volvox as the accent and the window border turning from it into the blue of the hydra.
+
+accent = "#C8E04A"
+selection = "#1E2A14"
+muted = "#56604E"
+
+background = "#080A08"
+dark_background = "#050705"
+darker_background = "#020302"
+lighter_background = "#161C14"
+
+foreground = "#E8F0E0"
+dark_foreground = "#909C88"
+light_foreground = "#CCD8C2"
+bright_foreground = "#FFFFFF"
+
+# The focused window: volvox lime turning to the blue of the hydra
+hyprland_active_border = "rgba(c8e04aff) rgba(5aacecff) 45deg"
+hyprland_inactive_border = "rgba(161c14cc)"
+
+# red: a soft coral, kept in the same clear range
+red = "#E8706A"
+# orange: the amber of the rotifer colony's debris, wallpaper 04
+orange = "#E8A048"
+# yellow: the gold inside the tardigrade, wallpaper 05
+yellow = "#E0D060"
+# green: the green of the Draparnaldia tufts, wallpaper 02
+green = "#8CD860"
+# cyan: the teal water round the bell animalcules, wallpaper 03
+cyan = "#4CC8B0"
+# blue: the blue of the hydra, wallpaper 06
+blue = "#5AACEC"
+# magenta: the violet edge of the tardigrade in polarised light, wallpaper 05
+magenta = "#C08CE8"
+# brown: the brown water-milfoil leaf the hydra holds, wallpaper 06
+brown = "#C08A4C"
+
+bright_red = "#F4B8B4"
+bright_yellow = "#F0E8B0"
+bright_green = "#C8ECB0"
+bright_cyan = "#AEE8DC"
+bright_blue = "#B4D8F6"
+bright_magenta = "#E0C8F4"

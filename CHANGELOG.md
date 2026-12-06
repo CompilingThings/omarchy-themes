@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Animalcule: six photos of pond life under the microscope from Wikimedia Commons, most in dark-field light (a volvox
+  ball carrying its young, the green alga Draparnaldia, bell animalcules, a rotifer colony, a tardigrade, a hydra);
+  volvox lime and hydra blue, with its own screensaver
 - Good Trip: six happy patterns that move all the time, drawn on the graphics chip from their formulas (breathing
   fractal flowers, a tunnel of flowers, a melting swirl, two hyperbolic tilings, a liquid kaleidoscope), each a
   seamless 12-second video loop in Omarchy's Catppuccin colours, with its own screensaver; `src/trippyvid.py`,

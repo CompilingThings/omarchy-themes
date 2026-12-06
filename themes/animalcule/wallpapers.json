@@ -1,0 +1,119 @@
+{
+ "accent": "#C8E04A",
+ "screensaver": {
+  "from": "01-volvox",
+  "args": [
+   "--hide",
+   "0.40,0.84,1,1",
+   "--zoom",
+   "--detail",
+   "2",
+   "--mean",
+   "0.2",
+   "--edges",
+   "0.6",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "01-volvox",
+   "by": "Massimo Brizzi",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Volvox_Aureus_400x.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Volvox_Aureus_400x.jpg",
+   "title": "VOLVOX",
+   "line1": "A hollow ball of green algae cells, carrying the young colonies that will burst out of it.",
+   "line2": "25 January 2015  ·  Photo: Massimo Brizzi  ·  CC BY 4.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.98,
+    "x": 0.42,
+    "y": 0.5,
+    "feather": 0.05
+   }
+  },
+  {
+   "file": "02-draparnaldia",
+   "by": "MarekMiś",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Draparnaldia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Draparnaldia.jpg",
+   "title": "DRAPARNALDIA",
+   "line1": "A green alga: a string of clear cells with bushy green tufts branching off it.",
+   "line2": "25 April 2019  ·  Photo: MarekMiś  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "03-vorticella",
+   "by": "MarekMiś",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Wirczyki.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wirczyki.jpg",
+   "title": "BELL ANIMALCULES",
+   "line1": "Vorticella, single cells on springy stalks, green from the tiny algae living inside them.",
+   "line2": "27 August 2019  ·  Photo: MarekMiś  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "04-rotifer-colony",
+   "by": "MarekMiś",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Wrotki_kolonijne.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wrotki_kolonijne.jpg",
+   "title": "ROTIFER COLONY",
+   "line1": "Lacinularia, tiny animals living together on a speck of debris, their crowns of hairs reaching out.",
+   "line2": "27 August 2019  ·  Photo: MarekMiś  ·  CC BY 4.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.96,
+    "x": 0.42,
+    "y": 0.5,
+    "feather": 0.05
+   }
+  },
+  {
+   "file": "05-tardigrade",
+   "by": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Tard%C3%ADgrado_campo_oscuro_con_luz_polarizada.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tard%C3%ADgrado_campo_oscuro_con_luz_polarizada.jpg",
+   "title": "TARDIGRADE",
+   "line1": "A water bear, an animal under a millimetre long with eight stubby legs, in polarised light.",
+   "line2": "19 August 2024  ·  Photo: B. A. Segura Torres, P. Vieto Bonilla  ·  CC BY-SA 4.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.74,
+    "x": 0.42,
+    "y": 0.5,
+    "feather": 0.05
+   }
+  },
+  {
+   "file": "06-hydra",
+   "by": "MarekMiś",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Stu%C5%82bia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stu%C5%82bia.jpg",
+   "title": "HYDRA",
+   "line1": "A freshwater cousin of jellyfish holding on to a water-milfoil leaf, its stinging arms spread.",
+   "line2": "29 October 2019  ·  Photo: MarekMiś  ·  CC BY 4.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.98,
+    "x": 0.42,
+    "y": 0.5,
+    "feather": 0.05
+   }
+  }
+ ]
+}

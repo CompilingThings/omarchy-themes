@@ -22,6 +22,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 - `LicenseRef-USGS-Public-Domain`: [USGS, U.S. public domain](https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits), full text in [LICENSES/LicenseRef-USGS-Public-Domain.txt](LICENSES/LicenseRef-USGS-Public-Domain.txt)
 - `MIT`: MIT, full text in [LICENSES/MIT.txt](LICENSES/MIT.txt)
 
+## Animalcule
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-volvox.jpg` | Massimo Brizzi | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Volvox_Aureus_400x.jpg) |
+| `02-draparnaldia.jpg` | MarekMiś | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Draparnaldia.jpg) |
+| `03-vorticella.jpg` | MarekMiś | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Wirczyki.jpg) |
+| `04-rotifer-colony.jpg` | MarekMiś | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Wrotki_kolonijne.jpg) |
+| `05-tardigrade.jpg` | Brandon Antonio Segura Torres & Priscilla Vieto Bonilla | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Tard%C3%ADgrado_campo_oscuro_con_luz_polarizada.jpg) |
+| `06-hydra.jpg` | MarekMiś | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Stu%C5%82bia.jpg) |
+
+`screensaver.txt`: text art of `01-volvox` (`src/asciiart.py`), so by Massimo Brizzi, CC BY 4.0, like that wallpaper.
+
 ## Bedrock
 
 | Wallpaper | By | Licence | Source |
