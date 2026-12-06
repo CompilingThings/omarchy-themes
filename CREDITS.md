@@ -554,6 +554,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `neovim.lua`, `vscode.json`, `icons.theme`: from Omarchy's Tokyo Night theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
 
+## Slime Mould
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-hemitrichia.jpg` | USGS Bee Inventory and Monitoring Lab | USGS, U.S. public domain | [source](https://commons.wikimedia.org/wiki/File:Hemitrichia,_Lava_Lamp_Slime_Mold_2014-07-01-12.21.16_ZS_PMax_(14367791348).jpg) |
+| `02-stemonitis.jpg` | USGS Bee Inventory and Monitoring Lab | USGS, U.S. public domain | [source](https://commons.wikimedia.org/wiki/File:Stemonitis_sp_2014-07-01-15.09.12_ZS_PMax.jpg) |
+| `03-lamproderma.jpg` | BlonBoah | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Lamproderma_splendens_aus_Berchtesgaden.jpg) |
+| `04-trichia.jpg` | Nikolay Kashpor | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Trichia_decipiens.Myxomycetes_of_Russia.jpg) |
+| `05-pretzel.jpg` | Alexey Zakharinskij | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:%D0%A5%D0%B5%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D1%85%D0%B8%D1%8F_%D0%B7%D0%BC%D0%B5%D0%B8%D0%BD%D0%B0%D1%8F.jpg) |
+| `06-alwisia.jpg` | Дмитро Леонтьєв | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Alwisia_lloydiae-2.jpg) |
+
+`screensaver.txt`: text art of `01-hemitrichia` (`src/asciiart.py`), so by USGS Bee Inventory and Monitoring Lab, USGS, U.S. public domain, like that wallpaper.
+
 ## Snow Crystal
 
 | Wallpaper | By | Licence | Source |

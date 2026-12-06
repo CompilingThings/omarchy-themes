@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Slime Mould: the fruiting bodies of slime moulds, giant single cells that are neither plant, animal nor fungus:
+# a red Hemitrichia glossy as a lava lamp, a forest of chocolate tube Stemonitis, rainbow-sheened Lamproderma that grew
+# under snow, orange Trichia, the golden net of pretzel slime mould and Alwisia in an electron micrograph. A warm brown
+# black background, cream text, Trichia orange as the accent and the window border turning from it into Lamproderma teal.
+
+accent = "#F06A30"
+selection = "#2E1A10"
+muted = "#6E5E50"
+
+background = "#0C0806"
+dark_background = "#080504"
+darker_background = "#030202"
+lighter_background = "#1E1610"
+
+foreground = "#F2E8DC"
+dark_foreground = "#A89884"
+light_foreground = "#D8CCBC"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Trichia orange turning to the teal sheen of Lamproderma
+hyprland_active_border = "rgba(f06a30ff) rgba(40c8c0ff) 45deg"
+hyprland_inactive_border = "rgba(1e1610cc)"
+
+# red: the red of the Alwisia cup, wallpaper 06
+red = "#E8584C"
+# orange: the orange of Trichia, wallpaper 04
+orange = "#F06A30"
+# yellow: the gold of Alwisia's threads, wallpaper 06
+yellow = "#E8B840"
+# green: the moss under the pretzel slime mould, wallpaper 05
+green = "#8CC45C"
+# cyan: the teal sheen on Lamproderma, wallpaper 03
+cyan = "#40C8C0"
+# blue: the blue sheen on Lamproderma, wallpaper 03
+blue = "#6C8CE8"
+# magenta: the violet sheen on Lamproderma, wallpaper 03
+magenta = "#B878E0"
+# brown: the chocolate of Stemonitis, wallpaper 02
+brown = "#B07848"
+
+bright_red = "#F4B0A8"
+bright_yellow = "#F4DCA0"
+bright_green = "#C8E4B0"
+bright_cyan = "#A8E8E2"
+bright_blue = "#C0CCF6"
+bright_magenta = "#E0C4F2"

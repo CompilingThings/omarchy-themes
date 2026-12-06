@@ -2421,6 +2421,60 @@ SPDX-FileCopyrightText = "2026 CompilingThings"
 SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
+path = "themes/slime-mould/backgrounds/01-hemitrichia.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "USGS Bee Inventory and Monitoring Lab"
+SPDX-License-Identifier = "LicenseRef-USGS-Public-Domain"
+
+[[annotations]]
+path = "themes/slime-mould/backgrounds/02-stemonitis.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "USGS Bee Inventory and Monitoring Lab"
+SPDX-License-Identifier = "LicenseRef-USGS-Public-Domain"
+
+[[annotations]]
+path = "themes/slime-mould/backgrounds/03-lamproderma.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "BlonBoah"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/slime-mould/backgrounds/04-trichia.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Nikolay Kashpor"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/slime-mould/backgrounds/05-pretzel.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Alexey Zakharinskij"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/slime-mould/backgrounds/06-alwisia.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Дмитро Леонтьєв"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["themes/slime-mould/screensaver.txt", "docs/images/screensavers/slime-mould.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "USGS Bee Inventory and Monitoring Lab"
+SPDX-License-Identifier = "LicenseRef-USGS-Public-Domain"
+
+[[annotations]]
+path = "themes/slime-mould/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "USGS Bee Inventory and Monitoring Lab"
+SPDX-License-Identifier = "LicenseRef-USGS-Public-Domain"
+
+[[annotations]]
+path = "docs/images/slime-mould.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "USGS Bee Inventory and Monitoring Lab"
+SPDX-License-Identifier = "LicenseRef-USGS-Public-Domain"
+
+[[annotations]]
 path = "themes/snow-crystal/backgrounds/01-fern-star.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "Wilson A. Bentley (The Met)"

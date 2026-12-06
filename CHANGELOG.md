@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Slime Mould: six slime moulds up close from Wikimedia Commons (a glossy red Hemitrichia, chocolate tube Stemonitis,
+  rainbow-sheened Lamproderma, orange Trichia, the pretzel slime mould's net, Alwisia in a coloured electron
+  micrograph); Trichia orange and Lamproderma teal, with its own screensaver
 - Petal: six flower close-ups under the microscope from Wikimedia Commons (a geranium petal's veins and its cells in
   polarised light, a hollyhock petal, a ribwort plantain flower, a lipstick plant flower, a shepherd's purse seed pod);
   geranium magenta and cell cyan, with its own screensaver
