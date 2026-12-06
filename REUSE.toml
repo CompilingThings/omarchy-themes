@@ -261,6 +261,60 @@ SPDX-FileCopyrightText = "Didier Descouens"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
 
 [[annotations]]
+path = "themes/carmine/backgrounds/01-mouse-nose.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "David Linstead"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/carmine/backgrounds/02-whisker.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "David Linstead"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/carmine/backgrounds/03-cat-tongue.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "David Linstead"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/carmine/backgrounds/04-rabbit-tongue.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "David Linstead"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/carmine/backgrounds/05-cat-stomach.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "David Linstead"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/carmine/backgrounds/06-cerebellum.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "David Linstead"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["themes/carmine/screensaver.txt", "docs/images/screensavers/carmine.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "David Linstead"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/carmine/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "David Linstead"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/images/carmine.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "David Linstead"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
 path = "themes/cold-blood/backgrounds/01-red-eyed-tree-frog.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "Brian Gratwicke"
@@ -3395,11 +3449,11 @@ SPDX-License-Identifier = "CC-BY-2.0"
 [[annotations]]
 path = "docs/images/screensavers.jpg"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Aurora Storlazzi", "Bernard Dupont", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "Didier Descouens", "ESA/DLR/FU Berlin", "Gary Ladd / KPNO / NOIRLab / NSF / AURA", "Ivar Leidus", "Janek Lass", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Massimo Brizzi", "Mikron86", "NASA (photo: Jim Irwin)", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, J. DePasquale (STScI)", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NASA/SDO, AIA", "NIAID", "Paul Harrison", "Sergio Bertazzo", "Strekeisen", "Syed07", "Sylwiaxak", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)", "karode13 (Mushroom Observer)"]
+SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Aurora Storlazzi", "Bernard Dupont", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "David Linstead", "Didier Descouens", "ESA/DLR/FU Berlin", "Gary Ladd / KPNO / NOIRLab / NSF / AURA", "Ivar Leidus", "Janek Lass", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Massimo Brizzi", "Mikron86", "NASA (photo: Jim Irwin)", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, J. DePasquale (STScI)", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NASA/SDO, AIA", "NIAID", "Paul Harrison", "Sergio Bertazzo", "Strekeisen", "Syed07", "Sylwiaxak", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)", "karode13 (Mushroom Observer)"]
 SPDX-License-Identifier = "CC-BY-2.0 AND CC-BY-4.0 AND CC-BY-SA-2.0 AND CC-BY-SA-3.0 AND CC-BY-SA-3.0-IGO AND CC-BY-SA-4.0 AND CC0-1.0 AND LicenseRef-NASA-Media AND LicenseRef-USGS-Public-Domain"
 
 [[annotations]]
 path = "docs/images/gallery.jpg"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "Brian Gratwicke", "Bruno C. Vellutini", "Didier Descouens", "ESA & NASA/Solar Orbiter/EUI Team, E. Kraaikamp (ROB)", "Irina Klimova, Microcosmos lab", "Ivar Leidus", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Luisa Demarchi, Ilaria Bertocchi, Alessandra Oberto", "MarekMiś", "Massimo Brizzi", "Mikron86", "NASA", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, A. Pagan (STScI)", "NASA/JPL-Caltech/MSSS", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NIAID", "Rollingskyphoto", "Sergio Bertazzo", "Strekeisen", "Sándor Bancsó", "U.S. Forest Service, Alaska Region", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)"]
+SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "Brian Gratwicke", "Bruno C. Vellutini", "David Linstead", "Didier Descouens", "ESA & NASA/Solar Orbiter/EUI Team, E. Kraaikamp (ROB)", "Irina Klimova, Microcosmos lab", "Ivar Leidus", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Luisa Demarchi, Ilaria Bertocchi, Alessandra Oberto", "MarekMiś", "Massimo Brizzi", "Mikron86", "NASA", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, A. Pagan (STScI)", "NASA/JPL-Caltech/MSSS", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NIAID", "Rollingskyphoto", "Sergio Bertazzo", "Strekeisen", "Sándor Bancsó", "U.S. Forest Service, Alaska Region", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)"]
 SPDX-License-Identifier = "CC-BY-2.0 AND CC-BY-4.0 AND CC-BY-SA-3.0 AND CC-BY-SA-3.0-IGO AND CC-BY-SA-4.0 AND CC0-1.0 AND LicenseRef-NASA-Media AND LicenseRef-USGS-Public-Domain"

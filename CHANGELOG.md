@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Carmine: six Victorian microscope slides (1860s to 1900) with dye-filled blood vessels, photographed in polarised
+  light by David Linstead (Wellcome Collection, CC BY 4.0): a mouse's nose, a cat's whisker, cat and rabbit tongues, a
+  cat's stomach fold, a rabbit's cerebellum; carmine red and polarised cyan, with its own screensaver
 - Pond Scum: six freshwater algae under the microscope from Wikimedia Commons (Micrasterias, a single cell cut like a
   snowflake, crescent Closterium in polarised light, spiral Spirogyra, a Pediastrum colony, the red frogspawn alga
   Batrachospermum, blue-green algae carrying blue ciliates); Spirogyra green and Microcystis yellow, with its own
@@ -124,6 +127,8 @@ picture or colour a patch).
 
 ### Fixed
 
+- `src/photowall.py`: pictures from IIIF image servers (museum links ending in `.../full/<size>/0/default.jpg`) are cached
+  under their image id; before, every one was cached as `default.jpg` and all wallpapers came out as the first picture.
 - `src/photowall.py`: a download whose file name is too long for the file system (a long Cyrillic title is about
   400 bytes once percent-encoded) is kept under a shortened name with a hash; shorter names are unchanged.
 - `src/photowall.py`: a very large JPEG decoded at reduced size could put the crop box a fraction of a pixel

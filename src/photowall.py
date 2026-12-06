@@ -60,8 +60,14 @@ SANS = "/usr/share/fonts/gsfonts/NimbusSans-{}.otf"
 
 def cache_name(url):
     """The link's own file name; a very long one (a long Cyrillic title is ~400 bytes percent-encoded, past the
-    255-byte limit of a file name) keeps its start and gets a short hash of the whole name."""
-    name = Path(urllib.parse.urlparse(url).path).name
+    255-byte limit of a file name) keeps its start and gets a short hash of the whole name. An IIIF image link
+    (museum image servers: .../<id>/full/<size>/0/default.jpg) ends in the same name for every picture, so it is
+    named after its <id> instead."""
+    path = Path(urllib.parse.urlparse(url).path)
+    name = path.name
+    parts = path.parts
+    if "full" in parts and parts.index("full") >= 1 and path.stem in ("default", "color", "gray", "bitonal"):
+        name = parts[parts.index("full") - 1] + path.suffix
     if len(name.encode()) <= 200:
         return name
     stem, ext = os.path.splitext(name)

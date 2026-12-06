@@ -79,6 +79,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `01-babirusa` (`src/asciiart.py`), so by Didier Descouens, CC BY-SA 4.0, like that wallpaper.
 
+## Carmine
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-mouse-nose.jpg` | David Linstead | CC BY 4.0 | [source](https://wellcomecollection.org/works/hgd5q2wx) |
+| `02-whisker.jpg` | David Linstead | CC BY 4.0 | [source](https://wellcomecollection.org/works/v7pkykmk) |
+| `03-cat-tongue.jpg` | David Linstead | CC BY 4.0 | [source](https://wellcomecollection.org/works/wt65n8pb) |
+| `04-rabbit-tongue.jpg` | David Linstead | CC BY 4.0 | [source](https://wellcomecollection.org/works/tzphhuyp) |
+| `05-cat-stomach.jpg` | David Linstead | CC BY 4.0 | [source](https://wellcomecollection.org/works/qd5svzka) |
+| `06-cerebellum.jpg` | David Linstead | CC BY 4.0 | [source](https://wellcomecollection.org/works/rrdtjtzr) |
+
+`screensaver.txt`: text art of `01-mouse-nose` (`src/asciiart.py`), so by David Linstead, CC BY 4.0, like that wallpaper.
+
 ## Cold Blood
 
 | Wallpaper | By | Licence | Source |

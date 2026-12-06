@@ -1,0 +1,117 @@
+{
+ "accent": "#E83A3A",
+ "wallpapers": [
+  {
+   "file": "01-mouse-nose",
+   "by": "David Linstead",
+   "licence": "CC-BY-4.0",
+   "url": "https://iiif.wellcomecollection.org/image/B0010781/full/6000,/0/default.jpg",
+   "page": "https://wellcomecollection.org/works/hgd5q2wx",
+   "title": "MOUSE NOSE",
+   "line1": "A slice across a mouse's head at the nose, its blood vessels filled with dye, in polarised light.",
+   "line2": "Slide 1868–1901  ·  David Linstead, Wellcome Collection  ·  CC BY 4.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.96,
+    "x": 0.4,
+    "y": 0.5
+   }
+  },
+  {
+   "file": "02-whisker",
+   "by": "David Linstead",
+   "licence": "CC-BY-4.0",
+   "url": "https://iiif.wellcomecollection.org/image/B0010780/full/6000,/0/default.jpg",
+   "page": "https://wellcomecollection.org/works/v7pkykmk",
+   "title": "CAT WHISKER",
+   "line1": "Cat skin with hairs, a whisker and the dye-filled blood vessels that feed them.",
+   "line2": "Slide before 1900  ·  David Linstead, Wellcome Collection  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "03-cat-tongue",
+   "by": "David Linstead",
+   "licence": "CC-BY-4.0",
+   "url": "https://iiif.wellcomecollection.org/image/B0009732/full/6000,/0/default.jpg",
+   "page": "https://wellcomecollection.org/works/wt65n8pb",
+   "title": "CAT TONGUE",
+   "line1": "A cross section of a cat's tongue, its hooked spines along the top, in polarised light.",
+   "line2": "Slide 1870–1905  ·  David Linstead, Wellcome Collection  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.55,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "04-rabbit-tongue",
+   "by": "David Linstead",
+   "licence": "CC-BY-4.0",
+   "url": "https://iiif.wellcomecollection.org/image/B0009735/full/6000,/0/default.jpg",
+   "page": "https://wellcomecollection.org/works/tzphhuyp",
+   "title": "RABBIT TONGUE",
+   "line1": "A rabbit's tongue, its fine blood vessels filled with red carmine dye.",
+   "line2": "Slide 1870–1905  ·  David Linstead, Wellcome Collection  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "05-cat-stomach",
+   "by": "David Linstead",
+   "licence": "CC-BY-4.0",
+   "url": "https://iiif.wellcomecollection.org/image/B0010779/full/6000,/0/default.jpg",
+   "page": "https://wellcomecollection.org/works/qd5svzka",
+   "title": "CAT STOMACH",
+   "line1": "One fold of a cat's stomach wall, every tiny blood vessel filled with dye.",
+   "line2": "Slide 1860s, Karl Thiersch, Leipzig  ·  David Linstead, Wellcome Collection  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "06-cerebellum",
+   "by": "David Linstead",
+   "licence": "CC-BY-4.0",
+   "url": "https://iiif.wellcomecollection.org/image/B0010778/full/6000,/0/default.jpg",
+   "page": "https://wellcomecollection.org/works/rrdtjtzr",
+   "title": "RABBIT CEREBELLUM",
+   "line1": "A slice of a rabbit's cerebellum, the finest capillaries filled with carmine.",
+   "line2": "Slide 1860s, Karl Thiersch, Leipzig  ·  David Linstead, Wellcome Collection  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  }
+ ],
+ "screensaver": {
+  "from": "01-mouse-nose",
+  "args": [
+   "--box",
+   "0.13,0.02,0.67,0.98",
+   "--hide",
+   "0.5,0.85,1,1",
+   "--detail",
+   "1",
+   "--mean",
+   "0.4",
+   "--edges",
+   "0.3",
+   "--color",
+   "theme"
+  ]
+ }
+}

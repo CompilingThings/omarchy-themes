@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Carmine: Victorian microscope slides from the 1860s to 1900, their blood vessels filled with dye, photographed in
+# polarised light by David Linstead: a mouse's nose, a cat's whisker, cat and rabbit tongues, a cat's stomach fold and
+# a rabbit's cerebellum. A deep red-black background, warm white text, carmine red as the accent and the window border
+# turning from it into the bright cyan of the polarised light.
+
+accent = "#E83A3A"
+selection = "#341416"
+muted = "#6E5458"
+
+background = "#0C0607"
+dark_background = "#080405"
+darker_background = "#030202"
+lighter_background = "#1E1214"
+
+foreground = "#F4E8E6"
+dark_foreground = "#AC9894"
+light_foreground = "#DCCCC8"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Carmine red turning to the cyan of polarised light
+hyprland_active_border = "rgba(e83a3aff) rgba(38d0f0ff) 45deg"
+hyprland_inactive_border = "rgba(1e1214cc)"
+
+# red: the carmine in the rabbit tongue's vessels, wallpaper 04
+red = "#E83A3A"
+# orange: the cat's tongue, wallpaper 03
+orange = "#F08A30"
+# yellow: the tips of the cat's tongue spines, wallpaper 03
+yellow = "#F0D040"
+# green: the yellow-green glow in the cerebellum, wallpaper 06
+green = "#A8D048"
+# cyan: the polarised light around the cat's stomach, wallpaper 05
+cyan = "#38D0F0"
+# blue: the dye-filled vessels of the stomach fold, wallpaper 05
+blue = "#6C88F4"
+# magenta: the mouse's nose, wallpaper 01
+magenta = "#E050B4"
+# brown: the whisker's root, wallpaper 02
+brown = "#B47450"
+
+bright_red = "#F6B4B0"
+bright_yellow = "#F6E8A4"
+bright_green = "#D4ECA8"
+bright_cyan = "#A8EAF8"
+bright_blue = "#C4CEFA"
+bright_magenta = "#F2C0E2"
