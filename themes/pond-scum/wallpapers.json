@@ -1,0 +1,124 @@
+{
+ "accent": "#7CD630",
+ "wallpapers": [
+  {
+   "file": "01-micrasterias",
+   "by": "Sándor Bancsó",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bancs%C3%B3_2021_Fig_9-15_Micrasterias_papillifera.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bancs%C3%B3_2021_Fig_9-15_Micrasterias_papillifera.jpg",
+   "title": "MICRASTERIAS",
+   "line1": "A desmid: one single green cell, cut like a snowflake into two mirror halves.",
+   "line2": "16 September 2021  ·  Sándor Bancsó  ·  CC BY 4.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.94,
+    "x": 0.4,
+    "y": 0.5,
+    "hide": [
+     [
+      0,
+      0.93,
+      0.17,
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "file": "02-closterium",
+   "by": "Andrei Savitsky",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/%D0%92%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D1%81%D0%BB%D0%B8_Closterium_%D0%B2_%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%BC_%D1%81%D0%B2%D0%B5%D1%82%D0%B5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D1%81%D0%BB%D0%B8_Closterium_%D0%B2_%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%BC_%D1%81%D0%B2%D0%B5%D1%82%D0%B5.jpg",
+   "title": "CLOSTERIUM",
+   "line1": "Crescent-moon desmids glowing green in polarised light.",
+   "line2": "2 November 2019  ·  Andrei Savitsky  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "03-spirogyra",
+   "by": "Wiedehopf20",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/The_freshwater_alga_Spirogyra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_freshwater_alga_Spirogyra.jpg",
+   "title": "SPIROGYRA",
+   "line1": "Pond silk: in every cell the green chloroplast is wound into a spiral ribbon.",
+   "line2": "17 September 2015  ·  Wiedehopf20  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "04-pediastrum",
+   "by": "Andrei Savitsky",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B2%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D1%81%D0%BB%D1%8C_Pediastrum_%D0%B2_%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%BC_%D1%81%D0%B2%D0%B5%D1%82%D0%B5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D0%BE%D0%BD%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%B2%D0%BE%D0%B4%D0%BE%D1%80%D0%BE%D1%81%D0%BB%D1%8C_Pediastrum_%D0%B2_%D0%BF%D0%BE%D0%BB%D1%8F%D1%80%D0%B8%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%BC_%D1%81%D0%B2%D0%B5%D1%82%D0%B5.jpg",
+   "title": "PEDIASTRUM",
+   "line1": "A star-shaped colony of cells in polarised light, crystals shining inside.",
+   "line2": "12 December 2019  ·  Andrei Savitsky  ·  CC BY-SA 4.0",
+   "fit": {
+    "field": "#3A3639",
+    "h": 0.8,
+    "x": 0.4,
+    "y": 0.5,
+    "feather": 0.2
+   }
+  },
+  {
+   "file": "05-frogspawn-alga",
+   "by": "Misiek1962",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Batrachospermum_sp.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Batrachospermum_sp.jpg",
+   "title": "FROGSPAWN ALGA",
+   "line1": "Batrachospermum, a red alga of clean streams, its whorled branches strung like beads.",
+   "line2": "28 March 2019  ·  Misiek1962  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "06-blue-green",
+   "by": "MarekMiś",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sinice.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sinice.jpg",
+   "title": "BLUE-GREEN ALGAE",
+   "line1": "Dolichospermum chains and a Microcystis clump, blue Pseudovorticella riding on them.",
+   "line2": "29 August 2019  ·  MarekMiś  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  }
+ ],
+ "screensaver": {
+  "from": "04-pediastrum",
+  "args": [
+   "--box",
+   "0.2,0.13,0.62,0.81",
+   "--detail",
+   "1",
+   "--mean",
+   "0.36",
+   "--edges",
+   "0.25",
+   "--gamma",
+   "1.2",
+   "--color",
+   "theme"
+  ]
+ }
+}

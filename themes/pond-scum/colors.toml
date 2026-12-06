@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Pond Scum: freshwater algae under the microscope: Micrasterias, a single green cell cut like a snowflake,
+# crescent-moon Closterium in polarised light, the spiral chloroplasts of Spirogyra, a star-shaped Pediastrum colony,
+# the red frogspawn alga Batrachospermum and blue-green algae carrying blue ciliates. A deep pond-green black background,
+# pale green text, Spirogyra green as the accent and the window border turning from it into Microcystis yellow.
+
+accent = "#7CD630"
+selection = "#1C2E12"
+muted = "#5E6E54"
+
+background = "#060A06"
+dark_background = "#040704"
+darker_background = "#020302"
+lighter_background = "#141E12"
+
+foreground = "#E6F2DC"
+dark_foreground = "#94A888"
+light_foreground = "#CCDCC0"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Spirogyra green turning to Microcystis yellow
+hyprland_active_border = "rgba(7cd630ff) rgba(e8d040ff) 45deg"
+hyprland_inactive_border = "rgba(141e12cc)"
+
+# red: the red axis of Batrachospermum, wallpaper 05
+red = "#E86A5C"
+# orange: the amber glints among the Closterium, wallpaper 02
+orange = "#E89848"
+# yellow: the yellow Microcystis clumps, wallpaper 06
+yellow = "#E8D040"
+# green: the chloroplasts of Spirogyra, wallpaper 03
+green = "#7CD630"
+# cyan: the blue-white spines of Micrasterias, wallpaper 01
+cyan = "#5CC8D8"
+# blue: the blue Pseudovorticella, wallpaper 06
+blue = "#7C8CF0"
+# magenta: the violet fringe on the blue ciliates, wallpaper 06
+magenta = "#C484D8"
+# brown: the olive-brown whorls of Batrachospermum, wallpaper 05
+brown = "#A88A60"
+
+bright_red = "#F4B8B0"
+bright_yellow = "#F4E8A8"
+bright_green = "#C4ECA0"
+bright_cyan = "#B0E6EE"
+bright_blue = "#C4CCF8"
+bright_magenta = "#E6C8F0"

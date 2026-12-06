@@ -8,6 +8,10 @@ picture or colour a patch).
 
 ### Added
 
+- Pond Scum: six freshwater algae under the microscope from Wikimedia Commons (Micrasterias, a single cell cut like a
+  snowflake, crescent Closterium in polarised light, spiral Spirogyra, a Pediastrum colony, the red frogspawn alga
+  Batrachospermum, blue-green algae carrying blue ciliates); Spirogyra green and Microcystis yellow, with its own
+  screensaver
 - Slime Mould: six slime moulds up close from Wikimedia Commons (a glossy red Hemitrichia, chocolate tube Stemonitis,
   rainbow-sheened Lamproderma, orange Trichia, the pretzel slime mould's net, Alwisia in a coloured electron
   micrograph); Trichia orange and Lamproderma teal, with its own screensaver

@@ -2025,6 +2025,60 @@ SPDX-FileCopyrightText = "MarekMiś"
 SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
+path = "themes/pond-scum/backgrounds/01-micrasterias.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Sándor Bancsó"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/pond-scum/backgrounds/02-closterium.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Andrei Savitsky"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/pond-scum/backgrounds/03-spirogyra.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Wiedehopf20"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/pond-scum/backgrounds/04-pediastrum.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Andrei Savitsky"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/pond-scum/backgrounds/05-frogspawn-alga.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Misiek1962"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/pond-scum/backgrounds/06-blue-green.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "MarekMiś"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["themes/pond-scum/screensaver.txt", "docs/images/screensavers/pond-scum.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Andrei Savitsky"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/pond-scum/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "Sándor Bancsó"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/images/pond-scum.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Sándor Bancsó"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
 path = "themes/prism/backgrounds/01-citric-acid.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "Alexander Klepnev"
@@ -3347,5 +3401,5 @@ SPDX-License-Identifier = "CC-BY-2.0 AND CC-BY-4.0 AND CC-BY-SA-2.0 AND CC-BY-SA
 [[annotations]]
 path = "docs/images/gallery.jpg"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "Brian Gratwicke", "Bruno C. Vellutini", "Didier Descouens", "ESA & NASA/Solar Orbiter/EUI Team, E. Kraaikamp (ROB)", "Irina Klimova, Microcosmos lab", "Ivar Leidus", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Luisa Demarchi, Ilaria Bertocchi, Alessandra Oberto", "MarekMiś", "Massimo Brizzi", "Mikron86", "NASA", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, A. Pagan (STScI)", "NASA/JPL-Caltech/MSSS", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NIAID", "Rollingskyphoto", "Sergio Bertazzo", "Strekeisen", "U.S. Forest Service, Alaska Region", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)"]
+SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "Brian Gratwicke", "Bruno C. Vellutini", "Didier Descouens", "ESA & NASA/Solar Orbiter/EUI Team, E. Kraaikamp (ROB)", "Irina Klimova, Microcosmos lab", "Ivar Leidus", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Luisa Demarchi, Ilaria Bertocchi, Alessandra Oberto", "MarekMiś", "Massimo Brizzi", "Mikron86", "NASA", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, A. Pagan (STScI)", "NASA/JPL-Caltech/MSSS", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NIAID", "Rollingskyphoto", "Sergio Bertazzo", "Strekeisen", "Sándor Bancsó", "U.S. Forest Service, Alaska Region", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)"]
 SPDX-License-Identifier = "CC-BY-2.0 AND CC-BY-4.0 AND CC-BY-SA-3.0 AND CC-BY-SA-3.0-IGO AND CC-BY-SA-4.0 AND CC0-1.0 AND LicenseRef-NASA-Media AND LicenseRef-USGS-Public-Domain"
