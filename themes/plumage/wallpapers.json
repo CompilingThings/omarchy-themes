@@ -1,0 +1,114 @@
+{
+ "accent": "#E8343C",
+ "wallpapers": [
+  {
+   "file": "01-peacock",
+   "by": "Ermell",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Pfauenfeder_Detail-20230511-RM-163536.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pfauenfeder_Detail-20230511-RM-163536.jpg",
+   "title": "PEACOCK",
+   "line1": "The eye of a peacock's tail feather, every barb shining blue and bronze.",
+   "line2": "11 May 2023  ·  Ermell  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.55,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "02-flicker",
+   "by": "Sam Droege, USGS Bee Inventory and Monitoring Lab",
+   "licence": "LicenseRef-USGS-Public-Domain",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Yellow-shafted_Flicker_1%2C_U%2C_Breast_feather%2C_Washington_DC_2013-07-25-13.25.28_ZS_PMax_%289365352739%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yellow-shafted_Flicker_1,_U,_Breast_feather,_Washington_DC_2013-07-25-13.25.28_ZS_PMax_(9365352739).jpg",
+   "title": "FLICKER",
+   "line1": "A breast feather of a yellow-shafted flicker, its black spot made of thousands of barbs.",
+   "line2": "25 July 2013  ·  USGS Bee Lab  ·  U.S. public domain",
+   "fit": {
+    "field": "#000000",
+    "h": 0.96,
+    "x": 0.42,
+    "y": 0.5
+   }
+  },
+  {
+   "file": "03-whooping-crane",
+   "by": "USGS Bee Inventory and Monitoring Lab",
+   "licence": "LicenseRef-USGS-Public-Domain",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Whooping_Crane_Feather_2012-09-25-16.33.16_ZS_PMax_%288025134925%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Whooping_Crane_Feather_2012-09-25-16.33.16_ZS_PMax_(8025134925).jpg",
+   "title": "WHOOPING CRANE",
+   "line1": "A tiny feather from the head of a whooping crane, one of the rarest birds in North America.",
+   "line2": "25 September 2012  ·  USGS Bee Lab  ·  U.S. public domain",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "04-scarlet-tanager",
+   "by": "Sue Boo, USGS Bee Inventory and Monitoring Lab",
+   "licence": "LicenseRef-USGS-Public-Domain",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Scarlet_tanager%2C_feather_2014-04-21-14.06.59_ZS_PMax_%2813966553812%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Scarlet_tanager,_feather_2014-04-21-14.06.59_ZS_PMax_(13966553812).jpg",
+   "title": "SCARLET TANAGER",
+   "line1": "The wing coverts of a scarlet tanager: jet black against scarlet.",
+   "line2": "21 April 2014  ·  USGS Bee Lab  ·  U.S. public domain",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "05-warbler-wing",
+   "by": "USGS Bee Inventory and Monitoring Lab",
+   "licence": "LicenseRef-USGS-Public-Domain",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Myrtle_warbler%2C_wing%2C_dc_2014-05-06-14.28.24_ZS_PMax_%2814146827353%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Myrtle_warbler,_wing,_dc_2014-05-06-14.28.24_ZS_PMax_(14146827353).jpg",
+   "title": "MYRTLE WARBLER",
+   "line1": "The folded wing of a yellow-rumped warbler, feather laid over feather.",
+   "line2": "6 May 2014  ·  USGS Bee Lab  ·  U.S. public domain",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "06-saw-whet-owl",
+   "by": "USGS Bee Inventory and Monitoring Lab",
+   "licence": "LicenseRef-USGS-Public-Domain",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Saw_whet%2C_face%2C_dc_2014-05-05-16.24.22_ZS_PMax_%2813931962518%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saw_whet,_face,_dc_2014-05-05-16.24.22_ZS_PMax_(13931962518).jpg",
+   "title": "SAW-WHET OWL",
+   "line1": "The face of a northern saw-whet owl: soft feathers round the eye that help it hear.",
+   "line2": "5 May 2014  ·  USGS Bee Lab  ·  U.S. public domain",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  }
+ ],
+ "screensaver": {
+  "from": "02-flicker",
+  "args": [
+   "--box",
+   "0.2,0.02,0.66,0.98",
+   "--hide",
+   "0.5,0.86,1,1",
+   "--detail",
+   "1",
+   "--mean",
+   "0.4",
+   "--edges",
+   "0.3",
+   "--color",
+   "theme"
+  ]
+ }
+}

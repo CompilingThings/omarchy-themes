@@ -462,6 +462,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `04-plantain` (`src/asciiart.py`), so by Sylwiaxak, CC BY 4.0, like that wallpaper.
 
+## Plumage
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-peacock.jpg` | Ermell | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Pfauenfeder_Detail-20230511-RM-163536.jpg) |
+| `02-flicker.jpg` | Sam Droege, USGS Bee Inventory and Monitoring Lab | USGS, U.S. public domain | [source](https://commons.wikimedia.org/wiki/File:Yellow-shafted_Flicker_1,_U,_Breast_feather,_Washington_DC_2013-07-25-13.25.28_ZS_PMax_(9365352739).jpg) |
+| `03-whooping-crane.jpg` | USGS Bee Inventory and Monitoring Lab | USGS, U.S. public domain | [source](https://commons.wikimedia.org/wiki/File:Whooping_Crane_Feather_2012-09-25-16.33.16_ZS_PMax_(8025134925).jpg) |
+| `04-scarlet-tanager.jpg` | Sue Boo, USGS Bee Inventory and Monitoring Lab | USGS, U.S. public domain | [source](https://commons.wikimedia.org/wiki/File:Scarlet_tanager,_feather_2014-04-21-14.06.59_ZS_PMax_(13966553812).jpg) |
+| `05-warbler-wing.jpg` | USGS Bee Inventory and Monitoring Lab | USGS, U.S. public domain | [source](https://commons.wikimedia.org/wiki/File:Myrtle_warbler,_wing,_dc_2014-05-06-14.28.24_ZS_PMax_(14146827353).jpg) |
+| `06-saw-whet-owl.jpg` | USGS Bee Inventory and Monitoring Lab | USGS, U.S. public domain | [source](https://commons.wikimedia.org/wiki/File:Saw_whet,_face,_dc_2014-05-05-16.24.22_ZS_PMax_(13931962518).jpg) |
+
+`screensaver.txt`: text art of `02-flicker` (`src/asciiart.py`), so by Sam Droege, USGS Bee Inventory and Monitoring Lab, USGS, U.S. public domain, like that wallpaper.
+
 ## Pond Drop
 
 | Wallpaper | By | Licence | Source |

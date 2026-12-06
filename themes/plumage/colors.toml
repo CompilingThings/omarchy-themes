@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Plumage: bird feathers up close: the eye of a peacock's tail feather, a flicker's breast feather, a tiny head feather
+# of a whooping crane, a scarlet tanager's black and scarlet wing, a warbler's folded wing and a saw-whet owl's soft face.
+# A deep black background, warm white text, tanager scarlet as the accent and the window border turning from it into
+# peacock blue.
+
+accent = "#E8343C"
+selection = "#2E1416"
+muted = "#666058"
+
+background = "#080808"
+dark_background = "#050505"
+darker_background = "#020202"
+lighter_background = "#1A1817"
+
+foreground = "#F2EEE8"
+dark_foreground = "#A69E94"
+light_foreground = "#D8D2C8"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Tanager scarlet turning to peacock blue
+hyprland_active_border = "rgba(e8343cff) rgba(3c80f4ff) 45deg"
+hyprland_inactive_border = "rgba(1a1817cc)"
+
+# red: the scarlet of the tanager, wallpaper 04
+red = "#E8343C"
+# orange: the gold-tipped coverts of the tanager, wallpaper 04
+orange = "#E8A030"
+# yellow: the gold-green rim of the peacock's eye, wallpaper 01
+yellow = "#D8C848"
+# green: the green ring of the peacock's eye, wallpaper 01
+green = "#48C878"
+# cyan: the teal ring of the peacock's eye, wallpaper 01
+cyan = "#30C8D8"
+# blue: the blue heart of the peacock's eye, wallpaper 01
+blue = "#3C80F4"
+# magenta: the violet sheen on the peacock's barbs, wallpaper 01
+magenta = "#B874E0"
+# brown: the owl's brown and the warbler's wing, wallpapers 05 and 06
+brown = "#A88458"
+
+bright_red = "#F6B0B2"
+bright_yellow = "#F0E8A8"
+bright_green = "#B0ECC6"
+bright_cyan = "#A8EAF0"
+bright_blue = "#BCD0FA"
+bright_magenta = "#E2C8F4"

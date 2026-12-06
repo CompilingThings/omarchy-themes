@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Plumage: six bird feathers up close, five of them USGS focus stacks (public domain): a peacock's eye, a flicker's
+  breast feather, a whooping crane's head feather, a scarlet tanager's wing, a warbler's wing, a saw-whet owl's face;
+  tanager scarlet and peacock blue, with its own screensaver
 - Carmine: six Victorian microscope slides (1860s to 1900) with dye-filled blood vessels, photographed in polarised
   light by David Linstead (Wellcome Collection, CC BY 4.0): a mouse's nose, a cat's whisker, cat and rabbit tongues, a
   cat's stomach fold, a rabbit's cerebellum; carmine red and polarised cyan, with its own screensaver
