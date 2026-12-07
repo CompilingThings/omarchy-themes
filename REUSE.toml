@@ -315,6 +315,60 @@ SPDX-FileCopyrightText = "David Linstead"
 SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
+path = "themes/clutch/backgrounds/01-armyworm.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "USGS Bee Inventory and Monitoring Lab"
+SPDX-License-Identifier = "LicenseRef-USGS-Public-Domain"
+
+[[annotations]]
+path = "themes/clutch/backgrounds/02-common-rose.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Tapas Kapat"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/clutch/backgrounds/03-marsh-fritillary.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Gilles San Martin"
+SPDX-License-Identifier = "CC-BY-SA-2.0"
+
+[[annotations]]
+path = "themes/clutch/backgrounds/04-purple-edged-copper.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Gilles San Martin"
+SPDX-License-Identifier = "CC-BY-SA-2.0"
+
+[[annotations]]
+path = "themes/clutch/backgrounds/05-chalkhill-blue.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Gilles San Martin"
+SPDX-License-Identifier = "CC-BY-SA-2.0"
+
+[[annotations]]
+path = "themes/clutch/backgrounds/06-ladybird.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Gilles San Martin"
+SPDX-License-Identifier = "CC-BY-SA-2.0"
+
+[[annotations]]
+path = ["themes/clutch/screensaver.txt", "docs/images/screensavers/clutch.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Gilles San Martin"
+SPDX-License-Identifier = "CC-BY-SA-2.0"
+
+[[annotations]]
+path = "themes/clutch/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "USGS Bee Inventory and Monitoring Lab"
+SPDX-License-Identifier = "LicenseRef-USGS-Public-Domain"
+
+[[annotations]]
+path = "docs/images/clutch.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "USGS Bee Inventory and Monitoring Lab"
+SPDX-License-Identifier = "LicenseRef-USGS-Public-Domain"
+
+[[annotations]]
 path = "themes/cold-blood/backgrounds/01-red-eyed-tree-frog.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "Brian Gratwicke"
@@ -3557,7 +3611,7 @@ SPDX-License-Identifier = "CC-BY-2.0"
 [[annotations]]
 path = "docs/images/screensavers.jpg"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Aurora Storlazzi", "Bernard Dupont", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "David Linstead", "Didier Descouens", "Diego Delso", "ESA/DLR/FU Berlin", "Gary Ladd / KPNO / NOIRLab / NSF / AURA", "Ivar Leidus", "Janek Lass", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Massimo Brizzi", "Mikron86", "NASA (photo: Jim Irwin)", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, J. DePasquale (STScI)", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NASA/SDO, AIA", "NIAID", "Paul Harrison", "Sam Droege, USGS Bee Inventory and Monitoring Lab", "Sergio Bertazzo", "Strekeisen", "Syed07", "Sylwiaxak", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)", "karode13 (Mushroom Observer)"]
+SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Aurora Storlazzi", "Bernard Dupont", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "David Linstead", "Didier Descouens", "Diego Delso", "ESA/DLR/FU Berlin", "Gary Ladd / KPNO / NOIRLab / NSF / AURA", "Gilles San Martin", "Ivar Leidus", "Janek Lass", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Massimo Brizzi", "Mikron86", "NASA (photo: Jim Irwin)", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, J. DePasquale (STScI)", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NASA/SDO, AIA", "NIAID", "Paul Harrison", "Sam Droege, USGS Bee Inventory and Monitoring Lab", "Sergio Bertazzo", "Strekeisen", "Syed07", "Sylwiaxak", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)", "karode13 (Mushroom Observer)"]
 SPDX-License-Identifier = "CC-BY-2.0 AND CC-BY-4.0 AND CC-BY-SA-2.0 AND CC-BY-SA-3.0 AND CC-BY-SA-3.0-IGO AND CC-BY-SA-4.0 AND CC0-1.0 AND LicenseRef-NASA-Media AND LicenseRef-USGS-Public-Domain"
 
 [[annotations]]

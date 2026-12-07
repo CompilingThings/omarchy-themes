@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Clutch: six insect eggs up close, most of them half a millimetre across: southern armyworm eggs (USGS, public
+  domain), a common rose butterfly's egg, and Gilles San Martin's focus stacks of marsh fritillary, purple-edged
+  copper, chalkhill blue and ladybird eggs; fritillary gold and armyworm mint, with its own screensaver
 - Sea Slug: six sea slugs (nudibranchs) on coral reefs in the Philippines and Zanzibar, photographed by Diego Delso
   (CC BY-SA 4.0): Willan's and Anna's chromodoris, Joshi's chromodoris on orange sponge, the variable neon slug, an
   ocellate and an elegant phyllidia; phyllidia orange and Anna's sky blue, with its own screensaver

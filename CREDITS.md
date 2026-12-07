@@ -92,6 +92,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `01-mouse-nose` (`src/asciiart.py`), so by David Linstead, CC BY 4.0, like that wallpaper.
 
+## Clutch
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-armyworm.jpg` | USGS Bee Inventory and Monitoring Lab | USGS, U.S. public domain | [source](https://commons.wikimedia.org/wiki/File:Southern_armyworm_(Spodoptera_eridania),_eggs_2014-06-06-14.28.04_ZS_PMax_-_USGS_BIML.jpg) |
+| `02-common-rose.jpg` | Tapas Kapat | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Egg_of_Common_Rose_Butterfly.jpg) |
+| `03-marsh-fritillary.jpg` | Gilles San Martin | CC BY-SA 2.0 | [source](https://commons.wikimedia.org/wiki/File:Euphydryas_aurinia_eggs.jpg) |
+| `04-purple-edged-copper.jpg` | Gilles San Martin | CC BY-SA 2.0 | [source](https://commons.wikimedia.org/wiki/File:Lycaena_hippothoe_egg.jpg) |
+| `05-chalkhill-blue.jpg` | Gilles San Martin | CC BY-SA 2.0 | [source](https://commons.wikimedia.org/wiki/File:Polyommatus_coridon_egg.jpg) |
+| `06-ladybird.jpg` | Gilles San Martin | CC BY-SA 2.0 | [source](https://commons.wikimedia.org/wiki/File:Ladybird_eggs_(7329084216).jpg) |
+
+`screensaver.txt`: text art of `05-chalkhill-blue` (`src/asciiart.py`), so by Gilles San Martin, CC BY-SA 2.0, like that wallpaper.
+
 ## Cold Blood
 
 | Wallpaper | By | Licence | Source |

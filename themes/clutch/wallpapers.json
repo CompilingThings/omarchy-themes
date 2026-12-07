@@ -1,0 +1,115 @@
+{
+ "accent": "#F2B320",
+ "wallpapers": [
+  {
+   "file": "01-armyworm",
+   "by": "USGS Bee Inventory and Monitoring Lab",
+   "licence": "LicenseRef-USGS-Public-Domain",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Southern_armyworm_%28Spodoptera_eridania%29%2C_eggs_2014-06-06-14.28.04_ZS_PMax_-_USGS_BIML.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southern_armyworm_(Spodoptera_eridania),_eggs_2014-06-06-14.28.04_ZS_PMax_-_USGS_BIML.jpg",
+   "title": "SOUTHERN ARMYWORM",
+   "line1": "Eggs of the southern armyworm moth, a crop pest of Florida, each ribbed like a tiny melon.",
+   "line2": "11 June 2014  ·  USGS Bee Lab  ·  U.S. public domain",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "02-common-rose",
+   "by": "Tapas Kapat",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Egg_of_Common_Rose_Butterfly.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Egg_of_Common_Rose_Butterfly.jpg",
+   "title": "COMMON ROSE",
+   "line1": "The egg of a common rose butterfly, beaded with droplets, under a leaf in India.",
+   "line2": "19 March 2019  ·  Tapas Kapat  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.47,
+    1.3
+   ]
+  },
+  {
+   "file": "03-marsh-fritillary",
+   "by": "Gilles San Martin",
+   "licence": "CC-BY-SA-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Euphydryas_aurinia_eggs.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Euphydryas_aurinia_eggs.jpg",
+   "title": "MARSH FRITILLARY",
+   "line1": "A clutch of marsh fritillary eggs, a butterfly of damp meadows, ribbed and gold.",
+   "line2": "21 May 2011  ·  Gilles San Martin  ·  CC BY-SA 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "04-purple-edged-copper",
+   "by": "Gilles San Martin",
+   "licence": "CC-BY-SA-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Lycaena_hippothoe_egg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lycaena_hippothoe_egg.jpg",
+   "title": "PURPLE-EDGED COPPER",
+   "line1": "The egg of a purple-edged copper butterfly on sorrel, half a millimetre across.",
+   "line2": "16 July 2011  ·  Gilles San Martin  ·  CC BY-SA 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "05-chalkhill-blue",
+   "by": "Gilles San Martin",
+   "licence": "CC-BY-SA-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Polyommatus_coridon_egg.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Polyommatus_coridon_egg.jpg",
+   "title": "CHALKHILL BLUE",
+   "line1": "The egg of a chalkhill blue butterfly on a grass leaf, a white net half a millimetre wide.",
+   "line2": "18 November 2011  ·  Gilles San Martin  ·  CC BY-SA 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "06-ladybird",
+   "by": "Gilles San Martin",
+   "licence": "CC-BY-SA-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Ladybird_eggs_%287329084216%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ladybird_eggs_(7329084216).jpg",
+   "title": "LADYBIRD",
+   "line1": "A row of ladybird eggs on a dried pine needle, shining in the morning sun.",
+   "line2": "3 June 2012  ·  Gilles San Martin  ·  CC BY-SA 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  }
+ ],
+ "screensaver": {
+  "from": "05-chalkhill-blue",
+  "args": [
+   "--box",
+   "0.42,0.05,0.80,0.68",
+   "--hide",
+   "0.40,0.84,1,1",
+   "--detail",
+   "2",
+   "--mean",
+   "0.3",
+   "--edges",
+   "0.6",
+   "--color",
+   "theme"
+  ]
+ }
+}

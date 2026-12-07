@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Clutch: insect eggs up close: a heap of southern armyworm eggs ribbed like tiny melons, a common rose butterfly's
+# beaded orange egg, a clutch of marsh fritillary eggs, the honeycomb egg of a purple-edged copper, the white net of a
+# chalkhill blue's egg and a row of ladybird eggs on a pine needle. A deep moss-black background, warm white text,
+# fritillary gold as the accent and the window border turning from it into armyworm mint.
+
+accent = "#F2B320"
+selection = "#2A2210"
+muted = "#5E6458"
+
+background = "#090A07"
+dark_background = "#060705"
+darker_background = "#030302"
+lighter_background = "#191B15"
+
+foreground = "#F1F0E8"
+dark_foreground = "#A2A496"
+light_foreground = "#D6D6CA"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Fritillary gold turning to armyworm mint
+hyprland_active_border = "rgba(f2b320ff) rgba(8edcc4ff) 45deg"
+hyprland_inactive_border = "rgba(191b15cc)"
+
+# red: the common rose butterfly's egg, wallpaper 02
+red = "#E0582C"
+# orange: the droplets on the common rose egg, wallpaper 02
+orange = "#F08A24"
+# yellow: the marsh fritillary's eggs, wallpaper 03
+yellow = "#F2B320"
+# green: the leaf under the common rose egg, wallpaper 02
+green = "#7CC04C"
+# cyan: the southern armyworm's eggs, wallpaper 01
+cyan = "#8EDCC4"
+# blue: a cool partner to the armyworm mint
+blue = "#6CA6E0"
+# magenta: the purple-edged copper, the butterfly of wallpaper 04
+magenta = "#C08AD8"
+# brown: the pine needle under the ladybird eggs, wallpaper 06
+brown = "#8E7A56"
+
+bright_red = "#F4B8A4"
+bright_yellow = "#F8E0A0"
+bright_green = "#C6E8AE"
+bright_cyan = "#C8F0E4"
+bright_blue = "#C0D8F4"
+bright_magenta = "#E4CCF0"
