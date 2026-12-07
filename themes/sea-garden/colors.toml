@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Sea Garden: sea anemones: a corkscrew tentacle anemone on the sand at Anilao, Red Sea clownfish in a magnificent
+# anemone, a fish-eating anemone half closed off California, the swollen tips of a bubble-tip anemone, a plumose
+# anemone on its tall stalk and a Clark's anemonefish among orange tentacles. A deep sea-black background, pale
+# foam-white text, clownfish orange as the accent and the window border turning from it into bubble-tip teal.
+
+accent = "#F2A03A"
+selection = "#2A1E10"
+muted = "#56646A"
+
+background = "#080B0D"
+dark_background = "#06080A"
+darker_background = "#030405"
+lighter_background = "#171D20"
+
+foreground = "#EEF2F2"
+dark_foreground = "#9CA8AC"
+light_foreground = "#D2DADC"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Clownfish orange turning to bubble-tip teal
+hyprland_active_border = "rgba(f2a03aff) rgba(7ec4c0ff) 45deg"
+hyprland_inactive_border = "rgba(171d20cc)"
+
+# red: the fish-eating anemone's column, wallpaper 03
+red = "#EA4A4E"
+# orange: the clownfish of wallpaper 02 and the tentacles of 06
+orange = "#F2A03A"
+# yellow: the corkscrew anemone's pale tentacles, wallpaper 01
+yellow = "#E6E29A"
+# green: the corkscrew anemone in warmer light, wallpaper 01
+green = "#B6D07C"
+# cyan: the bubble-tip anemone, wallpaper 04
+cyan = "#7EC4C0"
+# blue: the open Red Sea water, wallpaper 02
+blue = "#6EA8DC"
+# magenta: the magnificent anemone's column, wallpaper 02
+magenta = "#C87A9C"
+# brown: the plumose anemone's stalk, wallpaper 05
+brown = "#A8603A"
+
+bright_red = "#F4A8A8"
+bright_yellow = "#F4F2C8"
+bright_green = "#DCEAC0"
+bright_cyan = "#C0E6E2"
+bright_blue = "#BCD6F0"
+bright_magenta = "#E8C4D4"

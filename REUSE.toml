@@ -2601,6 +2601,60 @@ SPDX-FileCopyrightText = "Lobastov BM"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
 
 [[annotations]]
+path = "themes/sea-garden/backgrounds/01-corkscrew.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/sea-garden/backgrounds/02-magnificent.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/sea-garden/backgrounds/03-fish-eating.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "UnderwaterWorldSharedFreely"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "themes/sea-garden/backgrounds/04-bubble-tip.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/sea-garden/backgrounds/05-plumose.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Emőke Dénes"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/sea-garden/backgrounds/06-clarks-anemonefish.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["themes/sea-garden/screensaver.txt", "docs/images/screensavers/sea-garden.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "UnderwaterWorldSharedFreely"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "themes/sea-garden/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "docs/images/sea-garden.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
 path = "themes/sea-slug/backgrounds/01-willans-chromodoris.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "Diego Delso"
@@ -3719,7 +3773,7 @@ SPDX-License-Identifier = "CC-BY-2.0"
 [[annotations]]
 path = "docs/images/screensavers.jpg"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Aurora Storlazzi", "Bernard Dupont", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "David Linstead", "Didier Descouens", "Diego Delso", "Dmytro Leontyev", "ESA/DLR/FU Berlin", "Gary Ladd / KPNO / NOIRLab / NSF / AURA", "Gilles San Martin", "Ivar Leidus", "Janek Lass", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Massimo Brizzi", "Mikron86", "NASA (photo: Jim Irwin)", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, J. DePasquale (STScI)", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NASA/SDO, AIA", "NIAID", "Paul Harrison", "Sam Droege, USGS Bee Inventory and Monitoring Lab", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Syed07", "Sylwiaxak", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)", "karode13 (Mushroom Observer)"]
+SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Aurora Storlazzi", "Bernard Dupont", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "David Linstead", "Didier Descouens", "Diego Delso", "Dmytro Leontyev", "ESA/DLR/FU Berlin", "Gary Ladd / KPNO / NOIRLab / NSF / AURA", "Gilles San Martin", "Ivar Leidus", "Janek Lass", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Massimo Brizzi", "Mikron86", "NASA (photo: Jim Irwin)", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, J. DePasquale (STScI)", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NASA/SDO, AIA", "NIAID", "Paul Harrison", "Sam Droege, USGS Bee Inventory and Monitoring Lab", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Syed07", "Sylwiaxak", "USGS Bee Inventory and Monitoring Lab", "UnderwaterWorldSharedFreely", "VektorF", "Wilson A. Bentley (The Met)", "karode13 (Mushroom Observer)"]
 SPDX-License-Identifier = "CC-BY-2.0 AND CC-BY-4.0 AND CC-BY-SA-2.0 AND CC-BY-SA-3.0 AND CC-BY-SA-3.0-IGO AND CC-BY-SA-4.0 AND CC0-1.0 AND LicenseRef-NASA-Media AND LicenseRef-USGS-Public-Domain"
 
 [[annotations]]

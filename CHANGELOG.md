@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Sea Garden: sea anemones: a corkscrew tentacle anemone, Red Sea clownfish in a magnificent anemone, a fish-eating
+  anemone off California, a bubble-tip anemone, a plumose anemone and a Clark's anemonefish (Diego Delso, Emőke Dénes,
+  UnderwaterWorldSharedFreely CC0); clownfish orange and bubble-tip teal, with its own screensaver
 - Rock Bloom: lichens up close, fungus and alga living as one: a branching Cladonia, black-lined cups, the scarlet
   caps of Cladonia coccifera, a rock lichen's crinkled fruiting bodies, common sunburst lichen and brown saucers (Ryan
   Hodnett, Dmytro Leontyev, Felix Schumm); sunburst orange and lichen sage, with its own screensaver

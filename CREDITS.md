@@ -601,6 +601,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `01-potassium-dichromate` (`src/asciiart.py`), so by Lobastov BM, CC BY-SA 4.0, like that wallpaper.
 
+## Sea Garden
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-corkscrew.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:An%C3%A9mona_(Radianthus_doreensis),_Anilao,_Filipinas,_2023-08-24,_DD_178.jpg) |
+| `02-magnificent.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Peces_payaso_(Amphiprion_bicinctus)_en_una_an%C3%A9mona_magn%C3%ADfica_(Heteractis_magnifica),_mar_Rojo,_Egipto,_2023-04-17,_DD_44.jpg) |
+| `03-fish-eating.jpg` | UnderwaterWorldSharedFreely | CC0 1.0 (public domain) | [source](https://commons.wikimedia.org/wiki/File:Partially_closed_fish-eating_anemone_(Urticina_piscivora)_Erics_Pinnacle_07657.jpg) |
+| `04-bubble-tip.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:An%C3%A9mona_burbuja_(Entacmaea_quadricolor),_Anilao,_Filipinas,_2023-08-24,_DD_132.jpg) |
+| `05-plumose.jpg` | Emőke Dénes | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Vi_-_Metridium_senile_-_4.jpg) |
+| `06-clarks-anemonefish.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Pez_payaso_de_cola_amarilla_(Amphiprion_clarkii)_en_una_an%C3%A9mona_magn%C3%ADfica_(Heteractis_magnifica),_islas_Ad_Dimaniyat,_Om%C3%A1n,_2024-08-16,_DD_61.jpg) |
+
+`screensaver.txt`: text art of `03-fish-eating` (`src/asciiart.py`), so by UnderwaterWorldSharedFreely, CC0 1.0 (public domain), like that wallpaper.
+
 ## Sea Slug
 
 | Wallpaper | By | Licence | Source |

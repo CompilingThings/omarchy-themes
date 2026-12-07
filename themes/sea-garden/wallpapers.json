@@ -1,0 +1,118 @@
+{
+ "accent": "#F2A03A",
+ "wallpapers": [
+  {
+   "file": "01-corkscrew",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/An%C3%A9mona_%28Radianthus_doreensis%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_178.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:An%C3%A9mona_(Radianthus_doreensis),_Anilao,_Filipinas,_2023-08-24,_DD_178.jpg",
+   "title": "CORKSCREW ANEMONE",
+   "line1": "A corkscrew tentacle sea anemone on the sand at Anilao in the Philippines.",
+   "line2": "24 August 2023  ·  Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "02-magnificent",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Peces_payaso_%28Amphiprion_bicinctus%29_en_una_an%C3%A9mona_magn%C3%ADfica_%28Heteractis_magnifica%29%2C_mar_Rojo%2C_Egipto%2C_2023-04-17%2C_DD_44.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Peces_payaso_(Amphiprion_bicinctus)_en_una_an%C3%A9mona_magn%C3%ADfica_(Heteractis_magnifica),_mar_Rojo,_Egipto,_2023-04-17,_DD_44.jpg",
+   "title": "MAGNIFICENT ANEMONE",
+   "line1": "Red Sea clownfish living in a magnificent sea anemone, whose sting they are safe from.",
+   "line2": "17 April 2023  ·  Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.45,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "03-fish-eating",
+   "by": "UnderwaterWorldSharedFreely",
+   "licence": "CC0-1.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Partially_closed_fish-eating_anemone_%28Urticina_piscivora%29_Erics_Pinnacle_07657.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Partially_closed_fish-eating_anemone_(Urticina_piscivora)_Erics_Pinnacle_07657.jpg",
+   "title": "FISH-EATING ANEMONE",
+   "line1": "A fish-eating anemone half closed, at Eric's Pinnacle in Carmel Bay, California.",
+   "line2": "11 July 2009  ·  UnderwaterWorldSharedFreely  ·  CC0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "04-bubble-tip",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/An%C3%A9mona_burbuja_%28Entacmaea_quadricolor%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_132.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:An%C3%A9mona_burbuja_(Entacmaea_quadricolor),_Anilao,_Filipinas,_2023-08-24,_DD_132.jpg",
+   "title": "BUBBLE-TIP ANEMONE",
+   "line1": "The swollen tentacle tips of a bubble-tip anemone at Anilao in the Philippines.",
+   "line2": "24 August 2023  ·  Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "05-plumose",
+   "by": "Emőke Dénes",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Vi_-_Metridium_senile_-_4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vi_-_Metridium_senile_-_4.jpg",
+   "title": "PLUMOSE ANEMONE",
+   "line1": "A plumose anemone of the North Atlantic on its tall stalk, at a sea life sanctuary in Scarborough.",
+   "line2": "26 August 2018  ·  Emőke Dénes  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "06-clarks-anemonefish",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Pez_payaso_de_cola_amarilla_%28Amphiprion_clarkii%29_en_una_an%C3%A9mona_magn%C3%ADfica_%28Heteractis_magnifica%29%2C_islas_Ad_Dimaniyat%2C_Om%C3%A1n%2C_2024-08-16%2C_DD_61.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pez_payaso_de_cola_amarilla_(Amphiprion_clarkii)_en_una_an%C3%A9mona_magn%C3%ADfica_(Heteractis_magnifica),_islas_Ad_Dimaniyat,_Om%C3%A1n,_2024-08-16,_DD_61.jpg",
+   "title": "CLARK'S ANEMONEFISH",
+   "line1": "A Clark's anemonefish among the tentacles of a magnificent sea anemone off Oman.",
+   "line2": "16 August 2024  ·  Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  }
+ ],
+ "screensaver": {
+  "from": "03-fish-eating",
+  "args": [
+   "--box",
+   "0.0,0.0,1.0,1.0",
+   "--hide",
+   "0.58,0.84,1,1",
+   "--detail",
+   "2",
+   "--mean",
+   "0.4",
+   "--edges",
+   "0.5",
+   "--color",
+   "theme"
+  ]
+ }
+}
