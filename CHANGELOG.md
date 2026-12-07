@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Sea Slug: six sea slugs (nudibranchs) on coral reefs in the Philippines and Zanzibar, photographed by Diego Delso
+  (CC BY-SA 4.0): Willan's and Anna's chromodoris, Joshi's chromodoris on orange sponge, the variable neon slug, an
+  ocellate and an elegant phyllidia; phyllidia orange and Anna's sky blue, with its own screensaver
 - Plumage: six bird feathers up close, five of them USGS focus stacks (public domain): a peacock's eye, a flicker's
   breast feather, a whooping crane's head feather, a scarlet tanager's wing, a warbler's wing, a saw-whet owl's face;
   tanager scarlet and peacock blue, with its own screensaver

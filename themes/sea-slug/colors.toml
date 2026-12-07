@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Sea Slug: nudibranchs on the reefs of Anilao in the Philippines and Zanzibar, photographed by Diego Delso: Willan's
+# lavender chromodoris, Anna's blue and gold sea slug, Joshi's chromodoris on orange sponge, the variable neon slug, and
+# two phyllidias, one orange with black eyespots and one grey with yellow dots. A deep sea-blue black background, white
+# text, phyllidia orange as the accent and the window border turning from it into Anna's sky blue.
+
+accent = "#F5821F"
+selection = "#2A1A10"
+muted = "#5E6670"
+
+background = "#070A0E"
+dark_background = "#05070A"
+darker_background = "#020305"
+lighter_background = "#161C22"
+
+foreground = "#EEF2F5"
+dark_foreground = "#9AA4AE"
+light_foreground = "#D2D9DF"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Phyllidia orange turning to Anna's sky blue
+hyprland_active_border = "rgba(f5821fff) rgba(5ba8f0ff) 45deg"
+hyprland_inactive_border = "rgba(161c22cc)"
+
+# red: the orange-red sponge under Joshi's chromodoris, wallpaper 03
+red = "#E8452C"
+# orange: the ocellate phyllidia's skin, wallpaper 05
+orange = "#F5821F"
+# yellow: the gold edge of Anna's sea slug, wallpaper 02
+yellow = "#F2C53D"
+# green: the neon lines of the variable neon slug, wallpaper 04
+green = "#3DDC84"
+# cyan: the pale blue rings round the phyllidia's eyespots, wallpaper 05
+cyan = "#4FC8D8"
+# blue: the sky blue of Anna's sea slug, wallpaper 02
+blue = "#5BA8F0"
+# magenta: the lavender of Willan's chromodoris, wallpaper 01
+magenta = "#A492F0"
+# brown: the reef under the slugs, wallpapers 01 and 06
+brown = "#A08060"
+
+bright_red = "#F6B4A8"
+bright_yellow = "#F8E6A8"
+bright_green = "#B2F0CC"
+bright_cyan = "#B0E8F0"
+bright_blue = "#BCD8FA"
+bright_magenta = "#D8CEFA"

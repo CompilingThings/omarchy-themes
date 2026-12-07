@@ -1,0 +1,112 @@
+{
+ "accent": "#F5821F",
+ "wallpapers": [
+  {
+   "file": "01-willans-chromodoris",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Babosa_de_mar_%28Chromodoris_willani%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_33.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Chromodoris_willani),_Anilao,_Filipinas,_2023-08-24,_DD_33.jpg",
+   "title": "WILLAN'S CHROMODORIS",
+   "line1": "Chromodoris willani, lavender with black lines and a white rim, at Anilao in the Philippines.",
+   "line2": "24 August 2023  ·  Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "02-annas-sea-slug",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Babosa_de_mar_%28Chromodoris_annae%29%2C_Anilao%2C_Filipinas%2C_2023-08-22%2C_DD_177.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Chromodoris_annae),_Anilao,_Filipinas,_2023-08-22,_DD_177.jpg",
+   "title": "ANNA'S SEA SLUG",
+   "line1": "Chromodoris annae: sky blue, black stripes and a gold edge, with orange gills and feelers.",
+   "line2": "22 August 2023  ·  Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "03-joshis-chromodoris",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Babosa_de_mar_%28Chromodoris_joshi%29%2C_Anilao%2C_Filipinas%2C_2023-08-25%2C_DD_112.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Chromodoris_joshi),_Anilao,_Filipinas,_2023-08-25,_DD_112.jpg",
+   "title": "JOSHI'S CHROMODORIS",
+   "line1": "Chromodoris joshi crawling over orange sponge, its gills spread like a yellow star.",
+   "line2": "25 August 2023  ·  Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "04-neon-slug",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Babosa_de_mar_%28Nembrotha_kubaryana%29%2C_Anilao%2C_Filipinas%2C_2023-08-25%2C_DD_220.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Nembrotha_kubaryana),_Anilao,_Filipinas,_2023-08-25,_DD_220.jpg",
+   "title": "VARIABLE NEON SLUG",
+   "line1": "Nembrotha kubaryana: black skin with neon green lines and orange-tipped gills.",
+   "line2": "25 August 2023  ·  Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "05-ocellate-phyllidia",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Babosa_de_mar_%28Phyllidia_ocellata%29%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-05-31%2C_DD_20.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Phyllidia_ocellata),_Zanz%C3%ADbar,_Tanzania,_2024-05-31,_DD_20.jpg",
+   "title": "OCELLATE PHYLLIDIA",
+   "line1": "Phyllidia ocellata at Zanzibar: black eyespots in pale rings on bright orange.",
+   "line2": "31 May 2024  ·  Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "06-elegant-phyllidia",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Babosa_de_mar_%28Phyllidia_elegans%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_25.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Phyllidia_elegans),_Anilao,_Filipinas,_2023-08-24,_DD_25.jpg",
+   "title": "ELEGANT PHYLLIDIA",
+   "line1": "Phyllidia elegans: grey bumps tipped with yellow, crossed by thin black lines.",
+   "line2": "24 August 2023  ·  Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  }
+ ],
+ "screensaver": {
+  "from": "02-annas-sea-slug",
+  "args": [
+   "--box",
+   "0.1,0.18,0.94,0.74",
+   "--hide",
+   "0.40,0.84,1,1",
+   "--detail",
+   "1",
+   "--mean",
+   "0.3",
+   "--edges",
+   "0.6",
+   "--color",
+   "theme"
+  ]
+ }
+}

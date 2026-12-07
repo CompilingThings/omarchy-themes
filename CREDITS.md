@@ -575,6 +575,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `01-potassium-dichromate` (`src/asciiart.py`), so by Lobastov BM, CC BY-SA 4.0, like that wallpaper.
 
+## Sea Slug
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-willans-chromodoris.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Chromodoris_willani),_Anilao,_Filipinas,_2023-08-24,_DD_33.jpg) |
+| `02-annas-sea-slug.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Chromodoris_annae),_Anilao,_Filipinas,_2023-08-22,_DD_177.jpg) |
+| `03-joshis-chromodoris.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Chromodoris_joshi),_Anilao,_Filipinas,_2023-08-25,_DD_112.jpg) |
+| `04-neon-slug.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Nembrotha_kubaryana),_Anilao,_Filipinas,_2023-08-25,_DD_220.jpg) |
+| `05-ocellate-phyllidia.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Phyllidia_ocellata),_Zanz%C3%ADbar,_Tanzania,_2024-05-31,_DD_20.jpg) |
+| `06-elegant-phyllidia.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Babosa_de_mar_(Phyllidia_elegans),_Anilao,_Filipinas,_2023-08-24,_DD_25.jpg) |
+
+`screensaver.txt`: text art of `02-annas-sea-slug` (`src/asciiart.py`), so by Diego Delso, CC BY-SA 4.0, like that wallpaper.
+
 ## Seahorse Valley
 
 | Wallpaper | By | Licence | Source |
