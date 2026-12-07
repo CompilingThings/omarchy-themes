@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Rock Bloom: lichens up close, fungus and alga living as one: a branching Cladonia, black-lined cups, the scarlet
+  caps of Cladonia coccifera, a rock lichen's crinkled fruiting bodies, common sunburst lichen and brown saucers (Ryan
+  Hodnett, Dmytro Leontyev, Felix Schumm); sunburst orange and lichen sage, with its own screensaver
 - Star Iron: meteorites cut, polished and etched: four pallasites (Tibet, Imilac, Hassi el Biod 2, Admire under a
   microscope; Steve Jurvetson) and the crystal bands of the Seymchan and Laguna Manantiales irons (James St. John,
   Daderot); olivine gold and etched steel blue, with its own screensaver

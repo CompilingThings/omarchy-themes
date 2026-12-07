@@ -1,0 +1,117 @@
+{
+ "accent": "#F08A1E",
+ "wallpapers": [
+  {
+   "file": "01-pixie-cup",
+   "by": "Ryan Hodnett",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Pixie_Cup_Lichen_%28Cladonia_sp.%29_-_Killarney%2C_Ontario_2018-09-13_%2801%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pixie_Cup_Lichen_(Cladonia_sp.)_-_Killarney,_Ontario_2018-09-13_(01).jpg",
+   "title": "PIXIE CUP",
+   "line1": "A Cladonia lichen in Killarney, Ontario, its pale stalks tipped with brown spore-bearing ends.",
+   "line2": "13 September 2018  ·  Ryan Hodnett  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "02-black-cups",
+   "by": "Ryan Hodnett",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Lichen_-_London%2C_Ontario.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lichen_-_London,_Ontario.jpg",
+   "title": "BLACK CUPS",
+   "line1": "A grey lichen in London, Ontario, crowded with black-lined cups that release its spores.",
+   "line2": "12 April 2015  ·  Ryan Hodnett  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.42,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "03-red-caps",
+   "by": "Dmytro Leontyev",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Lichen_Cladonia_coccifera.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lichen_Cladonia_coccifera.jpg",
+   "title": "RED CAPS",
+   "line1": "Cladonia coccifera, a cup lichen whose scarlet tips carry its spores.",
+   "line2": "9 June 2022  ·  Dmytro Leontyev  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.3,
+    1
+   ]
+  },
+  {
+   "file": "04-rock-rosette",
+   "by": "Felix Schumm",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Rhizoplaca_melanophthalma_apothecia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rhizoplaca_melanophthalma_apothecia.jpg",
+   "title": "ROCK ROSETTE",
+   "line1": "Fruiting bodies of Rhizoplaca melanophthalma, a lichen of bare rock, from Afghanistan.",
+   "line2": "22 September 2018  ·  Felix Schumm  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.42,
+    1.15
+   ],
+   "panel": true
+  },
+  {
+   "file": "05-sunburst",
+   "by": "Ryan Hodnett",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Common_Sunburst_Lichen_%28Xanthoria_parietina%29_-_Mobile%2C_Newfoundland_2019-08-09_%2801%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Common_Sunburst_Lichen_(Xanthoria_parietina)_-_Mobile,_Newfoundland_2019-08-09_(01).jpg",
+   "title": "SUNBURST",
+   "line1": "Common sunburst lichen spreading over rock in Mobile, Newfoundland.",
+   "line2": "9 August 2019  ·  Ryan Hodnett  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.55,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "06-brown-saucers",
+   "by": "Ryan Hodnett",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Lichen_-_Kitchener%2C_Ontario_08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lichen_-_Kitchener,_Ontario_08.jpg",
+   "title": "BROWN SAUCERS",
+   "line1": "A leafy lichen on old wood in Kitchener, Ontario, set with brown spore saucers.",
+   "line2": "6 May 2018  ·  Ryan Hodnett  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  }
+ ],
+ "screensaver": {
+  "from": "03-red-caps",
+  "args": [
+   "--box",
+   "0.12,0.0,0.95,1.0",
+   "--hide",
+   "0.58,0.84,1,1",
+   "--detail",
+   "2",
+   "--mean",
+   "0.4",
+   "--edges",
+   "0.5",
+   "--color",
+   "theme"
+  ]
+ }
+}

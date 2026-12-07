@@ -25,7 +25,7 @@ eggs (grainy at screen size), a small skipper's egg (soft), and the eggs of thre
 purple-edged copper's.
 
 ```
-src/build clutch       # the photos (~45 MB) download once into ~/.cache/omarchy-themes/clutch
+src/build clutch       # the photos (~38 MB) download once into ~/.cache/omarchy-themes/clutch
 ./install clutch
 omarchy theme set clutch
 ```

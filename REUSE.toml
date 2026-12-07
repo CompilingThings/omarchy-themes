@@ -2409,6 +2409,60 @@ SPDX-FileCopyrightText = "NASA/JPL-Caltech/MSSS"
 SPDX-License-Identifier = "LicenseRef-NASA-Media"
 
 [[annotations]]
+path = "themes/rock-bloom/backgrounds/01-pixie-cup.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Ryan Hodnett"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/rock-bloom/backgrounds/02-black-cups.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Ryan Hodnett"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/rock-bloom/backgrounds/03-red-caps.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Dmytro Leontyev"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/rock-bloom/backgrounds/04-rock-rosette.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Felix Schumm"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/rock-bloom/backgrounds/05-sunburst.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Ryan Hodnett"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/rock-bloom/backgrounds/06-brown-saucers.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Ryan Hodnett"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["themes/rock-bloom/screensaver.txt", "docs/images/screensavers/rock-bloom.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Dmytro Leontyev"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/rock-bloom/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "Ryan Hodnett"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "docs/images/rock-bloom.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Ryan Hodnett"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
 path = "themes/scale-wing/backgrounds/01-painted-lady.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla"
@@ -3665,11 +3719,11 @@ SPDX-License-Identifier = "CC-BY-2.0"
 [[annotations]]
 path = "docs/images/screensavers.jpg"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Aurora Storlazzi", "Bernard Dupont", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "David Linstead", "Didier Descouens", "Diego Delso", "ESA/DLR/FU Berlin", "Gary Ladd / KPNO / NOIRLab / NSF / AURA", "Gilles San Martin", "Ivar Leidus", "Janek Lass", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Massimo Brizzi", "Mikron86", "NASA (photo: Jim Irwin)", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, J. DePasquale (STScI)", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NASA/SDO, AIA", "NIAID", "Paul Harrison", "Sam Droege, USGS Bee Inventory and Monitoring Lab", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Syed07", "Sylwiaxak", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)", "karode13 (Mushroom Observer)"]
+SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Aurora Storlazzi", "Bernard Dupont", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "David Linstead", "Didier Descouens", "Diego Delso", "Dmytro Leontyev", "ESA/DLR/FU Berlin", "Gary Ladd / KPNO / NOIRLab / NSF / AURA", "Gilles San Martin", "Ivar Leidus", "Janek Lass", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Massimo Brizzi", "Mikron86", "NASA (photo: Jim Irwin)", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, J. DePasquale (STScI)", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NASA/SDO, AIA", "NIAID", "Paul Harrison", "Sam Droege, USGS Bee Inventory and Monitoring Lab", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Syed07", "Sylwiaxak", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)", "karode13 (Mushroom Observer)"]
 SPDX-License-Identifier = "CC-BY-2.0 AND CC-BY-4.0 AND CC-BY-SA-2.0 AND CC-BY-SA-3.0 AND CC-BY-SA-3.0-IGO AND CC-BY-SA-4.0 AND CC0-1.0 AND LicenseRef-NASA-Media AND LicenseRef-USGS-Public-Domain"
 
 [[annotations]]
 path = "docs/images/gallery.jpg"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "Brian Gratwicke", "Bruno C. Vellutini", "David Linstead", "Didier Descouens", "Diego Delso", "ESA & NASA/Solar Orbiter/EUI Team, E. Kraaikamp (ROB)", "Ermell", "Irina Klimova, Microcosmos lab", "Ivar Leidus", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Luisa Demarchi, Ilaria Bertocchi, Alessandra Oberto", "MarekMiś", "Massimo Brizzi", "Mikron86", "NASA", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, A. Pagan (STScI)", "NASA/JPL-Caltech/MSSS", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NIAID", "Rollingskyphoto", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Sándor Bancsó", "U.S. Forest Service, Alaska Region", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)"]
+SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "Brian Gratwicke", "Bruno C. Vellutini", "David Linstead", "Didier Descouens", "Diego Delso", "ESA & NASA/Solar Orbiter/EUI Team, E. Kraaikamp (ROB)", "Ermell", "Irina Klimova, Microcosmos lab", "Ivar Leidus", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Luisa Demarchi, Ilaria Bertocchi, Alessandra Oberto", "MarekMiś", "Massimo Brizzi", "Mikron86", "NASA", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, A. Pagan (STScI)", "NASA/JPL-Caltech/MSSS", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NIAID", "Rollingskyphoto", "Ryan Hodnett", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Sándor Bancsó", "U.S. Forest Service, Alaska Region", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)"]
 SPDX-License-Identifier = "CC-BY-2.0 AND CC-BY-4.0 AND CC-BY-SA-3.0 AND CC-BY-SA-3.0-IGO AND CC-BY-SA-4.0 AND CC0-1.0 AND LicenseRef-NASA-Media AND LicenseRef-USGS-Public-Domain"

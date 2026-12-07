@@ -24,7 +24,7 @@ are crystal facets and metal flecks, sharp at 1:1. Left out: an etched Gibeon sl
 (grainy at screen size), and a Muonionalusta end cut that went soft when cut closer to keep a finger out.
 
 ```
-src/build star-iron       # the photos (~45 MB) download once into ~/.cache/omarchy-themes/star-iron
+src/build star-iron       # the photos (~35 MB) download once into ~/.cache/omarchy-themes/star-iron
 ./install star-iron
 omarchy theme set star-iron
 ```

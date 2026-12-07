@@ -1,0 +1,49 @@
+mode = "dark"
+
+# Rock Bloom: lichens up close, fungus and alga living as one: the branching stalks of a Cladonia, a grey lichen
+# crowded with black-lined cups, the scarlet caps of Cladonia coccifera, the crinkled fruiting bodies of a rock
+# lichen from Afghanistan, common sunburst lichen on Newfoundland rock and a leafy lichen set with brown saucers.
+# A slate-black background, pale lichen-white text, sunburst orange as the accent and the window border turning
+# from it into lichen sage.
+
+accent = "#F08A1E"
+selection = "#2A1D10"
+muted = "#5E645F"
+
+background = "#0A0C0B"
+dark_background = "#070908"
+darker_background = "#030404"
+lighter_background = "#1A1E1C"
+
+foreground = "#EEF1EC"
+dark_foreground = "#A0A8A2"
+light_foreground = "#D4DAD4"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Sunburst orange turning to lichen sage
+hyprland_active_border = "rgba(f08a1eff) rgba(a8c8a4ff) 45deg"
+hyprland_inactive_border = "rgba(1a1e1ccc)"
+
+# red: the scarlet caps of Cladonia coccifera, wallpaper 03
+red = "#E8343A"
+# orange: common sunburst lichen, wallpaper 05
+orange = "#F08A1E"
+# yellow: the rock rosette's crinkled rims, wallpaper 04
+yellow = "#E8C070"
+# green: the pale sage of the leafy lichen, wallpaper 06
+green = "#A8C8A4"
+# cyan: a cool partner to the lichen sage
+cyan = "#88C8C0"
+# blue: the grey-blue lichen with black cups, wallpaper 02
+blue = "#8CA8C8"
+# magenta: a warm partner to the scarlet caps
+magenta = "#C88AB0"
+# brown: the brown saucers, wallpaper 06
+brown = "#9A5A2C"
+
+bright_red = "#F6A8A8"
+bright_yellow = "#F4E0B4"
+bright_green = "#D2E6D0"
+bright_cyan = "#C4E8E2"
+bright_blue = "#C8D8EA"
+bright_magenta = "#E6C8DA"

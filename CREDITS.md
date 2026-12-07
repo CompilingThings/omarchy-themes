@@ -557,6 +557,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `2-korolev-crater` (`src/asciiart.py`), so by ESA/DLR/FU Berlin, CC BY-SA 3.0 IGO, like that wallpaper.
 
+## Rock Bloom
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-pixie-cup.jpg` | Ryan Hodnett | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Pixie_Cup_Lichen_(Cladonia_sp.)_-_Killarney,_Ontario_2018-09-13_(01).jpg) |
+| `02-black-cups.jpg` | Ryan Hodnett | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Lichen_-_London,_Ontario.jpg) |
+| `03-red-caps.jpg` | Dmytro Leontyev | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Lichen_Cladonia_coccifera.jpg) |
+| `04-rock-rosette.jpg` | Felix Schumm | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Rhizoplaca_melanophthalma_apothecia.jpg) |
+| `05-sunburst.jpg` | Ryan Hodnett | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Common_Sunburst_Lichen_(Xanthoria_parietina)_-_Mobile,_Newfoundland_2019-08-09_(01).jpg) |
+| `06-brown-saucers.jpg` | Ryan Hodnett | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Lichen_-_Kitchener,_Ontario_08.jpg) |
+
+`screensaver.txt`: text art of `03-red-caps` (`src/asciiart.py`), so by Dmytro Leontyev, CC BY 4.0, like that wallpaper.
+
 ## Scale Wing
 
 | Wallpaper | By | Licence | Source |
