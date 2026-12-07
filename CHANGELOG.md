@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Star Iron: meteorites cut, polished and etched: four pallasites (Tibet, Imilac, Hassi el Biod 2, Admire under a
+  microscope; Steve Jurvetson) and the crystal bands of the Seymchan and Laguna Manantiales irons (James St. John,
+  Daderot); olivine gold and etched steel blue, with its own screensaver
 - Clutch: six insect eggs up close, most of them half a millimetre across: southern armyworm eggs (USGS, public
   domain), a common rose butterfly's egg, and Gilles San Martin's focus stacks of marsh fritillary, purple-edged
   copper, chalkhill blue and ladybird eggs; fritillary gold and armyworm mint, with its own screensaver

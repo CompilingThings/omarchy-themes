@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Star Iron: meteorites cut, polished and etched: the olivine-and-metal slices of four pallasites (Tibet, Imilac,
+# Hassi el Biod 2 and Admire under a microscope) and the crossing crystal bands of two iron meteorites, Seymchan and
+# Laguna Manantiales. A near-black iron background, cool steel-white text, olivine gold as the accent and the window
+# border turning from it into etched steel blue.
+
+accent = "#E8B23A"
+selection = "#272114"
+muted = "#5D626A"
+
+background = "#0A0B0D"
+dark_background = "#07080A"
+darker_background = "#030304"
+lighter_background = "#1A1C20"
+
+foreground = "#ECEEF1"
+dark_foreground = "#9EA3AB"
+light_foreground = "#D2D6DC"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Olivine gold turning to etched steel blue
+hyprland_active_border = "rgba(e8b23aff) rgba(8aa6ccff) 45deg"
+hyprland_inactive_border = "rgba(1a1c20cc)"
+
+# red: rust in the cracks of Laguna Manantiales and Hassi el Biod 2, wallpapers 03 and 06
+red = "#D8643A"
+# orange: the Imilac olivine, wallpaper 02
+orange = "#E08C30"
+# yellow: the Tibet pallasite's backlit olivine, wallpaper 01
+yellow = "#E8B23A"
+# green: the green olivine of the Admire pallasite, wallpaper 04
+green = "#A8BE3E"
+# cyan: the blue mineral veins in the Admire pallasite, wallpaper 04
+cyan = "#5CC8D8"
+# blue: the etched steel of the Seymchan slice, wallpaper 05
+blue = "#8AA6CC"
+# magenta: the violet sheen on the Admire pallasite, wallpaper 04
+magenta = "#B88AC8"
+# brown: the Hassi el Biod 2 olivine, wallpaper 03
+brown = "#9A6A34"
+
+bright_red = "#F0B49C"
+bright_yellow = "#F6DE9E"
+bright_green = "#D6E2A2"
+bright_cyan = "#B6E8F0"
+bright_blue = "#C8D6EA"
+bright_magenta = "#DCC6E6"

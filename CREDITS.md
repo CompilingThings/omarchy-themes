@@ -694,6 +694,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `01-sunflower` (`src/asciiart.py`), so by Brandon Antonio Segura Torres & Priscilla Vieto Bonilla, CC BY-SA 4.0, like that wallpaper.
 
+## Star Iron
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-tibet-pallasite.jpg` | Steve Jurvetson | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:%22Tibet%22_Pallasite_Meteorite_Macro_Zooms_(52286391947).jpg) |
+| `02-imilac.jpg` | Steve Jurvetson | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Imilac_meteorite_slice_(53893615988).jpg) |
+| `03-hassi-el-biod.jpg` | Steve Jurvetson | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Hassi_el_Biod_2_(HeB_002)_%E2%80%94_a_rare_ungrouped_pallasite_from_a_unique_parent_body_(52286211206).jpg) |
+| `04-admire.jpg` | Steve Jurvetson | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Admire_Pallasite_Meteorite_%E2%80%94_5x_Macro_-5_(50867091783).jpg) |
+| `05-seymchan.jpg` | James St. John | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Seymchan_Meteorite_2.jpg) |
+| `06-laguna-manantiales.jpg` | Daderot | CC0 1.0 (public domain) | [source](https://commons.wikimedia.org/wiki/File:Laguna_Manantiales_iron_meteorite,_Santa_Cruz,_Argentina,_1945,_showing_Widmanstatten_pattern_-_Springfield_Science_Museum_-_Springfield,_MA_-_DSC03394.JPG) |
+
+`screensaver.txt`: text art of `01-tibet-pallasite` (`src/asciiart.py`), so by Steve Jurvetson, CC BY 2.0, like that wallpaper.
+
 ## Stardust
 
 | Wallpaper | By | Licence | Source |

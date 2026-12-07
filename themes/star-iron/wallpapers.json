@@ -1,0 +1,116 @@
+{
+ "accent": "#E8B23A",
+ "wallpapers": [
+  {
+   "file": "01-tibet-pallasite",
+   "by": "Steve Jurvetson",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%22Tibet%22_Pallasite_Meteorite_Macro_Zooms_%2852286391947%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%22Tibet%22_Pallasite_Meteorite_Macro_Zooms_(52286391947).jpg",
+   "title": "TIBET PALLASITE",
+   "line1": "A slice of the Tibet pallasite lit from behind: olivine crystals set in nickel-iron.",
+   "line2": "14 August 2022  ·  Steve Jurvetson  ·  CC BY 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "02-imilac",
+   "by": "Steve Jurvetson",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Imilac_meteorite_slice_%2853893615988%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Imilac_meteorite_slice_(53893615988).jpg",
+   "title": "IMILAC",
+   "line1": "A slice of the Imilac pallasite from Chile's Atacama Desert, gold olivine in a web of metal.",
+   "line2": "7 June 2024  ·  Steve Jurvetson  ·  CC BY 2.0",
+   "crop": [
+    0.62,
+    0.52,
+    1.6
+   ],
+   "panel": true
+  },
+  {
+   "file": "03-hassi-el-biod",
+   "by": "Steve Jurvetson",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Hassi_el_Biod_2_%28HeB_002%29_%E2%80%94_a_rare_ungrouped_pallasite_from_a_unique_parent_body_%2852286211206%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hassi_el_Biod_2_(HeB_002)_%E2%80%94_a_rare_ungrouped_pallasite_from_a_unique_parent_body_(52286211206).jpg",
+   "title": "HASSI EL BIOD 2",
+   "line1": "A rare pallasite found in Algeria in 2021, from an asteroid no other meteorite comes from.",
+   "line2": "14 August 2022  ·  Steve Jurvetson  ·  CC BY 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1.25
+   ],
+   "panel": true
+  },
+  {
+   "file": "04-admire",
+   "by": "Steve Jurvetson",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Admire_Pallasite_Meteorite_%E2%80%94_5x_Macro_-5_%2850867091783%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Admire_Pallasite_Meteorite_%E2%80%94_5x_Macro_-5_(50867091783).jpg",
+   "title": "ADMIRE",
+   "line1": "The Admire pallasite five times magnified: olivine from where an asteroid's core met its mantle.",
+   "line2": "4 October 2020  ·  Steve Jurvetson  ·  CC BY 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "05-seymchan",
+   "by": "James St. John",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Seymchan_Meteorite_2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Seymchan_Meteorite_2.jpg",
+   "title": "SEYMCHAN",
+   "line1": "An etched slice of the Seymchan meteorite, its iron crystals grown over millions of years.",
+   "line2": "22 January 2019  ·  James St. John  ·  CC BY 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "06-laguna-manantiales",
+   "by": "Daderot",
+   "licence": "CC0-1.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Laguna_Manantiales_iron_meteorite%2C_Santa_Cruz%2C_Argentina%2C_1945%2C_showing_Widmanstatten_pattern_-_Springfield_Science_Museum_-_Springfield%2C_MA_-_DSC03394.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Laguna_Manantiales_iron_meteorite,_Santa_Cruz,_Argentina,_1945,_showing_Widmanstatten_pattern_-_Springfield_Science_Museum_-_Springfield,_MA_-_DSC03394.JPG",
+   "title": "LAGUNA MANANTIALES",
+   "line1": "Iron meteorite found in Argentina in 1945, etched: its crystals cross like a lattice. Springfield Science Museum.",
+   "line2": "19 December 2012  ·  Daderot  ·  CC0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  }
+ ],
+ "screensaver": {
+  "from": "01-tibet-pallasite",
+  "args": [
+   "--box",
+   "0.22,0.12,0.72,0.82",
+   "--detail",
+   "2",
+   "--mean",
+   "0.5",
+   "--edges",
+   "0.4",
+   "--color",
+   "theme"
+  ]
+ }
+}
