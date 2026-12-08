@@ -8,6 +8,10 @@ picture or colour a patch).
 
 ### Added
 
+- Honey Trap: carnivorous plants up close: round-leaved sundews with glue-tipped tentacles, a sundew leaf ringed by
+  glassy hairs, Venus flytraps, ants in a flytrap and a white pitcher plant (Tero Karppinen, Bernard Dupont,
+  incidencematrix, Björn S., Judy Gallagher, Benjamin Didier CC0); sundew red and flytrap green, with its own
+  screensaver
 - Shell Cabinet: seashells photographed like a museum drawer, each from five or six sides on black: a marbled cone, a
   tiger cowry, a Venus comb murex, a Madras harp, an orange thorny oyster and Gualtieri's sundial (H. Zell); cowry
   amber and harp coral, with its own screensaver

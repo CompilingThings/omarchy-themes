@@ -338,6 +338,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `06-heart-panorama` (`src/asciiart.py`), so by Sergio Bertazzo, CC BY-SA 4.0, like that wallpaper.
 
+## Honey Trap
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-round-leaved-sundew.jpg` | Tero Karppinen | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:-Drosera_rotundifolia_15_20230705-A7201912JPG-_(53024499878).jpg) |
+| `02-dewy-tentacles.jpg` | Bernard Dupont | CC BY-SA 2.0 | [source](https://commons.wikimedia.org/wiki/File:Round-leaved_Sundew_(Drosera_rotundifolia)_close-up_(9410374944).jpg) |
+| `03-glass-hairs.jpg` | incidencematrix | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Drosera_Tentacles_(12283186674).jpg) |
+| `04-venus-flytrap.jpg` | Björn S. | CC BY-SA 2.0 | [source](https://commons.wikimedia.org/wiki/File:Ruhr-Uni_Bochum_10.09.2017_Venus_flytrap_-_Dionaea_muscipula_(23786172198).jpg) |
+| `05-flytrap-and-ants.jpg` | Judy Gallagher | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Venus_Flytrap_with_Ant_-_Dionaea_muscipula,_Green_Swamp_Preserve,_Supply,_North_Carolina,_April_29,_2023_(53260015480).jpg) |
+| `06-white-pitcher.jpg` | Benjamin Didier | CC0 1.0 (public domain) | [source](https://commons.wikimedia.org/wiki/File:Sarracenia-leucophylla_2026-01-28.png) |
+
+`screensaver.txt`: text art of `06-white-pitcher` (`src/asciiart.py`), so by Benjamin Didier, CC0 1.0 (public domain), like that wallpaper.
+
 ## Household
 
 | Wallpaper | By | Licence | Source |

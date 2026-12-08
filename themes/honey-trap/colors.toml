@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Honey Trap: carnivorous plants up close: the red, glue-tipped tentacles of round-leaved sundews, a sundew leaf
+# ringed with glassy hairs, Venus flytraps open and waiting, ants inside one, and the red-veined mouth of a white
+# pitcher plant. A deep bog-black background, warm white text, sundew red as the accent and the window border
+# turning from it into flytrap green.
+
+accent = "#EE4A3A"
+selection = "#2C1512"
+muted = "#5E6456"
+
+background = "#0A0C08"
+dark_background = "#070806"
+darker_background = "#030403"
+lighter_background = "#1A1E16"
+
+foreground = "#F0F2EA"
+dark_foreground = "#A2A898"
+light_foreground = "#D6DACE"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Sundew red turning to flytrap green
+hyprland_active_border = "rgba(ee4a3aff) rgba(a8d044ff) 45deg"
+hyprland_inactive_border = "rgba(1a1e16cc)"
+
+# red: the sundew's tentacles, wallpapers 01 and 02
+red = "#EE4A3A"
+# orange: the warm light behind the sundew, wallpaper 01
+orange = "#F0882E"
+# yellow: the flytrap's open leaves, wallpaper 05
+yellow = "#E2D24A"
+# green: the green behind the sundew, wallpaper 02
+green = "#A8D044"
+# cyan: the clear hairs of the sundew leaf, wallpaper 03
+cyan = "#88CCC0"
+# blue: a cool partner to the bog greens
+blue = "#88A8D0"
+# magenta: the pitcher plant's veins, wallpaper 06
+magenta = "#D2508A"
+# brown: the inside of the Venus flytrap, wallpaper 04
+brown = "#8E3A2A"
+
+bright_red = "#F6B0A6"
+bright_yellow = "#F2EAAE"
+bright_green = "#D8EAAA"
+bright_cyan = "#C4E8E2"
+bright_blue = "#C6D6EC"
+bright_magenta = "#ECB8CE"
