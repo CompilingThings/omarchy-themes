@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Radiolaria: the glass skeletons of radiolarians under the microscope: a spiral disc, a spiked star, a horned sphere,
+  a lantern, a cross and a sphere on a spine, fossils from Barbados lit white on black (Picturepest, Andreas Drews);
+  glass blue and pale violet, with its own screensaver
 - Ink: octopus, cuttlefish and squid up close: an octopus eye, a cuttlefish's W-shaped pupil, a flamboyant cuttlefish,
   a blue-ringed octopus and bigfin reef squid at night (Sylke Rohrlach, Olivier Dugornay, Rickard Zerpe); blue-ring
   blue and cuttlefish gold, with its own screensaver

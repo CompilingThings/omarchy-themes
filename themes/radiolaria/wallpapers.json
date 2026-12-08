@@ -1,0 +1,167 @@
+{
+ "accent": "#8CCCF2",
+ "wallpapers": [
+  {
+   "file": "01-spiral-disc",
+   "by": "Picturepest",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Stylodicta_clavata_-_Radiolarian_%2835523791595%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stylodicta_clavata_-_Radiolarian_(35523791595).jpg",
+   "title": "SPIRAL DISC",
+   "line1": "The glass skeleton of a radiolarian, a disc of rings and spines, 250x, from Barbados sea-floor mud.",
+   "line2": "21 April 2017  ·  Picturepest  ·  CC BY 2.0",
+   "fit": {
+    "field": "#000000",
+    "box": [
+     0.14,
+     0.157,
+     0.856,
+     0.863
+    ],
+    "h": 0.86,
+    "w": 0.76,
+    "x": 0.42,
+    "y": 0.5,
+    "feather": 0.03,
+    "cutout": true
+   }
+  },
+  {
+   "file": "02-spiked-star",
+   "by": "Andreas Drews",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Radiolarian_-_Dorataspida_sp.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Radiolarian_-_Dorataspida_sp.jpg",
+   "title": "SPIKED STAR",
+   "line1": "A fossil radiolarian (Dorataspida), one cell with a skeleton of glass, about 32-35 million years old.",
+   "line2": "23 July 2017  ·  Andreas Drews  ·  CC BY 2.0",
+   "fit": {
+    "field": "#000000",
+    "box": [
+     0.135,
+     0.128,
+     0.857,
+     0.832
+    ],
+    "h": 0.86,
+    "w": 0.76,
+    "x": 0.42,
+    "y": 0.5,
+    "feather": 0.03
+   }
+  },
+  {
+   "file": "03-horned-sphere",
+   "by": "Picturepest",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Radiolarian_Stylosphaera_flexuosa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Radiolarian_Stylosphaera_flexuosa.jpg",
+   "title": "HORNED SPHERE",
+   "line1": "A radiolarian (Stylosphaera flexuosa) with two long curved horns, 250x, Barbados, about 32-35 million years old.",
+   "line2": "1 April 2018  ·  Picturepest  ·  CC BY 2.0",
+   "fit": {
+    "field": "#000000",
+    "box": [
+     0.091,
+     0.246,
+     0.873,
+     0.806
+    ],
+    "h": 0.62,
+    "w": 0.76,
+    "x": 0.42,
+    "y": 0.5,
+    "feather": 0.03
+   }
+  },
+  {
+   "file": "04-lantern",
+   "by": "Picturepest",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Podocyrtis_papalis_-_Radiolarian_%2836721107223%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Podocyrtis_papalis_-_Radiolarian_(36721107223).jpg",
+   "title": "GLASS LANTERN",
+   "line1": "A radiolarian (Podocyrtis papalis) shaped like a lantern, 400x, Barbados, about 32-35 million years old.",
+   "line2": "24 July 2017  ·  Picturepest  ·  CC BY 2.0",
+   "fit": {
+    "field": "#000000",
+    "box": [
+     0.181,
+     0.216,
+     0.823,
+     0.773
+    ],
+    "h": 0.76,
+    "w": 0.76,
+    "x": 0.42,
+    "y": 0.5,
+    "feather": 0.03
+   }
+  },
+  {
+   "file": "05-cross",
+   "by": "Picturepest",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Hiastriatum_quaternarium_Ehrenberg_-_Radiolarian_%2834470658441%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hiastriatum_quaternarium_Ehrenberg_-_Radiolarian_(34470658441).jpg",
+   "title": "GLASS CROSS",
+   "line1": "A radiolarian (Hiastriatum quaternarium) with four arms, 250x, Barbados, about 32-35 million years old.",
+   "line2": "20 April 2017  ·  Picturepest  ·  CC BY 2.0",
+   "fit": {
+    "field": "#000000",
+    "box": [
+     0.089,
+     0.174,
+     0.891,
+     0.835
+    ],
+    "h": 0.88,
+    "w": 0.76,
+    "x": 0.42,
+    "y": 0.5,
+    "feather": 0.03
+   }
+  },
+  {
+   "file": "06-sphere-on-a-spine",
+   "by": "Picturepest",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Stylosphaera_coronata_laevis%2C_Ehrenberg_1873_-_Radiolarian_-_400x_%2830333222325%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stylosphaera_coronata_laevis,_Ehrenberg_1873_-_Radiolarian_-_400x_(30333222325).jpg",
+   "title": "SPHERE ON A SPINE",
+   "line1": "A radiolarian (Stylosphaera coronata laevis), a sieve-like ball on a long spine, 400x, from Barbados.",
+   "line2": "29 September 2016  ·  Picturepest  ·  CC BY 2.0",
+   "fit": {
+    "field": "#000000",
+    "box": [
+     0.264,
+     0.131,
+     0.738,
+     0.865
+    ],
+    "h": 0.9,
+    "w": 0.76,
+    "x": 0.42,
+    "y": 0.5,
+    "feather": 0.03
+   }
+  }
+ ],
+ "screensaver": {
+  "from": "01-spiral-disc",
+  "args": [
+   "--box",
+   "0.05,0.0,0.75,1.0",
+   "--hide",
+   "0.5,0.84,1,1",
+   "--detail",
+   "2",
+   "--mean",
+   "0.4",
+   "--edges",
+   "0.5",
+   "--color",
+   "theme"
+  ]
+ }
+}

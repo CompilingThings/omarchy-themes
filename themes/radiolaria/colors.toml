@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Radiolaria: the glass skeletons of radiolarians, single cells of the ocean plankton, under the microscope: a disc
+# of rings and spines, a spiked star, a sphere with two curved horns, a lantern, a cross and a sphere on a spine, all
+# fossils from Barbados about 32-35 million years old, lit white on black. A pure black background, cool white text,
+# glass blue as the accent and the window border turning from it into a pale violet.
+
+accent = "#8CCCF2"
+selection = "#18242E"
+muted = "#5C6270"
+
+background = "#050506"
+dark_background = "#030304"
+darker_background = "#010101"
+lighter_background = "#16181C"
+
+foreground = "#EEF0F2"
+dark_foreground = "#A0A4AC"
+light_foreground = "#D2D4DA"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Glass blue turning to pale violet
+hyprland_active_border = "rgba(8cccf2ff) rgba(b49cf0ff) 45deg"
+hyprland_inactive_border = "rgba(16181ccc)"
+
+# red: a soft coral, beside the cool colours
+red = "#E8707E"
+# orange: a warm amber, beside the cool colours
+orange = "#EAA470"
+# yellow: a pale straw
+yellow = "#E2D08A"
+# green: a sea green
+green = "#7CCCA0"
+# cyan: the glass blue of the accent
+cyan = "#8CCCF2"
+# blue: a deeper glass blue
+blue = "#7C9CF0"
+# magenta: the pale violet of the border
+magenta = "#B49CF0"
+# brown: the sediment the fossils come from
+brown = "#A8947E"
+
+bright_red = "#F4BCC4"
+bright_yellow = "#F2EAC6"
+bright_green = "#C2E8D2"
+bright_cyan = "#C6E6F8"
+bright_blue = "#C4D2F8"
+bright_magenta = "#DCD0F8"

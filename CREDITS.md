@@ -620,6 +620,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `08-citric-acid-star` (`src/asciiart.py`), so by Alexander Klepnev, CC BY 4.0, like that wallpaper.
 
+## Radiolaria
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-spiral-disc.jpg` | Picturepest | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Stylodicta_clavata_-_Radiolarian_(35523791595).jpg) |
+| `02-spiked-star.jpg` | Andreas Drews | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Radiolarian_-_Dorataspida_sp.jpg) |
+| `03-horned-sphere.jpg` | Picturepest | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Radiolarian_Stylosphaera_flexuosa.jpg) |
+| `04-lantern.jpg` | Picturepest | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Podocyrtis_papalis_-_Radiolarian_(36721107223).jpg) |
+| `05-cross.jpg` | Picturepest | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Hiastriatum_quaternarium_Ehrenberg_-_Radiolarian_(34470658441).jpg) |
+| `06-sphere-on-a-spine.jpg` | Picturepest | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Stylosphaera_coronata_laevis,_Ehrenberg_1873_-_Radiolarian_-_400x_(30333222325).jpg) |
+
+`screensaver.txt`: text art of `01-spiral-disc` (`src/asciiart.py`), so by Picturepest, CC BY 2.0, like that wallpaper.
+
 ## Red Planet
 
 | Wallpaper | By | Licence | Source |
