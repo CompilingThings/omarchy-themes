@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Fanworm: worms that live in tubes and catch their food with feathery plumes: yellow Christmas tree worms, a
+# feather duster banded in violet and white, a red tube worm on black, a Christmas tree worm in a brain coral, blue
+# Christmas trees on a reef and a banded feather duster in Hawaii. A deep reef-black background, warm white text,
+# Christmas-tree yellow as the accent and the window border turning from it into Christmas-tree blue.
+
+accent = "#F2C431"
+selection = "#2C2612"
+muted = "#5C6070"
+
+background = "#090A0E"
+dark_background = "#06070A"
+darker_background = "#030305"
+lighter_background = "#1A1C24"
+
+foreground = "#F2F2EE"
+dark_foreground = "#A4A6AE"
+light_foreground = "#D6D8DC"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Christmas-tree yellow turning to Christmas-tree blue
+hyprland_active_border = "rgba(f2c431ff) rgba(4e8eeaff) 45deg"
+hyprland_inactive_border = "rgba(1a1c24cc)"
+
+# red: the red tube worm's plume, wallpaper 03
+red = "#F0604A"
+# orange: the brain coral, wallpaper 04
+orange = "#F0A03C"
+# yellow: the yellow Christmas tree worms, wallpaper 01
+yellow = "#F2C431"
+# green: the green reef behind the blue Christmas trees, wallpaper 05
+green = "#8CCC6A"
+# cyan: the water behind the yellow worms, wallpaper 01
+cyan = "#5CC8D8"
+# blue: the blue Christmas tree worms, wallpaper 05
+blue = "#4E8EEA"
+# magenta: the violet bands of the feather duster, wallpaper 02
+magenta = "#A878E0"
+# brown: the banded feather duster, wallpaper 06
+brown = "#A87850"
+
+bright_red = "#F6B6AA"
+bright_yellow = "#F6E8AE"
+bright_green = "#CCE8BC"
+bright_cyan = "#B6E8EE"
+bright_blue = "#BCD2F6"
+bright_magenta = "#DACAF4"

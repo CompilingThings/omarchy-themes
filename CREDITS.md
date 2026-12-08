@@ -273,6 +273,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `07-mycena-clarkeana` (`src/asciiart.py`), so by karode13 (Mushroom Observer), CC BY-SA 3.0, like that wallpaper.
 
+## Fanworm
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-yellow-christmas-tree.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Gusano_%C3%A1rbol_de_Navidad_(Spirobranchus_giganteus),_Anilao,_Filipinas,_2023-08-25,_DD_190-191_FS.jpg) |
+| `02-feather-duster.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Gusano_plumero_tropical_(Sabellastarte_spectabilis),_Anilao,_Filipinas,_2023-08-22,_DD_244.jpg) |
+| `03-red-serpula.jpg` | Olivier Dugornay (Ifremer) | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Serpule_(Serpula_vermicularis)_en_rade_de_Brest_(Ifremer_00555-66731_-_43636).jpg) |
+| `04-on-brain-coral.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Gusano_%C3%A1rbol_de_Navidad_(Spirobranchus_giganteus),_San_Pedro,_Belice,_2025-12-17,_DD_102.jpg) |
+| `05-blue-christmas-trees.jpg` | Bernard Dupont | CC BY-SA 2.0 | [source](https://commons.wikimedia.org/wiki/File:Christmas_Tree_Worms_(Spirobranchus_giganteus)_-_Coral_Alley,_Pulau_Bohayan,_Sabah,_Malaysia.jpg) |
+| `06-hawaii-feather-duster.jpg` | Narrissa Spies | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Feather_duster_worm_hawaii.JPG) |
+
+`screensaver.txt`: text art of `03-red-serpula` (`src/asciiart.py`), so by Olivier Dugornay (Ifremer), CC BY 4.0, like that wallpaper.
+
 ## Front Line
 
 | Wallpaper | By | Licence | Source |

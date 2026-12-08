@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Fanworm: worms that live in tubes and feed with feathery plumes: yellow and blue Christmas tree worms, feather
+  dusters and a red tube worm (Diego Delso, Olivier Dugornay, Bernard Dupont, Narrissa Spies); Christmas-tree yellow
+  and blue, with its own screensaver
 - Blue Fleet: the drifters of the open ocean surface: a Portuguese man o' war, blue buttons, a by-the-wind sailor, a
   glowing pyrosome and the violet sea snail that hunts them (Fernando Losada Rodríguez, Timothy A. Gonsalves, Evan
   Baldonado, Nick Hobgood, Adityamadhav83, H. Zell); man o' war pink and blue button blue, with its own screensaver

@@ -1,0 +1,118 @@
+{
+ "accent": "#F2C431",
+ "wallpapers": [
+  {
+   "file": "01-yellow-christmas-tree",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Gusano_%C3%A1rbol_de_Navidad_%28Spirobranchus_giganteus%29%2C_Anilao%2C_Filipinas%2C_2023-08-25%2C_DD_190-191_FS.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gusano_%C3%A1rbol_de_Navidad_(Spirobranchus_giganteus),_Anilao,_Filipinas,_2023-08-25,_DD_190-191_FS.jpg",
+   "title": "CHRISTMAS TREE WORMS",
+   "line1": "Two yellow Christmas tree worms, their spiral plumes out to feed, at Anilao, Philippines.",
+   "line2": "25 August 2023  ·  Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "02-feather-duster",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Gusano_plumero_tropical_%28Sabellastarte_spectabilis%29%2C_Anilao%2C_Filipinas%2C_2023-08-22%2C_DD_244.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gusano_plumero_tropical_(Sabellastarte_spectabilis),_Anilao,_Filipinas,_2023-08-22,_DD_244.jpg",
+   "title": "FEATHER DUSTER WORM",
+   "line1": "The fan of a feather duster worm, banded in violet and white, at Anilao, Philippines.",
+   "line2": "22 August 2023  ·  Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "03-red-serpula",
+   "by": "Olivier Dugornay (Ifremer)",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Serpule_%28Serpula_vermicularis%29_en_rade_de_Brest_%28Ifremer_00555-66731_-_43636%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Serpule_(Serpula_vermicularis)_en_rade_de_Brest_(Ifremer_00555-66731_-_43636).jpg",
+   "title": "RED TUBE WORM",
+   "line1": "A red tube worm (Serpula) with its plume open and its trumpet-shaped lid raised, Brest, France.",
+   "line2": "Uploaded 17 January 2012  ·  Olivier Dugornay (Ifremer)  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "04-on-brain-coral",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Gusano_%C3%A1rbol_de_Navidad_%28Spirobranchus_giganteus%29%2C_San_Pedro%2C_Belice%2C_2025-12-17%2C_DD_102.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gusano_%C3%A1rbol_de_Navidad_(Spirobranchus_giganteus),_San_Pedro,_Belice,_2025-12-17,_DD_102.jpg",
+   "title": "ON A BRAIN CORAL",
+   "line1": "A Christmas tree worm living in a brain coral at San Pedro, Belize. It is a worm, not a plant.",
+   "line2": "17 December 2025  ·  Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "05-blue-christmas-trees",
+   "by": "Bernard Dupont",
+   "licence": "CC-BY-SA-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Christmas_Tree_Worms_%28Spirobranchus_giganteus%29_-_Coral_Alley%2C_Pulau_Bohayan%2C_Sabah%2C_Malaysia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_Tree_Worms_(Spirobranchus_giganteus)_-_Coral_Alley,_Pulau_Bohayan,_Sabah,_Malaysia.jpg",
+   "title": "BLUE CHRISTMAS TREES",
+   "line1": "Blue Christmas tree worms among striped ones at Coral Alley, Pulau Bohayan, Sabah, Malaysia.",
+   "line2": "4 February 2010  ·  Bernard Dupont  ·  CC BY-SA 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "06-hawaii-feather-duster",
+   "by": "Narrissa Spies",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Feather_duster_worm_hawaii.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Feather_duster_worm_hawaii.JPG",
+   "title": "BANDED FEATHER DUSTER",
+   "line1": "A feather duster worm's crown of banded tentacles at Kewalo, Hawaii.",
+   "line2": "10 January 2014  ·  Narrissa Spies  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  }
+ ],
+ "screensaver": {
+  "from": "03-red-serpula",
+  "args": [
+   "--box",
+   "0.15,0.0,0.88,1.0",
+   "--hide",
+   "0.5,0.84,1,1",
+   "--detail",
+   "2",
+   "--mean",
+   "0.4",
+   "--edges",
+   "0.5",
+   "--color",
+   "theme"
+  ]
+ }
+}

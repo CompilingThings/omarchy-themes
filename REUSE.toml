@@ -1137,6 +1137,60 @@ SPDX-FileCopyrightText = "U.S. Forest Service, Alaska Region"
 SPDX-License-Identifier = "CC-BY-2.0"
 
 [[annotations]]
+path = "themes/fanworm/backgrounds/01-yellow-christmas-tree.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/fanworm/backgrounds/02-feather-duster.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/fanworm/backgrounds/03-red-serpula.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Olivier Dugornay (Ifremer)"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/fanworm/backgrounds/04-on-brain-coral.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/fanworm/backgrounds/05-blue-christmas-trees.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Bernard Dupont"
+SPDX-License-Identifier = "CC-BY-SA-2.0"
+
+[[annotations]]
+path = "themes/fanworm/backgrounds/06-hawaii-feather-duster.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Narrissa Spies"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["themes/fanworm/screensaver.txt", "docs/images/screensavers/fanworm.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Olivier Dugornay (Ifremer)"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/fanworm/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "docs/images/fanworm.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
 path = "themes/front-line/backgrounds/01-killer-cell.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "NIAID"
@@ -4043,7 +4097,7 @@ SPDX-License-Identifier = "CC-BY-2.0"
 [[annotations]]
 path = "docs/images/screensavers.jpg"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Anitava Roy", "Aurora Storlazzi", "Benjamin Didier", "Bernard Dupont", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "David Linstead", "Didier Descouens", "Diego Delso", "Dmytro Leontyev", "ESA/DLR/FU Berlin", "Gary Ladd / KPNO / NOIRLab / NSF / AURA", "Gilles San Martin", "H. Zell", "Ivar Leidus", "Janek Lass", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Massimo Brizzi", "Mikron86", "NASA (photo: Jim Irwin)", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, J. DePasquale (STScI)", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NASA/SDO, AIA", "NIAID", "Nick Hobgood", "Paul Harrison", "Sam Droege, USGS Bee Inventory and Monitoring Lab", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Syed07", "Sylwiaxak", "USGS Bee Inventory and Monitoring Lab", "UnderwaterWorldSharedFreely", "VektorF", "Wilson A. Bentley (The Met)", "karode13 (Mushroom Observer)"]
+SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Anitava Roy", "Aurora Storlazzi", "Benjamin Didier", "Bernard Dupont", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "David Linstead", "Didier Descouens", "Diego Delso", "Dmytro Leontyev", "ESA/DLR/FU Berlin", "Gary Ladd / KPNO / NOIRLab / NSF / AURA", "Gilles San Martin", "H. Zell", "Ivar Leidus", "Janek Lass", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Massimo Brizzi", "Mikron86", "NASA (photo: Jim Irwin)", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, J. DePasquale (STScI)", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NASA/SDO, AIA", "NIAID", "Nick Hobgood", "Olivier Dugornay (Ifremer)", "Paul Harrison", "Sam Droege, USGS Bee Inventory and Monitoring Lab", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Syed07", "Sylwiaxak", "USGS Bee Inventory and Monitoring Lab", "UnderwaterWorldSharedFreely", "VektorF", "Wilson A. Bentley (The Met)", "karode13 (Mushroom Observer)"]
 SPDX-License-Identifier = "CC-BY-2.0 AND CC-BY-4.0 AND CC-BY-SA-2.0 AND CC-BY-SA-3.0 AND CC-BY-SA-3.0-IGO AND CC-BY-SA-4.0 AND CC0-1.0 AND LicenseRef-NASA-Media AND LicenseRef-USGS-Public-Domain"
 
 [[annotations]]
