@@ -52,6 +52,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `01-olivine` (`src/asciiart.py`), so by Strekeisen, CC BY-SA 4.0, like that wallpaper.
 
+## Blue Fleet
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-man-o-war.jpg` | Fernando Losada Rodríguez | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Physalia_physalis.009_-_Praia_do_Ril_(Burela).jpg) |
+| `02-blue-button.jpg` | Timothy A. Gonsalves | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Blue_Button_Porpita_Porpita_Uthandi_Jan21_D72_19405.jpg) |
+| `03-by-the-wind-sailor.jpg` | Evan Baldonado | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Beached_by-the-wind_sailor_(Velella_velella).jpg) |
+| `04-pyrosome.jpg` | Nick Hobgood | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Tunicate_off_Atauro_island.jpg) |
+| `05-blue-button-tentacles.jpg` | Adityamadhav83 | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:(Porpita_porpita)_Blue_button_in_Bay_of_Bengal_01.JPG) |
+| `06-violet-sea-snail.jpg` | H. Zell | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Janthina_janthina_01.JPG) |
+
+`screensaver.txt`: text art of `04-pyrosome` (`src/asciiart.py`), so by Nick Hobgood, CC BY-SA 3.0, like that wallpaper.
+
 ## Boardroom
 
 | Wallpaper | By | Licence | Source |

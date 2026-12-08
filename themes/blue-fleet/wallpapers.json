@@ -1,0 +1,120 @@
+{
+ "accent": "#E860B0",
+ "wallpapers": [
+  {
+   "file": "01-man-o-war",
+   "by": "Fernando Losada Rodríguez",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Physalia_physalis.009_-_Praia_do_Ril_%28Burela%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Physalia_physalis.009_-_Praia_do_Ril_(Burela).jpg",
+   "title": "PORTUGUESE MAN O' WAR",
+   "line1": "A Portuguese man o' war washed up at Praia do Ril, Burela, Galicia, Spain.",
+   "line2": "25 August 2024  ·  Fernando Losada Rodríguez  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "02-blue-button",
+   "by": "Timothy A. Gonsalves",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Blue_Button_Porpita_Porpita_Uthandi_Jan21_D72_19405.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Blue_Button_Porpita_Porpita_Uthandi_Jan21_D72_19405.jpg",
+   "title": "BLUE BUTTON FLOAT",
+   "line1": "The gas-filled float of a blue button, 1.5 cm across, at Uthandi Beach, Chennai, India.",
+   "line2": "4 January 2021  ·  Timothy A. Gonsalves  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1.25
+   ],
+   "panel": true
+  },
+  {
+   "file": "03-by-the-wind-sailor",
+   "by": "Evan Baldonado",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Beached_by-the-wind_sailor_%28Velella_velella%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beached_by-the-wind_sailor_(Velella_velella).jpg",
+   "title": "BY-THE-WIND SAILOR",
+   "line1": "A by-the-wind sailor, beached, its clear sail standing up from a blue float.",
+   "line2": "27 July 2014  ·  Evan Baldonado  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "04-pyrosome",
+   "by": "Nick Hobgood",
+   "licence": "CC-BY-SA-3.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Tunicate_off_Atauro_island.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tunicate_off_Atauro_island.jpg",
+   "title": "PYROSOME",
+   "line1": "A pyrosome, a drifting tube made of thousands of tiny animals, off Atauro Island, Timor-Leste.",
+   "line2": "23 July 2005  ·  Nick Hobgood  ·  CC BY-SA 3.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "05-blue-button-tentacles",
+   "by": "Adityamadhav83",
+   "licence": "CC-BY-SA-3.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/%28Porpita_porpita%29_Blue_button_in_Bay_of_Bengal_01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:(Porpita_porpita)_Blue_button_in_Bay_of_Bengal_01.JPG",
+   "title": "BLUE BUTTON",
+   "line1": "A blue button with its tentacles spread, Thotlakonda beach, Visakhapatnam, India.",
+   "line2": "24 December 2012  ·  Adityamadhav83  ·  CC BY-SA 3.0",
+   "crop": [
+    0.5,
+    0.5,
+    1.4
+   ],
+   "panel": true
+  },
+  {
+   "file": "06-violet-sea-snail",
+   "by": "H. Zell",
+   "licence": "CC-BY-SA-3.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Janthina_janthina_01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Janthina_janthina_01.JPG",
+   "title": "VIOLET SEA SNAIL",
+   "line1": "Shells of the violet sea snail, which floats on a raft of bubbles and eats the blue fleet.",
+   "line2": "31 December 2012  ·  H. Zell  ·  CC BY-SA 3.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.9,
+    "w": 0.84,
+    "x": 0.42,
+    "y": 0.5,
+    "feather": 0.03
+   }
+  }
+ ],
+ "screensaver": {
+  "from": "04-pyrosome",
+  "args": [
+   "--box",
+   "0.05,0.0,0.95,1.0",
+   "--hide",
+   "0.5,0.84,1,1",
+   "--detail",
+   "2",
+   "--mean",
+   "0.4",
+   "--edges",
+   "0.5",
+   "--color",
+   "theme"
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Blue Fleet: the drifters that live on the surface of the open ocean and wash up on beaches: a Portuguese man o'
+# war, the float of a blue button and a blue button with its tentacles spread, a by-the-wind sailor, a glowing
+# pyrosome in open water and the shells of the violet sea snail that hunts them. A deep ocean-black background, cool
+# white text, man o' war pink as the accent and the window border turning from it into blue button blue.
+
+accent = "#E860B0"
+selection = "#2C1528"
+muted = "#56607A"
+
+background = "#070A12"
+dark_background = "#05070D"
+darker_background = "#020407"
+lighter_background = "#161C2A"
+
+foreground = "#EEF2F8"
+dark_foreground = "#9EA8BC"
+light_foreground = "#D0D8E6"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Man o' war pink turning to blue button blue
+hyprland_active_border = "rgba(e860b0ff) rgba(4e9af0ff) 45deg"
+hyprland_inactive_border = "rgba(161c2acc)"
+
+# red: the pyrosome's red tips, wallpaper 04
+red = "#EE6060"
+# orange: the sand grains around the blue button, wallpaper 02
+orange = "#F0905A"
+# yellow: the pale sand, wallpaper 03
+yellow = "#E2C878"
+# green: the blue button's green rim, wallpaper 02
+green = "#5ED0A0"
+# cyan: the pyrosome's glow, wallpaper 04
+cyan = "#48C8E8"
+# blue: the blue button and the sailor's float, wallpapers 03 and 05
+blue = "#4E9AF0"
+# magenta: the man o' war's crest and the violet snail, wallpapers 01 and 06
+magenta = "#E860B0"
+# brown: the wet sand, wallpaper 01
+brown = "#A88A6A"
+
+bright_red = "#F6B4B4"
+bright_yellow = "#F2E6C2"
+bright_green = "#B4EAD2"
+bright_cyan = "#B0E8F6"
+bright_blue = "#BCD6F8"
+bright_magenta = "#F4BEDC"

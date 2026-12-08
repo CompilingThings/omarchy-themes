@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Blue Fleet: the drifters of the open ocean surface: a Portuguese man o' war, blue buttons, a by-the-wind sailor, a
+  glowing pyrosome and the violet sea snail that hunts them (Fernando Losada Rodríguez, Timothy A. Gonsalves, Evan
+  Baldonado, Nick Hobgood, Adityamadhav83, H. Zell); man o' war pink and blue button blue, with its own screensaver
 - Polyp: corals up close, the living animals: torch and hammer coral tentacles on a reef in the Philippines, orange
   sun coral polyps, a frogspawn coral's violet beads, a branching hammer and an open brain coral (Diego Delso, Bernard
   Dupont, Gdiggers, Ben Wagner, Will Thomas); frogspawn violet and sun coral orange, with its own screensaver
