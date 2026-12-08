@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Sea Star: starfish and their brittle-star cousins: a red knob sea star, basket stars, a common starfish up close and
+  the spotted arm of a Dalmatian sea star (Diego Delso, Seascapeza, Espen Rekdal, Peter Southwood); starfish orange
+  and red knob crimson, with its own screensaver
 - Fanworm: worms that live in tubes and feed with feathery plumes: yellow and blue Christmas tree worms, feather
   dusters and a red tube worm (Diego Delso, Olivier Dugornay, Bernard Dupont, Narrissa Spies); Christmas-tree yellow
   and blue, with its own screensaver

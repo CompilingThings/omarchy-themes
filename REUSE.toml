@@ -2979,6 +2979,60 @@ SPDX-FileCopyrightText = "Diego Delso"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
 
 [[annotations]]
+path = "themes/sea-star/backgrounds/01-red-knob.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/sea-star/backgrounds/02-basket-star.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Seascapeza"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/sea-star/backgrounds/03-common-starfish.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Espen Rekdal"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/sea-star/backgrounds/04-young-basket-star.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Peter Southwood"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/sea-star/backgrounds/05-dalmatian-arm.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/sea-star/backgrounds/06-five-arms.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Espen Rekdal"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["themes/sea-star/screensaver.txt", "docs/images/screensavers/sea-star.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Espen Rekdal"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/sea-star/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "docs/images/sea-star.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
 path = "themes/seahorse-valley/neovim.lua"
 precedence = "override"
 SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
@@ -4097,7 +4151,7 @@ SPDX-License-Identifier = "CC-BY-2.0"
 [[annotations]]
 path = "docs/images/screensavers.jpg"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Anitava Roy", "Aurora Storlazzi", "Benjamin Didier", "Bernard Dupont", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "David Linstead", "Didier Descouens", "Diego Delso", "Dmytro Leontyev", "ESA/DLR/FU Berlin", "Gary Ladd / KPNO / NOIRLab / NSF / AURA", "Gilles San Martin", "H. Zell", "Ivar Leidus", "Janek Lass", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Massimo Brizzi", "Mikron86", "NASA (photo: Jim Irwin)", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, J. DePasquale (STScI)", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NASA/SDO, AIA", "NIAID", "Nick Hobgood", "Olivier Dugornay (Ifremer)", "Paul Harrison", "Sam Droege, USGS Bee Inventory and Monitoring Lab", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Syed07", "Sylwiaxak", "USGS Bee Inventory and Monitoring Lab", "UnderwaterWorldSharedFreely", "VektorF", "Wilson A. Bentley (The Met)", "karode13 (Mushroom Observer)"]
+SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Anitava Roy", "Aurora Storlazzi", "Benjamin Didier", "Bernard Dupont", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "David Linstead", "Didier Descouens", "Diego Delso", "Dmytro Leontyev", "ESA/DLR/FU Berlin", "Espen Rekdal", "Gary Ladd / KPNO / NOIRLab / NSF / AURA", "Gilles San Martin", "H. Zell", "Ivar Leidus", "Janek Lass", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Massimo Brizzi", "Mikron86", "NASA (photo: Jim Irwin)", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, J. DePasquale (STScI)", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NASA/SDO, AIA", "NIAID", "Nick Hobgood", "Olivier Dugornay (Ifremer)", "Paul Harrison", "Sam Droege, USGS Bee Inventory and Monitoring Lab", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Syed07", "Sylwiaxak", "USGS Bee Inventory and Monitoring Lab", "UnderwaterWorldSharedFreely", "VektorF", "Wilson A. Bentley (The Met)", "karode13 (Mushroom Observer)"]
 SPDX-License-Identifier = "CC-BY-2.0 AND CC-BY-4.0 AND CC-BY-SA-2.0 AND CC-BY-SA-3.0 AND CC-BY-SA-3.0-IGO AND CC-BY-SA-4.0 AND CC0-1.0 AND LicenseRef-NASA-Media AND LicenseRef-USGS-Public-Domain"
 
 [[annotations]]

@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Sea Star: starfish and their brittle-star cousins: a red knob sea star, a large basket star with its arms coiled,
+# the spiny skin of a common starfish, a young basket star on a red sea fan, the spotted arm of a Dalmatian sea star
+# and a common starfish on black. A deep sea-floor black background, warm white text, starfish orange as the accent
+# and the window border turning from it into red knob crimson.
+
+accent = "#F28A3A"
+selection = "#2E1E14"
+muted = "#646070"
+
+background = "#0B0A0C"
+dark_background = "#070608"
+darker_background = "#030304"
+lighter_background = "#1E1B20"
+
+foreground = "#F4F0EC"
+dark_foreground = "#AAA4A4"
+light_foreground = "#DCD6D2"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Starfish orange turning to red knob crimson
+hyprland_active_border = "rgba(f28a3aff) rgba(e0466eff) 45deg"
+hyprland_inactive_border = "rgba(1e1b20cc)"
+
+# red: the red knob sea star, wallpaper 01
+red = "#E0466E"
+# orange: the common starfish, wallpaper 03
+orange = "#F28A3A"
+# yellow: the Dalmatian sea star's yellow ground, wallpaper 05
+yellow = "#EEC66A"
+# green: the green reef behind the young basket star, wallpaper 04
+green = "#5CC27A"
+# cyan: the teal sponge beside the Dalmatian sea star, wallpaper 05
+cyan = "#5CC4C0"
+# blue: the basket star's banded arms, wallpaper 02
+blue = "#6A8EE0"
+# magenta: the Dalmatian sea star's spots and the starfish on black, wallpapers 05 and 06
+magenta = "#C070D8"
+# brown: the basket star's centre disc, wallpaper 02
+brown = "#A8846A"
+
+bright_red = "#F4B4C4"
+bright_yellow = "#F6E6BE"
+bright_green = "#BCE6C6"
+bright_cyan = "#BAE6E4"
+bright_blue = "#C2D0F4"
+bright_magenta = "#E4C6F0"

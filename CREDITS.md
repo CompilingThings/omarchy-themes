@@ -692,6 +692,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `02-annas-sea-slug` (`src/asciiart.py`), so by Diego Delso, CC BY-SA 4.0, like that wallpaper.
 
+## Sea Star
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-red-knob.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Estrella_de_mar_de_espinas_rojas_(Protoreaster_linckii),_Zanz%C3%ADbar,_Tanzania,_2024-06-01,_DD_06.jpg) |
+| `02-basket-star.jpg` | Seascapeza | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Astrocladus_euryale_2.jpg) |
+| `03-common-starfish.jpg` | Espen Rekdal | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Asterias_rubens_03_Espen_Rekdal.jpg) |
+| `04-young-basket-star.jpg` | Peter Southwood | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Juvenile_basket_star_at_Sterretjies_Reef_PC220312.jpg) |
+| `05-dalmatian-arm.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Estrella_de_mar_florida_(Linckia_multifora),_Zanz%C3%ADbar,_Tanzania,_2024-05-31,_DD_46.jpg) |
+| `06-five-arms.jpg` | Espen Rekdal | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Asterias_rubens_02_Espen_Rekdal.jpg) |
+
+`screensaver.txt`: text art of `06-five-arms` (`src/asciiart.py`), so by Espen Rekdal, CC BY 4.0, like that wallpaper.
+
 ## Seahorse Valley
 
 | Wallpaper | By | Licence | Source |
