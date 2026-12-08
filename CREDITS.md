@@ -645,6 +645,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `neovim.lua`, `vscode.json`, `icons.theme`: from Omarchy's Tokyo Night theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
 
+## Shell Cabinet
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-marbled-cone.jpg` | H. Zell | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Conus_marmoreus_01.jpg) |
+| `02-tiger-cowry.jpg` | H. Zell | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Cypraea_tigris_01.JPG) |
+| `03-venus-comb.jpg` | H. Zell | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Murex_pecten_001.JPG) |
+| `04-madras-harp.jpg` | H. Zell | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Harpa_davidis_01.JPG) |
+| `05-thorny-oyster.jpg` | H. Zell | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Spondylus_variegatus_03.jpg) |
+| `06-sundial.jpg` | H. Zell | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Architectonica_gualtierii_01.JPG) |
+
+`screensaver.txt`: text art of `03-venus-comb` (`src/asciiart.py`), so by H. Zell, CC BY-SA 3.0, like that wallpaper.
+
 ## Slime Mould
 
 | Wallpaper | By | Licence | Source |

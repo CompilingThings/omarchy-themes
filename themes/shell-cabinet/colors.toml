@@ -1,0 +1,47 @@
+mode = "dark"
+
+# Shell Cabinet: seashells photographed like a museum drawer, each from five or six sides on black: a marbled cone,
+# a tiger cowry, a Venus comb murex, a Madras harp, an orange thorny oyster and Gualtieri's sundial. A true black
+# background, warm ivory text, cowry amber as the accent and the window border turning from it into harp coral.
+
+accent = "#E8A85C"
+selection = "#2A2014"
+muted = "#625C55"
+
+background = "#0A0908"
+dark_background = "#070606"
+darker_background = "#030303"
+lighter_background = "#1C1A18"
+
+foreground = "#F2ECE2"
+dark_foreground = "#A69E94"
+light_foreground = "#D8D0C4"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Cowry amber turning to harp coral
+hyprland_active_border = "rgba(e8a85cff) rgba(e06a50ff) 45deg"
+hyprland_inactive_border = "rgba(1c1a18cc)"
+
+# red: the Madras harp's ribs, wallpaper 04
+red = "#E06A50"
+# orange: the thorny oyster's spines, wallpaper 05
+orange = "#F2822A"
+# yellow: the tiger cowry and the cone's mouth, wallpapers 01 and 02
+yellow = "#E8C27A"
+# green: a soft partner to the ivory shells
+green = "#B4C08A"
+# cyan: a cool partner to the warm shells
+cyan = "#8CC4BC"
+# blue: a cool partner to the warm shells
+blue = "#8CA6C8"
+# magenta: the harp's pink, wallpaper 04
+magenta = "#D08C96"
+# brown: the sundial's brown flecks, wallpaper 06
+brown = "#9A6440"
+
+bright_red = "#F4B4A4"
+bright_yellow = "#F4E2BA"
+bright_green = "#DAE0C4"
+bright_cyan = "#C6E4E0"
+bright_blue = "#C8D6EA"
+bright_magenta = "#ECC8CE"

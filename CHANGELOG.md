@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Shell Cabinet: seashells photographed like a museum drawer, each from five or six sides on black: a marbled cone, a
+  tiger cowry, a Venus comb murex, a Madras harp, an orange thorny oyster and Gualtieri's sundial (H. Zell); cowry
+  amber and harp coral, with its own screensaver
 - Sea Garden: sea anemones: a corkscrew tentacle anemone, Red Sea clownfish in a magnificent anemone, a fish-eating
   anemone off California, a bubble-tip anemone, a plumose anemone and a Clark's anemonefish (Diego Delso, Emőke Dénes,
   UnderwaterWorldSharedFreely CC0); clownfish orange and bubble-tip teal, with its own screensaver

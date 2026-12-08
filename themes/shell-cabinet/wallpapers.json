@@ -1,0 +1,128 @@
+{
+ "accent": "#E8A85C",
+ "wallpapers": [
+  {
+   "file": "01-marbled-cone",
+   "by": "H. Zell",
+   "licence": "CC-BY-SA-3.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Conus_marmoreus_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Conus_marmoreus_01.jpg",
+   "title": "MARBLED CONE",
+   "line1": "A marbled cone, 9 cm long, from the Indo-Pacific: five views of one shell.",
+   "line2": "11 October 2010  ·  H. Zell  ·  CC BY-SA 3.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.9,
+    "w": 0.84,
+    "x": 0.42,
+    "y": 0.5,
+    "feather": 0.03
+   }
+  },
+  {
+   "file": "02-tiger-cowry",
+   "by": "H. Zell",
+   "licence": "CC-BY-SA-3.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Cypraea_tigris_01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Cypraea_tigris_01.JPG",
+   "title": "TIGER COWRY",
+   "line1": "A tiger cowry, 7.5 cm long, from the Indo-Pacific: its glossy back, sides and toothed mouth.",
+   "line2": "20 April 2011  ·  H. Zell  ·  CC BY-SA 3.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.9,
+    "w": 0.84,
+    "x": 0.42,
+    "y": 0.5,
+    "feather": 0.03
+   }
+  },
+  {
+   "file": "03-venus-comb",
+   "by": "H. Zell",
+   "licence": "CC-BY-SA-3.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Murex_pecten_001.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Murex_pecten_001.JPG",
+   "title": "VENUS COMB",
+   "line1": "A Venus comb murex, 13.5 cm long, from the Philippines, its spines like the teeth of a comb.",
+   "line2": "5 January 2011  ·  H. Zell  ·  CC BY-SA 3.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.9,
+    "w": 0.84,
+    "x": 0.42,
+    "y": 0.5,
+    "feather": 0.03
+   }
+  },
+  {
+   "file": "04-madras-harp",
+   "by": "H. Zell",
+   "licence": "CC-BY-SA-3.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Harpa_davidis_01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Harpa_davidis_01.JPG",
+   "title": "MADRAS HARP",
+   "line1": "A Madras harp, 6 cm long, from the Indian Ocean, ribbed like the strings of a harp.",
+   "line2": "30 July 2011  ·  H. Zell  ·  CC BY-SA 3.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.9,
+    "w": 0.84,
+    "x": 0.42,
+    "y": 0.5,
+    "feather": 0.03
+   }
+  },
+  {
+   "file": "05-thorny-oyster",
+   "by": "H. Zell",
+   "licence": "CC-BY-SA-3.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Spondylus_variegatus_03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spondylus_variegatus_03.jpg",
+   "title": "THORNY OYSTER",
+   "line1": "The orange form of a variegated thorny oyster, 6.6 cm high, from the Philippines.",
+   "line2": "2 June 2024  ·  H. Zell  ·  CC BY-SA 3.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.9,
+    "w": 0.76,
+    "x": 0.46,
+    "y": 0.5,
+    "feather": 0.03
+   }
+  },
+  {
+   "file": "06-sundial",
+   "by": "H. Zell",
+   "licence": "CC-BY-SA-3.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Architectonica_gualtierii_01.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Architectonica_gualtierii_01.JPG",
+   "title": "SUNDIAL",
+   "line1": "Gualtieri's sundial, a 3.5 cm snail shell from the Philippines, wound in a perfect flat spiral.",
+   "line2": "10 June 2018  ·  H. Zell  ·  CC BY-SA 3.0",
+   "fit": {
+    "field": "#000000",
+    "h": 0.9,
+    "w": 0.76,
+    "x": 0.46,
+    "y": 0.5,
+    "feather": 0.03
+   }
+  }
+ ],
+ "screensaver": {
+  "from": "03-venus-comb",
+  "args": [
+   "--box",
+   "0.1,0.05,0.72,0.95",
+   "--detail",
+   "2",
+   "--mean",
+   "0.4",
+   "--edges",
+   "0.5",
+   "--color",
+   "theme"
+  ]
+ }
+}
