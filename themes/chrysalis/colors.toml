@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Chrysalis: five butterflies and a moth between caterpillar and wings: a commander's pupa patterned like a dry
+# leaf, a common baron's see-through case, a psyche's pupa nearly ready to open, a monarch's jade chrysalis dotted
+# with gold, a lemon emigrant's slung from a stem and a black cutworm moth's on black. A deep leaf-black background,
+# warm white text, monarch gold as the accent and the window border turning from it into chrysalis jade.
+
+accent = "#E8A83A"
+selection = "#2A2112"
+muted = "#5C6458"
+
+background = "#090B09"
+dark_background = "#060807"
+darker_background = "#030403"
+lighter_background = "#191E1A"
+
+foreground = "#F0F2EC"
+dark_foreground = "#A0A89E"
+light_foreground = "#D4DAD2"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Monarch gold turning to chrysalis jade
+hyprland_active_border = "rgba(e8a83aff) rgba(9cd4b8ff) 45deg"
+hyprland_inactive_border = "rgba(191e1acc)"
+
+# red: the black cutworm's pupa, wallpaper 06
+red = "#E85A3C"
+# orange: the cutworm pupa's lighter end, wallpaper 06
+orange = "#E8803A"
+# yellow: the monarch's gold dots and the psyche's pupa, wallpapers 03 and 04
+yellow = "#E8C850"
+# green: the green behind the commander and the baron, wallpapers 01 and 02
+green = "#9CCC5C"
+# cyan: the monarch's jade chrysalis, wallpaper 04
+cyan = "#9CD4B8"
+# blue: the grey-blue behind the monarch, wallpaper 04
+blue = "#8CA8CC"
+# magenta: the violet sheen on the common baron's case, wallpaper 02
+magenta = "#C49ACC"
+# brown: the commander's dry-leaf pupa, wallpaper 01
+brown = "#A0582C"
+
+bright_red = "#F6B4A4"
+bright_yellow = "#F4E6B0"
+bright_green = "#D2E8B8"
+bright_cyan = "#CEECDE"
+bright_blue = "#C8D6EA"
+bright_magenta = "#E4D0EA"

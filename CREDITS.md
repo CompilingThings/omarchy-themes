@@ -92,6 +92,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `01-mouse-nose` (`src/asciiart.py`), so by David Linstead, CC BY 4.0, like that wallpaper.
 
+## Chrysalis
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-commander.jpg` | Anitava Roy | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:A_pupa_of_Moduza_procris_(Cramer,_1777)_-_Commander_WLB.jpg) |
+| `02-common-baron.jpg` | Anitava Roy | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:A_pupa_of_Euthalia_aconthea_(Cramer,_1777)_-_Common_Baron_WLB.jpg) |
+| `03-psyche.jpg` | Anitava Roy | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:A_Mature_pupa_of_Leptosia_nina_(Fabricius,_1793)_-_Psyche_WLB.jpg) |
+| `04-monarch.jpg` | Lorie Shaull | CC BY-SA 2.0 | [source](https://commons.wikimedia.org/wiki/File:Monarch_Chrysalis_(43207234835).jpg) |
+| `05-lemon-emigrant.jpg` | Ankit0908 | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Pupa_of_Catopsilia_pomona_(Fabricius,_1775)_-_Lemon_Emigrant_ANK6635.jpg) |
+| `06-black-cutworm.jpg` | USGS Bee Inventory and Monitoring Lab | USGS, U.S. public domain | [source](https://commons.wikimedia.org/wiki/File:Black_cutworm_pupae.jpg) |
+
+`screensaver.txt`: text art of `03-psyche` (`src/asciiart.py`), so by Anitava Roy, CC BY-SA 4.0, like that wallpaper.
+
 ## Clutch
 
 | Wallpaper | By | Licence | Source |

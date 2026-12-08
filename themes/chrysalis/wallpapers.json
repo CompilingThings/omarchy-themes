@@ -1,0 +1,120 @@
+{
+ "accent": "#E8A03A",
+ "wallpapers": [
+  {
+   "file": "01-commander",
+   "by": "Anitava Roy",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/A_pupa_of_Moduza_procris_%28Cramer%2C_1777%29_-_Commander_WLB.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_pupa_of_Moduza_procris_(Cramer,_1777)_-_Commander_WLB.jpg",
+   "title": "COMMANDER",
+   "line1": "The pupa of a commander butterfly, patterned like a dry leaf, hanging from a twig.",
+   "line2": "23 December 2023  ·  Anitava Roy  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "02-common-baron",
+   "by": "Anitava Roy",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/A_pupa_of_Euthalia_aconthea_%28Cramer%2C_1777%29_-_Common_Baron_WLB.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_pupa_of_Euthalia_aconthea_(Cramer,_1777)_-_Common_Baron_WLB.jpg",
+   "title": "COMMON BARON",
+   "line1": "The pupa of a common baron, its see-through case showing the wing folded inside.",
+   "line2": "28 February 2025  ·  Anitava Roy  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "03-psyche",
+   "by": "Anitava Roy",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/A_Mature_pupa_of_Leptosia_nina_%28Fabricius%2C_1793%29_-_Psyche_WLB.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_Mature_pupa_of_Leptosia_nina_(Fabricius,_1793)_-_Psyche_WLB.jpg",
+   "title": "PSYCHE",
+   "line1": "A mature pupa of the psyche, a small white butterfly, nearly ready to open.",
+   "line2": "19 December 2024  ·  Anitava Roy  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "04-monarch",
+   "by": "Lorie Shaull",
+   "licence": "CC-BY-SA-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Monarch_Chrysalis_%2843207234835%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Monarch_Chrysalis_(43207234835).jpg",
+   "title": "MONARCH",
+   "line1": "A monarch butterfly's jade chrysalis, its seam and spots shining gold.",
+   "line2": "18 August 2018  ·  Lorie Shaull  ·  CC BY-SA 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "05-lemon-emigrant",
+   "by": "Ankit0908",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Pupa_of_Catopsilia_pomona_%28Fabricius%2C_1775%29_-_Lemon_Emigrant_ANK6635.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pupa_of_Catopsilia_pomona_(Fabricius,_1775)_-_Lemon_Emigrant_ANK6635.jpg",
+   "title": "LEMON EMIGRANT",
+   "line1": "The pupa of a lemon emigrant, a yellow butterfly, slung from a stem by a silk thread.",
+   "line2": "20 November 2023  ·  Ankit0908  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "06-black-cutworm",
+   "by": "USGS Bee Inventory and Monitoring Lab",
+   "licence": "LicenseRef-USGS-Public-Domain",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Black_cutworm_pupae.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Black_cutworm_pupae.jpg",
+   "title": "BLACK CUTWORM",
+   "line1": "Pupa of the black cutworm, a moth whose caterpillars are a major crop pest in North America.",
+   "line2": "6 June 2014  ·  USGS Bee Lab  ·  U.S. public domain",
+   "fit": {
+    "field": "#000000",
+    "h": 0.9,
+    "w": 0.8,
+    "x": 0.46,
+    "y": 0.45,
+    "feather": 0.03
+   }
+  }
+ ],
+ "screensaver": {
+  "from": "03-psyche",
+  "args": [
+   "--box",
+   "0.1,0.1,0.85,1.0",
+   "--hide",
+   "0.48,0.74,1,1",
+   "--detail",
+   "2",
+   "--mean",
+   "0.4",
+   "--edges",
+   "0.5",
+   "--color",
+   "theme"
+  ]
+ }
+}

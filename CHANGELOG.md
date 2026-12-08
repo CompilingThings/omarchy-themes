@@ -8,6 +8,10 @@ picture or colour a patch).
 
 ### Added
 
+- Chrysalis: five butterflies and a moth between caterpillar and wings: a commander's dry-leaf pupa, a common baron's
+  see-through case, a psyche's pupa, a monarch's jade chrysalis, a lemon emigrant's on its silk thread and a black
+  cutworm moth's on black (Anitava Roy, Lorie Shaull, Ankit0908, USGS); monarch gold and chrysalis jade, with its own
+  screensaver
 - Honey Trap: carnivorous plants up close: round-leaved sundews with glue-tipped tentacles, a sundew leaf ringed by
   glassy hairs, Venus flytraps, ants in a flytrap and a white pitcher plant (Tero Karppinen, Bernard Dupont,
   incidencematrix, Björn S., Judy Gallagher, Benjamin Didier CC0); sundew red and flytrap green, with its own
