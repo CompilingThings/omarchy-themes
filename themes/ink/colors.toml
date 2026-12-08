@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Ink: octopus, cuttlefish and squid up close, the animals that change colour with their skin: an octopus eye, the
+# W-shaped pupil of a cuttlefish, a flamboyant cuttlefish, a greater blue-ringed octopus, the big eye of a reef squid
+# and a squid shining blue in the dark. An ink-black background, cool white text, blue-ring blue as the accent and the
+# window border turning from it into cuttlefish gold.
+
+accent = "#5A7CF4"
+selection = "#161C34"
+muted = "#5A607A"
+
+background = "#07080C"
+dark_background = "#050609"
+darker_background = "#020305"
+lighter_background = "#181B26"
+
+foreground = "#F0F0F4"
+dark_foreground = "#A2A6B4"
+light_foreground = "#D4D6DE"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Blue-ring blue turning to cuttlefish gold
+hyprland_active_border = "rgba(5a7cf4ff) rgba(f0a040ff) 45deg"
+hyprland_inactive_border = "rgba(181b26cc)"
+
+# red: the flamboyant cuttlefish's pink arm tips, wallpaper 03
+red = "#E85078"
+# orange: the flamboyant cuttlefish's yellow fringe and the octopus's skin, wallpapers 03 and 04
+orange = "#F0A040"
+# yellow: the cuttlefish's skin, wallpaper 02
+yellow = "#E8CC72"
+# green: the green sheen on the squid's head, wallpaper 06
+green = "#62C88C"
+# cyan: the squid's glowing arms, wallpaper 06
+cyan = "#52C6E4"
+# blue: the blue rings of the octopus, wallpaper 04
+blue = "#5A7CF4"
+# magenta: the squid's violet mantle, wallpaper 06
+magenta = "#B87AE6"
+# brown: the gloomy octopus's skin, wallpaper 01
+brown = "#AE8A60"
+
+bright_red = "#F6B6C8"
+bright_yellow = "#F4E6BE"
+bright_green = "#BCE8CE"
+bright_cyan = "#B6E6F4"
+bright_blue = "#C0CCF8"
+bright_magenta = "#E2CAF6"

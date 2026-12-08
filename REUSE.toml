@@ -1701,6 +1701,60 @@ SPDX-FileCopyrightText = "Alexander Klepnev"
 SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
+path = "themes/ink/backgrounds/01-octopus-eye.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Sylke Rohrlach"
+SPDX-License-Identifier = "CC-BY-SA-2.0"
+
+[[annotations]]
+path = "themes/ink/backgrounds/02-cuttlefish-eye.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Olivier Dugornay (Ifremer)"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/ink/backgrounds/03-flamboyant-cuttlefish.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Rickard Zerpe"
+SPDX-License-Identifier = "CC-BY-SA-2.0"
+
+[[annotations]]
+path = "themes/ink/backgrounds/04-blue-ringed-octopus.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Rickard Zerpe"
+SPDX-License-Identifier = "CC-BY-2.0"
+
+[[annotations]]
+path = "themes/ink/backgrounds/05-squid-eye.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Rickard Zerpe"
+SPDX-License-Identifier = "CC-BY-SA-2.0"
+
+[[annotations]]
+path = "themes/ink/backgrounds/06-squid-glow.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Rickard Zerpe"
+SPDX-License-Identifier = "CC-BY-SA-2.0"
+
+[[annotations]]
+path = ["themes/ink/screensaver.txt", "docs/images/screensavers/ink.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Rickard Zerpe"
+SPDX-License-Identifier = "CC-BY-SA-2.0"
+
+[[annotations]]
+path = "themes/ink/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "Sylke Rohrlach"
+SPDX-License-Identifier = "CC-BY-SA-2.0"
+
+[[annotations]]
+path = "docs/images/ink.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Sylke Rohrlach"
+SPDX-License-Identifier = "CC-BY-SA-2.0"
+
+[[annotations]]
 path = "themes/inner-space/backgrounds/01-hippocampus.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "Luisa Demarchi, Ilaria Bertocchi, Alessandra Oberto"
@@ -4151,11 +4205,11 @@ SPDX-License-Identifier = "CC-BY-2.0"
 [[annotations]]
 path = "docs/images/screensavers.jpg"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Anitava Roy", "Aurora Storlazzi", "Benjamin Didier", "Bernard Dupont", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "David Linstead", "Didier Descouens", "Diego Delso", "Dmytro Leontyev", "ESA/DLR/FU Berlin", "Espen Rekdal", "Gary Ladd / KPNO / NOIRLab / NSF / AURA", "Gilles San Martin", "H. Zell", "Ivar Leidus", "Janek Lass", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Massimo Brizzi", "Mikron86", "NASA (photo: Jim Irwin)", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, J. DePasquale (STScI)", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NASA/SDO, AIA", "NIAID", "Nick Hobgood", "Olivier Dugornay (Ifremer)", "Paul Harrison", "Sam Droege, USGS Bee Inventory and Monitoring Lab", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Syed07", "Sylwiaxak", "USGS Bee Inventory and Monitoring Lab", "UnderwaterWorldSharedFreely", "VektorF", "Wilson A. Bentley (The Met)", "karode13 (Mushroom Observer)"]
+SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Anitava Roy", "Aurora Storlazzi", "Benjamin Didier", "Bernard Dupont", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "David Linstead", "Didier Descouens", "Diego Delso", "Dmytro Leontyev", "ESA/DLR/FU Berlin", "Espen Rekdal", "Gary Ladd / KPNO / NOIRLab / NSF / AURA", "Gilles San Martin", "H. Zell", "Ivar Leidus", "Janek Lass", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Massimo Brizzi", "Mikron86", "NASA (photo: Jim Irwin)", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, J. DePasquale (STScI)", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NASA/SDO, AIA", "NIAID", "Nick Hobgood", "Olivier Dugornay (Ifremer)", "Paul Harrison", "Rickard Zerpe", "Sam Droege, USGS Bee Inventory and Monitoring Lab", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Syed07", "Sylwiaxak", "USGS Bee Inventory and Monitoring Lab", "UnderwaterWorldSharedFreely", "VektorF", "Wilson A. Bentley (The Met)", "karode13 (Mushroom Observer)"]
 SPDX-License-Identifier = "CC-BY-2.0 AND CC-BY-4.0 AND CC-BY-SA-2.0 AND CC-BY-SA-3.0 AND CC-BY-SA-3.0-IGO AND CC-BY-SA-4.0 AND CC0-1.0 AND LicenseRef-NASA-Media AND LicenseRef-USGS-Public-Domain"
 
 [[annotations]]
 path = "docs/images/gallery.jpg"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Anitava Roy", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "Brian Gratwicke", "Bruno C. Vellutini", "David Linstead", "Didier Descouens", "Diego Delso", "ESA & NASA/Solar Orbiter/EUI Team, E. Kraaikamp (ROB)", "Ermell", "Fernando Losada Rodríguez", "H. Zell", "Irina Klimova, Microcosmos lab", "Ivar Leidus", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Luisa Demarchi, Ilaria Bertocchi, Alessandra Oberto", "MarekMiś", "Massimo Brizzi", "Mikron86", "NASA", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, A. Pagan (STScI)", "NASA/JPL-Caltech/MSSS", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NIAID", "Rollingskyphoto", "Ryan Hodnett", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Sándor Bancsó", "Tero Karppinen", "U.S. Forest Service, Alaska Region", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)"]
-SPDX-License-Identifier = "CC-BY-2.0 AND CC-BY-4.0 AND CC-BY-SA-3.0 AND CC-BY-SA-3.0-IGO AND CC-BY-SA-4.0 AND CC0-1.0 AND LicenseRef-NASA-Media AND LicenseRef-USGS-Public-Domain"
+SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Anitava Roy", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "Brian Gratwicke", "Bruno C. Vellutini", "David Linstead", "Didier Descouens", "Diego Delso", "ESA & NASA/Solar Orbiter/EUI Team, E. Kraaikamp (ROB)", "Ermell", "Fernando Losada Rodríguez", "H. Zell", "Irina Klimova, Microcosmos lab", "Ivar Leidus", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Luisa Demarchi, Ilaria Bertocchi, Alessandra Oberto", "MarekMiś", "Massimo Brizzi", "Mikron86", "NASA", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, A. Pagan (STScI)", "NASA/JPL-Caltech/MSSS", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NIAID", "Rollingskyphoto", "Ryan Hodnett", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Sylke Rohrlach", "Sándor Bancsó", "Tero Karppinen", "U.S. Forest Service, Alaska Region", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)"]
+SPDX-License-Identifier = "CC-BY-2.0 AND CC-BY-4.0 AND CC-BY-SA-2.0 AND CC-BY-SA-3.0 AND CC-BY-SA-3.0-IGO AND CC-BY-SA-4.0 AND CC0-1.0 AND LicenseRef-NASA-Media AND LicenseRef-USGS-Public-Domain"

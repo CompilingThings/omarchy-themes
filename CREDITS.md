@@ -403,6 +403,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `03-stockings` (`src/asciiart.py`), so by Alexander Klepnev, CC BY 4.0, like that wallpaper.
 
+## Ink
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-octopus-eye.jpg` | Sylke Rohrlach | CC BY-SA 2.0 | [source](https://commons.wikimedia.org/wiki/File:Gloomy_Octopus-Octopus_tetricus_(9141230054).jpg) |
+| `02-cuttlefish-eye.jpg` | Olivier Dugornay (Ifremer) | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:Seiche_(Sepia_officinalis)_(Ifremer_00568-68009_-_25131).jpg) |
+| `03-flamboyant-cuttlefish.jpg` | Rickard Zerpe | CC BY-SA 2.0 | [source](https://commons.wikimedia.org/wiki/File:Flamboyant_cuttlefish_(Ascarosepion_pfefferi)_(14217841147).jpg) |
+| `04-blue-ringed-octopus.jpg` | Rickard Zerpe | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Greater_blue-ringed_octopus_(Hapalochlaena_lunulata).jpg) |
+| `05-squid-eye.jpg` | Rickard Zerpe | CC BY-SA 2.0 | [source](https://commons.wikimedia.org/wiki/File:Bigfin_reef_squid_(Sepioteuthis_lessoniana)_(14387776366).jpg) |
+| `06-squid-glow.jpg` | Rickard Zerpe | CC BY-SA 2.0 | [source](https://commons.wikimedia.org/wiki/File:Bigfin_reef_squid_(Sepioteuthis_lessoniana)_(32199935062).jpg) |
+
+`screensaver.txt`: text art of `05-squid-eye` (`src/asciiart.py`), so by Rickard Zerpe, CC BY-SA 2.0, like that wallpaper.
+
 ## Inner Space
 
 | Wallpaper | By | Licence | Source |

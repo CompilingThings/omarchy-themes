@@ -1,0 +1,118 @@
+{
+ "accent": "#5A7CF4",
+ "wallpapers": [
+  {
+   "file": "01-octopus-eye",
+   "by": "Sylke Rohrlach",
+   "licence": "CC-BY-SA-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Gloomy_Octopus-Octopus_tetricus_%289141230054%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gloomy_Octopus-Octopus_tetricus_(9141230054).jpg",
+   "title": "OCTOPUS EYE",
+   "line1": "The eye of a gloomy octopus up close, its pupil a narrow bar of black.",
+   "line2": "31 May 2013  ·  Sylke Rohrlach  ·  CC BY-SA 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "02-cuttlefish-eye",
+   "by": "Olivier Dugornay (Ifremer)",
+   "licence": "CC-BY-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Seiche_%28Sepia_officinalis%29_%28Ifremer_00568-68009_-_25131%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Seiche_(Sepia_officinalis)_(Ifremer_00568-68009_-_25131).jpg",
+   "title": "CUTTLEFISH EYE",
+   "line1": "The W-shaped pupil of a common cuttlefish, its skin speckled with colour cells.",
+   "line2": "Uploaded 3 September 2013  ·  Olivier Dugornay (Ifremer)  ·  CC BY 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "03-flamboyant-cuttlefish",
+   "by": "Rickard Zerpe",
+   "licence": "CC-BY-SA-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Flamboyant_cuttlefish_%28Ascarosepion_pfefferi%29_%2814217841147%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flamboyant_cuttlefish_(Ascarosepion_pfefferi)_(14217841147).jpg",
+   "title": "FLAMBOYANT CUTTLEFISH",
+   "line1": "A flamboyant cuttlefish flashing its colours at Anilao, Philippines.",
+   "line2": "26 May 2014  ·  Rickard Zerpe  ·  CC BY-SA 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "04-blue-ringed-octopus",
+   "by": "Rickard Zerpe",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Greater_blue-ringed_octopus_%28Hapalochlaena_lunulata%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Greater_blue-ringed_octopus_(Hapalochlaena_lunulata).jpg",
+   "title": "BLUE-RINGED OCTOPUS",
+   "line1": "A greater blue-ringed octopus. The bright rings are a warning: its bite is venomous.",
+   "line2": "1 September 2024  ·  Rickard Zerpe  ·  CC BY 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "05-squid-eye",
+   "by": "Rickard Zerpe",
+   "licence": "CC-BY-SA-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bigfin_reef_squid_%28Sepioteuthis_lessoniana%29_%2814387776366%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bigfin_reef_squid_(Sepioteuthis_lessoniana)_(14387776366).jpg",
+   "title": "BIGFIN REEF SQUID",
+   "line1": "The big eye of a bigfin reef squid at night, Indonesia.",
+   "line2": "2 January 2014  ·  Rickard Zerpe  ·  CC BY-SA 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "06-squid-glow",
+   "by": "Rickard Zerpe",
+   "licence": "CC-BY-SA-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Bigfin_reef_squid_%28Sepioteuthis_lessoniana%29_%2832199935062%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bigfin_reef_squid_(Sepioteuthis_lessoniana)_(32199935062).jpg",
+   "title": "SQUID IN THE DARK",
+   "line1": "A bigfin reef squid at night, its skin shining blue and green in the light, Halmahera, Indonesia.",
+   "line2": "4 January 2017  ·  Rickard Zerpe  ·  CC BY-SA 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  }
+ ],
+ "screensaver": {
+  "from": "05-squid-eye",
+  "args": [
+   "--box",
+   "0.0,0.0,0.8,1.0",
+   "--hide",
+   "0.6,0.86,1,1",
+   "--detail",
+   "2",
+   "--mean",
+   "0.4",
+   "--edges",
+   "0.5",
+   "--color",
+   "theme"
+  ]
+ }
+}

@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Ink: octopus, cuttlefish and squid up close: an octopus eye, a cuttlefish's W-shaped pupil, a flamboyant cuttlefish,
+  a blue-ringed octopus and bigfin reef squid at night (Sylke Rohrlach, Olivier Dugornay, Rickard Zerpe); blue-ring
+  blue and cuttlefish gold, with its own screensaver
 - Sea Star: starfish and their brittle-star cousins: a red knob sea star, basket stars, a common starfish up close and
   the spotted arm of a Dalmatian sea star (Diego Delso, Seascapeza, Espen Rekdal, Peter Southwood); starfish orange
   and red knob crimson, with its own screensaver
