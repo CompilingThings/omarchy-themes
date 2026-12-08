@@ -1,0 +1,118 @@
+{
+ "accent": "#B88AF2",
+ "wallpapers": [
+  {
+   "file": "01-torch-coral",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Coral_%28Euphyllia_glabrescens%29%2C_Anilao%2C_Filipinas%2C_2023-08-22%2C_DD_64.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Coral_(Euphyllia_glabrescens),_Anilao,_Filipinas,_2023-08-22,_DD_64.jpg",
+   "title": "TORCH CORAL",
+   "line1": "The white-tipped tentacles of a torch coral on a reef at Anilao, Philippines.",
+   "line2": "22 August 2023  ·  Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "02-hammer-coral",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Coral_%28Euphyllia_ancora%29%2C_Anilao%2C_Filipinas%2C_2023-08-22%2C_DD_77.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Coral_(Euphyllia_ancora),_Anilao,_Filipinas,_2023-08-22,_DD_77.jpg",
+   "title": "HAMMER CORAL",
+   "line1": "Hammer coral, each tentacle tipped like a small anchor, at Anilao, Philippines.",
+   "line2": "22 August 2023  ·  Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "03-sun-coral",
+   "by": "Bernard Dupont",
+   "licence": "CC-BY-SA-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Sun_Coral_%28Tubastrea_sp.%29_%286082720640%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sun_Coral_(Tubastrea_sp.)_(6082720640).jpg",
+   "title": "SUN CORAL",
+   "line1": "Orange sun coral polyps open to feed in the Lembeh Strait, Sulawesi, Indonesia.",
+   "line2": "16 October 2009  ·  Bernard Dupont  ·  CC BY-SA 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "04-frogspawn-coral",
+   "by": "Gdiggers",
+   "licence": "CC-BY-SA-3.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Euphyllia_divisa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Euphyllia_divisa.jpg",
+   "title": "FROGSPAWN CORAL",
+   "line1": "Frogspawn coral, its tentacles ending in clusters of violet beads.",
+   "line2": "26 February 2013  ·  Gdiggers  ·  CC BY-SA 3.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "05-branching-hammer",
+   "by": "Ben Wagner",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Euphyllia_paraancora_%2816285590286%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Euphyllia_paraancora_(16285590286).jpg",
+   "title": "BRANCHING HAMMER",
+   "line1": "Branching hammer coral glowing green and lilac in a small home aquarium.",
+   "line2": "10 December 2014  ·  Ben Wagner  ·  CC BY 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "06-open-brain-coral",
+   "by": "Will Thomas",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Trachyphyllia_geoffroyi_%2C_macro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Trachyphyllia_geoffroyi_,_macro.jpg",
+   "title": "OPEN BRAIN CORAL",
+   "line1": "The folded green flesh of an open brain coral, close up.",
+   "line2": "20 February 2010  ·  Will Thomas  ·  CC BY 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  }
+ ],
+ "screensaver": {
+  "from": "01-torch-coral",
+  "args": [
+   "--box",
+   "0.0,0.0,1.0,1.0",
+   "--hide",
+   "0.58,0.84,1,1",
+   "--detail",
+   "2",
+   "--mean",
+   "0.4",
+   "--edges",
+   "0.5",
+   "--color",
+   "theme"
+  ]
+ }
+}

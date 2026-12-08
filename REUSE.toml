@@ -2199,6 +2199,60 @@ SPDX-FileCopyrightText = "Ermell"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
 
 [[annotations]]
+path = "themes/polyp/backgrounds/01-torch-coral.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/polyp/backgrounds/02-hammer-coral.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/polyp/backgrounds/03-sun-coral.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Bernard Dupont"
+SPDX-License-Identifier = "CC-BY-SA-2.0"
+
+[[annotations]]
+path = "themes/polyp/backgrounds/04-frogspawn-coral.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Gdiggers"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = "themes/polyp/backgrounds/05-branching-hammer.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Ben Wagner"
+SPDX-License-Identifier = "CC-BY-2.0"
+
+[[annotations]]
+path = "themes/polyp/backgrounds/06-open-brain-coral.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Will Thomas"
+SPDX-License-Identifier = "CC-BY-2.0"
+
+[[annotations]]
+path = ["themes/polyp/screensaver.txt", "docs/images/screensavers/polyp.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/polyp/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "docs/images/polyp.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
 path = "themes/pond-drop/backgrounds/01-water-flea-birth.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "MarekMiś"

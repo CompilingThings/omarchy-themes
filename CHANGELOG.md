@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- Polyp: corals up close, the living animals: torch and hammer coral tentacles on a reef in the Philippines, orange
+  sun coral polyps, a frogspawn coral's violet beads, a branching hammer and an open brain coral (Diego Delso, Bernard
+  Dupont, Gdiggers, Ben Wagner, Will Thomas); frogspawn violet and sun coral orange, with its own screensaver
 - Chrysalis: five butterflies and a moth between caterpillar and wings: a commander's dry-leaf pupa, a common baron's
   see-through case, a psyche's pupa, a monarch's jade chrysalis, a lemon emigrant's on its silk thread and a black
   cutworm moth's on black (Anitava Roy, Lorie Shaull, Ankit0908, USGS); monarch gold and chrysalis jade, with its own

@@ -514,6 +514,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `02-flicker` (`src/asciiart.py`), so by Sam Droege, USGS Bee Inventory and Monitoring Lab, USGS, U.S. public domain, like that wallpaper.
 
+## Polyp
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-torch-coral.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Coral_(Euphyllia_glabrescens),_Anilao,_Filipinas,_2023-08-22,_DD_64.jpg) |
+| `02-hammer-coral.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Coral_(Euphyllia_ancora),_Anilao,_Filipinas,_2023-08-22,_DD_77.jpg) |
+| `03-sun-coral.jpg` | Bernard Dupont | CC BY-SA 2.0 | [source](https://commons.wikimedia.org/wiki/File:Sun_Coral_(Tubastrea_sp.)_(6082720640).jpg) |
+| `04-frogspawn-coral.jpg` | Gdiggers | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:Euphyllia_divisa.jpg) |
+| `05-branching-hammer.jpg` | Ben Wagner | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Euphyllia_paraancora_(16285590286).jpg) |
+| `06-open-brain-coral.jpg` | Will Thomas | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Trachyphyllia_geoffroyi_,_macro.jpg) |
+
+`screensaver.txt`: text art of `01-torch-coral` (`src/asciiart.py`), so by Diego Delso, CC BY-SA 4.0, like that wallpaper.
+
 ## Pond Drop
 
 | Wallpaper | By | Licence | Source |

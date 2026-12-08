@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Polyp: corals up close, the living animals rather than the stone: the white-tipped tentacles of a torch coral, a
+# hammer coral's anchor-shaped tips, orange sun coral polyps open to feed, a frogspawn coral's violet beads, a
+# branching hammer glowing green and lilac, and the folded green flesh of an open brain coral. A deep sea-black
+# background, cool white text, frogspawn violet as the accent and the window border turning from it into sun coral orange.
+
+accent = "#B88AF2"
+selection = "#241A34"
+muted = "#5A5E70"
+
+background = "#080A10"
+dark_background = "#06070C"
+darker_background = "#030406"
+lighter_background = "#181B26"
+
+foreground = "#EEF0F6"
+dark_foreground = "#A0A4B4"
+light_foreground = "#D2D6E2"
+bright_foreground = "#FFFFFF"
+
+# The focused window: Frogspawn violet turning to sun coral orange
+hyprland_active_border = "rgba(b88af2ff) rgba(f2a03aff) 45deg"
+hyprland_inactive_border = "rgba(181b26cc)"
+
+# red: the red crust behind the sun coral, wallpaper 03
+red = "#EE6A5A"
+# orange: the sun coral polyps, wallpaper 03
+orange = "#F2A03A"
+# yellow: the sun coral's tentacle tips, wallpaper 03
+yellow = "#E8CC5A"
+# green: the open brain coral, wallpaper 06
+green = "#8ED84E"
+# cyan: the branching hammer's green glow, wallpaper 05
+cyan = "#4ED8B8"
+# blue: the blue light of the aquarium, wallpaper 05
+blue = "#8AA6F0"
+# magenta: the frogspawn coral's violet beads, wallpaper 04
+magenta = "#B88AF2"
+# brown: the torch and hammer corals, wallpapers 01 and 02
+brown = "#A8784E"
+
+bright_red = "#F6B6AC"
+bright_yellow = "#F4E8B4"
+bright_green = "#CCEEAE"
+bright_cyan = "#B4EEE0"
+bright_blue = "#C8D4F6"
+bright_magenta = "#DCC8F8"
