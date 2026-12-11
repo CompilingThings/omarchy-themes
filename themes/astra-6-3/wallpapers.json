@@ -1,0 +1,70 @@
+{
+ "accent": "#FF8FCF",
+ "screensaver": {
+  "from": "3-thinking",
+  "args": [
+   "--box",
+   "0.33,0.30,0.67,0.715",
+   "--gamma",
+   "1.5",
+   "--level",
+   "0.45"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-coming-soon",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/astra/build.py",
+   "title": "COMING SOON",
+   "line1": "“Introducing GPT-6.3 Astra. Our most capable model ever. Again. Allegedly.” Countdown: 00:00:00:00."
+  },
+  {
+   "file": "2-benchmarks",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/astra/build.py",
+   "title": "BENCHMARKS",
+   "line1": "GPT-6.3 Astra beats every benchmark: 892 (source: trust me), on benchmarks it made up and graded itself."
+  },
+  {
+   "file": "3-thinking",
+   "format": "mp4",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/astra/build.py",
+   "title": "THINKING",
+   "line1": "“When is GPT-6.3 actually coming out?” The dot pulses. Thought for 3 weeks."
+  },
+  {
+   "file": "4-the-road",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/astra/build.py",
+   "title": "THE ROAD",
+   "line1": "Rumored, leaked, leaked again, “testers”, vague-posted, soon™, still soon™ (you are here). Hype: shipped. Model: not shipped."
+  },
+  {
+   "file": "5-roadmap",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/astra/build.py",
+   "title": "ROADMAP",
+   "line1": "GPT-5 shipped (the one with the chart), GPT-6.2 Astra shipped; 6.3 Astra soon™; Pro Max sooner, $200 a month; Pro Max Ultra $2,000; AGI next week, probably."
+  },
+  {
+   "file": "6-at-capacity",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/astra/build.py",
+   "title": "AT CAPACITY",
+   "line1": "GPT-6.3 Astra is experiencing unprecedented hype and zero releases. Please try again in 2027."
+  }
+ ]
+}

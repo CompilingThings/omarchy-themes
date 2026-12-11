@@ -8,6 +8,10 @@ picture or colour a patch).
 
 ### Added
 
+- Astra 6.3: a parody of OpenAI's GPT-6.3 Astra, the model that was everywhere in December 2026 except released:
+  six fake OpenAI launch pages drawn here with headless Chromium (src/astra): coming soon, an off-the-chart
+  benchmark, a thinking dot that moves (a 2.4 s loop), the road of leaks, the roadmap and at capacity; black and
+  hype pink, with its own screensaver
 - Radiolaria: the glass skeletons of radiolarians under the microscope: a spiral disc, a spiked star, a horned sphere,
   a lantern, a cross and a sphere on a spine, fossils from Barbados lit white on black (Picturepest, Andreas Drews);
   glass blue and pale violet, with its own screensaver

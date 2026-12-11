@@ -35,6 +35,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `01-volvox` (`src/asciiart.py`), so by Massimo Brizzi, CC BY 4.0, like that wallpaper.
 
+## Astra 6.3
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-coming-soon.png` | CompilingThings | CC BY 4.0 | made with `src/astra/build.py` |
+| `2-benchmarks.png` | CompilingThings | CC BY 4.0 | made with `src/astra/build.py` |
+| `3-thinking.mp4` | CompilingThings | CC BY 4.0 | made with `src/astra/build.py` |
+| `4-the-road.png` | CompilingThings | CC BY 4.0 | made with `src/astra/build.py` |
+| `5-roadmap.png` | CompilingThings | CC BY 4.0 | made with `src/astra/build.py` |
+| `6-at-capacity.png` | CompilingThings | CC BY 4.0 | made with `src/astra/build.py` |
+
+`screensaver.txt`: text art of `3-thinking` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
 ## Bedrock
 
 | Wallpaper | By | Licence | Source |

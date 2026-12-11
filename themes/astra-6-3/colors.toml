@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Astra 6.3: a parody of OpenAI's GPT-6.3 Astra, the model that was everywhere in December 2026 except released:
+# leaks, "testers say", a benchmark score from nowhere and no announcement. Six fake launch pages in their style:
+# black pages, big clean type and the soft blue-violet-pink-peach launch glow. Black background, zinc greys, the hype
+# pink as the accent and the window border running through the launch gradient.
+
+accent = "#FF8FCF"
+selection = "#2A1F3D"
+muted = "#52525B"
+
+background = "#0A0A0B"
+dark_background = "#050506"
+darker_background = "#000000"
+lighter_background = "#18181B"
+
+foreground = "#F4F4F5"
+dark_foreground = "#A1A1AA"
+light_foreground = "#D4D4D8"
+bright_foreground = "#FFFFFF"
+
+# The focused window: the launch glow, blue into hype pink
+hyprland_active_border = "rgba(8ab4ffff) rgba(ff8fcfff) 45deg"
+hyprland_inactive_border = "rgba(18181bcc)"
+
+# red: "at capacity" red, softened
+red = "#FF6B81"
+# orange: the peach end of the launch gradient
+orange = "#FFB37A"
+# yellow: a warm gold
+yellow = "#F5D97A"
+# green: a mint, the colour of a release that shipped
+green = "#7EE0A8"
+# cyan: a pale sky blue
+cyan = "#7FD6F0"
+# blue: the blue start of the launch gradient
+blue = "#8AB4FF"
+# magenta: the violet middle of the launch gradient
+magenta = "#B79CFF"
+# brown: a muted bronze
+brown = "#B08968"
+
+bright_red = "#FFB3BF"
+bright_yellow = "#FAEBB8"
+bright_green = "#BDF0D2"
+bright_cyan = "#BFEAF8"
+bright_blue = "#C4D8FF"
+bright_magenta = "#DCCEFF"
