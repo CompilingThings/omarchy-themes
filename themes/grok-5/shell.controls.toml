@@ -1,0 +1,27 @@
+[controls]
+normal-color        = "#F5F5F5"
+normal-fill-alpha   = 0.03
+normal-border       = "#C0E6F2"
+normal-border-width = 1
+normal-border-alpha = 0.30
+
+hover-cursor-color        = "#FF6A1A"
+hover-cursor-fill-alpha   = 0.10
+hover-cursor-border       = "#FF6A1A"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.6
+
+focus-color        = "#FF6A1A"
+focus-fill-alpha   = 0.10
+focus-border       = "#FF6A1A"
+focus-border-width = 1
+focus-border-alpha = 0.9
+
+selected-color        = "#FF6A1A"
+selected-fill-alpha   = 0.16
+selected-border       = "#FF6A1A"
+selected-border-width = 0
+selected-border-alpha = 1.0
+
+pressed-fill-alpha   = 0.25
+selection-fill-alpha = 0.40

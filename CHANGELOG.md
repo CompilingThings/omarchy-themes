@@ -8,6 +8,10 @@ picture or colour a patch).
 
 ### Added
 
+- Grok 5: a parody of xAI's Grok 5, promised "before the end of this year" in August 2025 and given four more
+  dates since: six pages drawn here with headless Chromium (src/grok): crushingly good, a launch countdown that scrubs
+  at zero (a 4 s loop), approaching 5, new name same Grok, nutrition facts and the mission board; black and launch
+  orange, with its own screensaver
 - Astra 6.3: a parody of OpenAI's GPT-6.3 Astra, the model that was everywhere in December 2026 except released:
   six fake OpenAI launch pages drawn here with headless Chromium (src/astra): coming soon, an off-the-chart
   benchmark, a thinking dot that moves (a 2.4 s loop), the road of leaks, the roadmap and at capacity; black and

@@ -1,0 +1,70 @@
+{
+ "accent": "#FF6A1A",
+ "screensaver": {
+  "from": "1-crushingly-good",
+  "args": [
+   "--box",
+   "0.27,0.24,0.73,0.47",
+   "--gamma",
+   "1.4",
+   "--level",
+   "0.45"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-crushingly-good",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/grok/build.py",
+   "title": "CRUSHINGLY GOOD",
+   "line1": "“Grok 5: out before the end of this year and it will be crushingly good.” Said 7 August 2025. It is now December 2026."
+  },
+  {
+   "file": "2-launch",
+   "format": "mp4",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/grok/build.py",
+   "title": "LAUNCH ATTEMPT #5",
+   "line1": "A countdown that reaches zero, scrubs and resets to two weeks, forever (a 4 s loop)."
+  },
+  {
+   "file": "3-approaching-five",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/grok/build.py",
+   "title": "APPROACHING GROK 5",
+   "line1": "Grok 4.20, 4.5, 4.6, 4.7, 4.8 (beta), 4.9, 4.99, 4.999…: closer every month, never 5."
+  },
+  {
+   "file": "4-new-name",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/grok/build.py",
+   "title": "NEW NAME. SAME GROK.",
+   "line1": "xAI, X.AI Holdings, bought by SpaceX, SpaceXAI, SpaceXSI. New names in 2026: 2. Grok 5s shipped: 0."
+  },
+  {
+   "file": "5-nutrition-facts",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/grok/build.py",
+   "title": "NUTRITION FACTS",
+   "line1": "Grok 5, serving size 1 promise: 6 trillion parameters (claimed), release dates met 0%, may contain traces of GPT."
+  },
+  {
+   "file": "6-mission-status",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/grok/build.py",
+   "title": "MISSION STATUS",
+   "line1": "Every promised Grok 5 date: three missed, two pending. On time so far: 0 of 3."
+  }
+ ]
+}

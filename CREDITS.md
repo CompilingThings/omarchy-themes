@@ -377,6 +377,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `03-pondweed-tip` (`src/asciiart.py`), so by KarlGaff, CC BY 4.0, like that wallpaper.
 
+## Grok 5
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-crushingly-good.png` | CompilingThings | CC BY 4.0 | made with `src/grok/build.py` |
+| `2-launch.mp4` | CompilingThings | CC BY 4.0 | made with `src/grok/build.py` |
+| `3-approaching-five.png` | CompilingThings | CC BY 4.0 | made with `src/grok/build.py` |
+| `4-new-name.png` | CompilingThings | CC BY 4.0 | made with `src/grok/build.py` |
+| `5-nutrition-facts.png` | CompilingThings | CC BY 4.0 | made with `src/grok/build.py` |
+| `6-mission-status.png` | CompilingThings | CC BY 4.0 | made with `src/grok/build.py` |
+
+`screensaver.txt`: text art of `1-crushingly-good` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
 ## Heartstone
 
 | Wallpaper | By | Licence | Source |

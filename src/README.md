@@ -12,6 +12,7 @@ scripts that made them, so every picture can be made again and checked.
 | [`earthspin.py`](earthspin.py) | Low Orbit's turning Earth video |
 | [`trippyvid.py`](trippyvid.py), [`trippy.frag`](trippy.frag), [`trippygl.c`](trippygl.c) | Good Trip's moving patterns: the shader runs on the graphics chip without a window and ffmpeg makes each seamless loop |
 | [`astra/`](astra/) | Astra 6.3's six parody launch pages: HTML + CSS drawn at 3840 x 2160 by headless Chromium (needs `chromium` and the Adwaita Sans font) |
+| [`grok/`](grok/) | Grok 5's six parody pages, the same way (uses astra/build.py's renderer); `2-launch` is a 4 s moving loop |
 | [`boardroom/`](boardroom/), [`traceroute/`](traceroute/) | The two board themes, from KiCad board files |
 | [`asciiart.py`](asciiart.py) | A wallpaper as braille text art for a theme's `screensaver.txt` (see [`extras/screensaver`](../extras/screensaver/README.md)) |
 | [`grain.py`](grain.py) | Measures a photo's grain at screen size, to check it before it goes in |

@@ -1593,6 +1593,60 @@ SPDX-FileCopyrightText = "MarekMiś"
 SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
+path = "themes/grok-5/backgrounds/1-crushingly-good.png"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/grok-5/backgrounds/2-launch.mp4"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/grok-5/backgrounds/3-approaching-five.png"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/grok-5/backgrounds/4-new-name.png"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/grok-5/backgrounds/5-nutrition-facts.png"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/grok-5/backgrounds/6-mission-status.png"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["themes/grok-5/screensaver.txt", "docs/images/screensavers/grok-5.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/grok-5/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/images/grok-5.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
 path = "themes/heartstone/backgrounds/01-calcified-particles.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "Sergio Bertazzo"

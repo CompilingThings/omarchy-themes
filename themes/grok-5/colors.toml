@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Grok 5: a parody of xAI's Grok 5, promised "before the end of this year" in August 2025, then "in a few months", then
+# for Q1 2026, then the end of 2026, then "2 or 3 months", while the company got two new names. Six pages in their
+# style: black, white type and a rocket-launch orange glow. Black background, neutral greys, launch orange as the
+# accent and the window border burning from amber into orange.
+
+accent = "#FF6A1A"
+selection = "#3A1A0A"
+muted = "#4A4A4A"
+
+background = "#0A0A0A"
+dark_background = "#050505"
+darker_background = "#000000"
+lighter_background = "#1A1A1A"
+
+foreground = "#F5F5F5"
+dark_foreground = "#8A8A8A"
+light_foreground = "#D0D0D0"
+bright_foreground = "#FFFFFF"
+
+# The focused window: the engine glow, amber into launch orange
+hyprland_active_border = "rgba(ffb020ff) rgba(ff6a1aff) 45deg"
+hyprland_inactive_border = "rgba(1a1a1acc)"
+
+# red: the "SCRUBBED" and "MISSED" red
+red = "#FF3B30"
+# orange: a lighter flame orange
+orange = "#FF8C42"
+# yellow: the "PENDING" amber
+yellow = "#FFB020"
+# green: a mint, the colour of a release date that was met (unused so far)
+green = "#6FD08C"
+# cyan: a pale sky blue
+cyan = "#7FC8E0"
+# blue: a soft blue
+blue = "#7FA8FF"
+# magenta: a soft violet
+magenta = "#C08CFF"
+# brown: a burnt bronze
+brown = "#A0703F"
+
+bright_red = "#FF8A80"
+bright_yellow = "#FFD27A"
+bright_green = "#B0EBC2"
+bright_cyan = "#C0E6F2"
+bright_blue = "#C4D6FF"
+bright_magenta = "#E2CCFF"

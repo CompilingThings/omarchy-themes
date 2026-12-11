@@ -6,7 +6,7 @@
 #
 # Photo themes download their photos once (into ${XDG_CACHE_HOME:-~/.cache}/omarchy-themes/<theme>) and need Python 3
 # with Pillow; Snow Crystal also needs numpy and scipy (to cut Bentley's round plates out of the museum scans).
-# Astra 6.3 draws its six parody launch pages with headless Chromium (src/astra/build.py). Seahorse Valley draws its fractals and also needs gcc with OpenMP and numpy. Good Trip draws its moving patterns on
+# Astra 6.3 and Grok 5 draw their six parody pages with headless Chromium (src/astra/build.py, src/grok/build.py). Seahorse Valley draws its fractals and also needs gcc with OpenMP and numpy. Good Trip draws its moving patterns on
 # the graphics chip (src/trippyvid.py: gcc, EGL with OpenGL ES 3.1, ffmpeg). The turning Earth of Low Orbit is
 # rendered by src/earthspin.py on its own (about 75 minutes, see src/README.md). Boardroom and Traceroute are drawn
 # from KiCad board files and need KiCad 10: pass the folder that holds the boards with BOARDS=<dir>.
@@ -50,11 +50,11 @@ trippy() {  # <theme>
   nice -n 10 "$python" -I "$here/trippyvid.py" --theme "$root/themes/$t" "$cache_root/$t"
 }
 
-pages() {  # <theme>   web-page wallpapers drawn by headless Chromium (Astra 6.3)
-  local t=$1
+pages() {  # <theme> <src folder>   web-page wallpapers drawn by headless Chromium (Astra 6.3, Grok 5)
+  local t=$1 src=$2
   needs PIL numpy
   command -v chromium >/dev/null || [ -n "${CHROME:-}" ] || die "$t needs chromium (or CHROME=<browser>) to draw its pages"
-  nice -n 10 "$python" -I "$here/astra/build.py" "$root/themes/$t/backgrounds" --preview "$root/themes/$t/preview.png"
+  nice -n 10 "$python" -I "$here/$src/build.py" "$root/themes/$t/backgrounds" --preview "$root/themes/$t/preview.png"
 }
 
 boards() {  # <theme>
@@ -73,7 +73,8 @@ build() {  # <theme>
     boardroom | traceroute) boards "$t" ;;
     seahorse-valley) fractals "$t" ;;
     good-trip) trippy "$t" ;;
-    astra-6-3) pages "$t" ;;
+    astra-6-3) pages "$t" astra ;;
+    grok-5) pages "$t" grok ;;
     snow-crystal) needs numpy scipy; photos "$t" ;;
     *) photos "$t" ;;
   esac
