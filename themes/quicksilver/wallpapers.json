@@ -1,0 +1,86 @@
+{
+ "accent": "#e68e0d",
+ "screensaver": {
+  "from": "5-balance",
+  "args": [
+   "--box",
+   "0.36,0.089,0.942,0.85",
+   "--detail",
+   "1.5",
+   "--mean",
+   "0.2",
+   "--edges",
+   "0.14",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-quicksilver",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/quicksilver/build.sh",
+   "local": "1-quicksilver.png",
+   "colours": "Omarchy's Matte Black theme (/usr/share/omarchy/themes)",
+   "title": "QUICKSILVER",
+   "line1": "A single silver tube loops over and under itself in a trefoil knot.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Matte Black colours"
+  },
+  {
+   "file": "2-refraction",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/quicksilver/build.sh",
+   "local": "2-refraction.png",
+   "colours": "Omarchy's Matte Black theme (/usr/share/omarchy/themes)",
+   "title": "REFRACTION",
+   "line1": "Clear and amber glass spheres cast pools of light on the floor.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Matte Black colours"
+  },
+  {
+   "file": "3-gyroid",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/quicksilver/build.sh",
+   "local": "3-gyroid.png",
+   "colours": "Omarchy's Matte Black theme (/usr/share/omarchy/themes)",
+   "title": "GYROID",
+   "line1": "A maze of curved passages runs through a metal cube.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Matte Black colours"
+  },
+  {
+   "file": "4-silk",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/quicksilver/build.sh",
+   "local": "4-silk.png",
+   "colours": "Omarchy's Matte Black theme (/usr/share/omarchy/themes)",
+   "title": "SILK",
+   "line1": "Gold and silver ribbons twist past each other in broad folds.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Matte Black colours"
+  },
+  {
+   "file": "5-balance",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/quicksilver/build.sh",
+   "local": "5-balance.png",
+   "colours": "Omarchy's Matte Black theme (/usr/share/omarchy/themes)",
+   "title": "BALANCE",
+   "line1": "Seven upright metal rings lean against one another to form an arch.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Matte Black colours"
+  },
+  {
+   "file": "6-fission",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/quicksilver/build.sh",
+   "local": "6-fission.png",
+   "colours": "Omarchy's Matte Black theme (/usr/share/omarchy/themes)",
+   "title": "FISSION",
+   "line1": "Molten drops pull away from a ball with a cracked, cooling crust.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Matte Black colours"
+  }
+ ]
+}

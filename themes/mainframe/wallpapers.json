@@ -1,0 +1,90 @@
+{
+ "accent": "#82FB9C",
+ "screensaver": {
+  "from": "4-orbital-network",
+  "args": [
+   "--box",
+   "0.3,0.04,0.967,0.842",
+   "--detail",
+   "3.4",
+   "--mean",
+   "0.16",
+   "--edges",
+   "0.08",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-data-city",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/mainframe/build.sh",
+   "local": "1-data-city.png",
+   "colours": "Omarchy's Hackerman theme (/usr/share/omarchy/themes)",
+   "title": "DATA CITY",
+   "line1": "Two rings of light hang above a green tower in the mist.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Hackerman colours",
+   "panel": 0.76
+  },
+  {
+   "file": "2-circuit-valley",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/mainframe/build.sh",
+   "local": "2-circuit-valley.png",
+   "colours": "Omarchy's Hackerman theme (/usr/share/omarchy/themes)",
+   "title": "CIRCUIT VALLEY",
+   "line1": "Glowing tracks on a circuit board lead to the pins of a chip.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Hackerman colours",
+   "panel": 0.76
+  },
+  {
+   "file": "3-server-hall",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/mainframe/build.sh",
+   "local": "3-server-hall.png",
+   "colours": "Omarchy's Hackerman theme (/usr/share/omarchy/themes)",
+   "title": "SERVER HALL",
+   "line1": "Shafts of light cross the aisle between two rows of server racks.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Hackerman colours"
+  },
+  {
+   "file": "4-orbital-network",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/mainframe/build.sh",
+   "local": "4-orbital-network.png",
+   "colours": "Omarchy's Hackerman theme (/usr/share/omarchy/themes)",
+   "title": "ORBITAL NETWORK",
+   "line1": "Arcs link bright points on a globe floating above a projector.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Hackerman colours",
+   "panel": 0.76
+  },
+  {
+   "file": "5-data-tunnel",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/mainframe/build.sh",
+   "local": "5-data-tunnel.png",
+   "colours": "Omarchy's Hackerman theme (/usr/share/omarchy/themes)",
+   "title": "DATA TUNNEL",
+   "line1": "Streaks of green light follow the bend in a dark tunnel.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Hackerman colours",
+   "panel": 0.76
+  },
+  {
+   "file": "6-terminal-monolith",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/mainframe/build.sh",
+   "local": "6-terminal-monolith.png",
+   "colours": "Omarchy's Hackerman theme (/usr/share/omarchy/themes)",
+   "title": "TERMINAL MONOLITH",
+   "line1": "A lone figure stands at the foot of a pillar lit with green lines.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Hackerman colours"
+  }
+ ]
+}

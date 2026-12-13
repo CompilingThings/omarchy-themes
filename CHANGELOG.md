@@ -8,6 +8,18 @@ picture or colour a patch).
 
 ### Added
 
+- Alien Worlds: six imaginary landscapes drawn in Ethereal colours, from dunes under a ringed giant to a moonlit
+  ocean, with a braille screensaver of the planet and its rings
+- Sky Isles: six views of islands floating above the clouds, with a waterfall, a lighthouse, a cabin, rope bridges,
+  stone arches and lanterns, drawn in Everforest colours, with its own screensaver
+- Quicksilver: six sculptures in Matte Black colours, from a polished trefoil knot to glass spheres, silk ribbons, an
+  arch of rings and drops of molten rock, with its own screensaver
+- Sundown Drive: six landscapes from sunset to night, with striped suns, chrome peaks, desert traffic trails and a
+  road under two moons, drawn in Retro '82 colours, with its own screensaver
+- Mainframe: six views of a glowing city and the circuits inside a computer, including a server hall and a globe of
+  network links, drawn in Hackerman colours, with its own screensaver
+- Pixel Rain: six pixel art views of a city at night, from a lantern-lit market in the rain to the train crossing the
+  river. Drawn on a 640 × 360 grid in Tokyo Night colours, with its own screensaver
 - Pincushion: living sea urchins up close: a fire urchin with a pygmy cuttlefish, a long-spined urchin from above, a
   blue collector urchin, a flower urchin, a red radiant urchin, and the five orange gonads inside an opened red sea
   urchin (Diego Delso, prilfish, Q. Phia, Nandaro); collector-urchin blue and fire-urchin orange, with its own

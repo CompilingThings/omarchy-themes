@@ -3,14 +3,15 @@
 [![check](https://github.com/CompilingThings/omarchy-themes/actions/workflows/check.yml/badge.svg)](https://github.com/CompilingThings/omarchy-themes/actions/workflows/check.yml)
 [![MIT licence](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
 
-**Sixty-seven themes for [Omarchy](https://omarchy.org), each with its own animated screensaver:** the planets, the Sun and the Moon in real spacecraft photos,
-the northern lights over Norway, mushrooms from forests round the world, slime moulds, pond algae, Victorian dyed microscope slides, bird feathers, sea slugs on coral reefs, insect eggs, meteorites, lichens, sea anemones, seashells, carnivorous plants, chrysalises, corals, ocean drifters, tube worms, sea stars, living sea urchins and the gonads inside one, octopus and squid, radiolarians, insects up close, and under the microscope the animals in a drop of pond water, single cells, rotifers, a tardigrade and a hydra from the pond in dark-field light, the same animals glowing in colour on black, crystals and slices of rock in polarised light, crystals standing alone on black, bubbles and soap films, mineral specimens in the studio, animal skulls on black, bacteria colonies through the eyepiece, the cells of leaves, parasites of fish, mineral growing in the heart and in kidney stones, a sea urchin's teeth and shell, jeans, a face mask, stockings, sand and painkillers from around the house, the stamens of flowers heavy with pollen, the skin of their petals, the bare silicon inside old chips, plant stems sliced thin and glowing, brains, eyes and cells lit with glowing dyes, viruses coloured in from the electron microscope, the immune cells that fight them, butterfly wings scale by scale, and insects glowing under violet light, frog and reptile eyes, glowing jellyfish, single snowflakes photographed a century ago, lightning and thunderstorms, fractals drawn from their formulas, happy moving patterns that never stop, the circuit boards of a homemade computer, and two parodies: OpenAI's GPT-6.3 Astra, still coming soon, and xAI's Grok 5, still crushingly good, eventually.
+**Seventy-three themes for [Omarchy](https://omarchy.org), each with its own animated screensaver:** the planets, the Sun and the Moon in real spacecraft photos,
+the northern lights over Norway, mushrooms from forests round the world, slime moulds, pond algae, Victorian dyed microscope slides, bird feathers, sea slugs on coral reefs, insect eggs, meteorites, lichens, sea anemones, seashells, carnivorous plants, chrysalises, corals, ocean drifters, tube worms, sea stars, living sea urchins and the gonads inside one, octopus and squid, radiolarians, insects up close, and under the microscope the animals in a drop of pond water, single cells, rotifers, a tardigrade and a hydra from the pond in dark-field light, the same animals glowing in colour on black, crystals and slices of rock in polarised light, crystals standing alone on black, bubbles and soap films, mineral specimens in the studio, animal skulls on black, bacteria colonies through the eyepiece, the cells of leaves, parasites of fish, mineral growing in the heart and in kidney stones, a sea urchin's teeth and shell, jeans, a face mask, stockings, sand and painkillers from around the house, the stamens of flowers heavy with pollen, the skin of their petals, the bare silicon inside old chips, plant stems sliced thin and glowing, brains, eyes and cells lit with glowing dyes, viruses coloured in from the electron microscope, the immune cells that fight them, butterfly wings scale by scale, and insects glowing under violet light, frog and reptile eyes, glowing jellyfish, single snowflakes photographed a century ago, lightning and thunderstorms, fractals drawn from their formulas, happy moving patterns that never stop, a rainy city in pixel art, glowing circuits and server halls, roads into the sunset, sculptures in glass and metal, islands floating above the clouds, six imaginary worlds under alien skies, the circuit boards of a homemade computer, and two parodies: OpenAI's GPT-6.3 Astra, still coming soon, and xAI's Grok 5, still crushingly good, eventually.
 Every still wallpaper is 4K and carries a small label saying what it shows and who made it.
 
 ![All the themes](docs/images/gallery.jpg)
 
 | | Theme | What it is |
 |---|---|---|
+| <img src="docs/images/alien-worlds.jpg" alt="Alien Worlds" width="240"> | [**Alien Worlds**](themes/alien-worlds/README.md) | A ringed planet above dunes, a frozen canyon, quartz spires, two suns, glowing mushrooms and a storm at sea in Ethereal colours |
 | <img src="docs/images/animalcule.jpg" alt="Animalcule" width="240"> | [**Animalcule**](themes/animalcule/README.md) | Pond life in dark-field light: a volvox ball carrying its young, a green alga, bell animalcules, a rotifer colony, a tardigrade, a hydra; volvox lime and hydra blue |
 | <img src="docs/images/astra-6-3.jpg" alt="Astra 6.3" width="240"> | [**Astra 6.3**](themes/astra-6-3/README.md) | A parody of OpenAI's GPT-6.3 Astra, the model that was everywhere except released: six fake launch pages (coming soon, an off-the-chart benchmark, a dot that thinks for 3 weeks and moves, the road of leaks, the roadmap, at capacity); black and hype pink |
 | <img src="docs/images/bedrock.jpg" alt="Bedrock" width="240"> | [**Bedrock**](themes/bedrock/README.md) | Rock sliced thin and seen between crossed polarisers: olivine, kyanite, serpentine veins, myrmekite; gold and cyan |
@@ -48,6 +49,7 @@ Every still wallpaper is 4K and carries a small label saying what it shows and w
 | <img src="docs/images/fanworm.jpg" alt="Fanworm" width="240"> | [**Fanworm**](themes/fanworm/README.md) | Tube worms and their feathery plumes: yellow and blue Christmas tree worms, feather dusters and a red tube worm; Christmas-tree yellow and blue |
 | <img src="docs/images/sea-star.jpg" alt="Sea Star" width="240"> | [**Sea Star**](themes/sea-star/README.md) | Starfish and basket stars: a red knob sea star, basket stars, a common starfish up close and a Dalmatian sea star; starfish orange and red knob crimson |
 | <img src="docs/images/pincushion.jpg" alt="Pincushion" width="240"> | [**Pincushion**](themes/pincushion/README.md) | Living sea urchins up close: a fire urchin with a pygmy cuttlefish, a long-spined urchin, a collector urchin, a flower urchin, a radiant urchin and the orange gonads inside an opened one; urchin blue and fire orange |
+| <img src="docs/images/pixel-rain.jpg" alt="Pixel Rain" width="240"> | [**Pixel Rain**](themes/pixel-rain/README.md) | A rainy market, moonlit roofs, a train on a bridge, a harbour, a cat on a fire escape and a desk by the window, drawn pixel by pixel in Tokyo Night colours |
 | <img src="docs/images/ink.jpg" alt="Ink" width="240"> | [**Ink**](themes/ink/README.md) | Octopus, cuttlefish and squid up close: eyes, a flamboyant cuttlefish, a blue-ringed octopus and reef squid at night; blue-ring blue and cuttlefish gold |
 | <img src="docs/images/radiolaria.jpg" alt="Radiolaria" width="240"> | [**Radiolaria**](themes/radiolaria/README.md) | Glass skeletons of radiolarians under the microscope, fossils from Barbados lit white on black; glass blue and pale violet |
 | <img src="docs/images/inner-space.jpg" alt="Inner Space" width="240"> | [**Inner Space**](themes/inner-space/README.md) | Brains, eyes and cells glowing under the microscope: a mouse hippocampus, nerve fibres, a fly retina, dividing cells; pink and cyan-green |
@@ -60,19 +62,23 @@ Every still wallpaper is 4K and carries a small label saying what it shows and w
 | <img src="docs/images/kaleidoscope.jpg" alt="Kaleidoscope" width="240"> | [**Kaleidoscope**](themes/kaleidoscope/README.md) | Chemicals crystallising in polarised light, each crystal its own band of colour: malic acid, vanillin, Epsom salt, a liquid crystal in layers; violet and gold |
 | <img src="docs/images/lantern.jpg" alt="Lantern" width="240"> | [**Lantern**](themes/lantern/README.md) | Insect heads glowing on their own under a fluorescence microscope: ants, flies, a moth, a ladybird; eye green and shell gold |
 | <img src="docs/images/low-orbit.jpg" alt="Low Orbit" width="240"> | [**Low Orbit**](themes/low-orbit/README.md) | Earth from the Space Station, plus a turning Earth as a video wallpaper; sea green |
+| <img src="docs/images/mainframe.jpg" alt="Mainframe" width="240"> | [**Mainframe**](themes/mainframe/README.md) | A glowing skyline, a circuit board, a server hall, a network globe, a tunnel and a lone pillar in Hackerman green |
 | <img src="docs/images/mother-lode.jpg" alt="Mother Lode" width="240"> | [**Mother Lode**](themes/mother-lode/README.md) | Mineral specimens in the studio: azurite, wulfenite, gypsum with green herbertsmithite, celestine, mimetite, vanadinite; ultramarine and wulfenite orange |
 | <img src="docs/images/neon-pond.jpg" alt="Neon Pond" width="240"> | [**Neon Pond**](themes/neon-pond/README.md) | Water fleas, copepods and midge larvae glowing in colour on black, in dark field and polarised light; cyan and yellow |
 | <img src="docs/images/nordlys.jpg" alt="Nordlys" width="240"> | [**Nordlys**](themes/nordlys/README.md) | The northern lights seen from Norway, Lofoten to Svalbard; aurora green and violet |
 | <img src="docs/images/pond-drop.jpg" alt="Pond Drop" width="240"> | [**Pond Drop**](themes/pond-drop/README.md) | Water fleas, copepods, seed shrimp and water mites from a drop of pond water, under the microscope; dark-field black, water-flea teal and amber |
 | <img src="docs/images/prism.jpg" alt="Prism" width="240"> | [**Prism**](themes/prism/README.md) | Crystals of citric acid, vitamin C, aspirin and sulfur under the microscope, coloured by polarised light; sulfur magenta and citric yellow |
+| <img src="docs/images/quicksilver.jpg" alt="Quicksilver" width="240"> | [**Quicksilver**](themes/quicksilver/README.md) | Light on a silver knot, amber glass, a metal lattice, silk, seven rings and molten rock against Matte Black |
 | <img src="docs/images/red-planet.jpg" alt="Red Planet" width="240"> | [**Red Planet**](themes/red-planet/README.md) | Mars from its rovers and orbiters; rust and dust |
 | <img src="docs/images/sceptre.jpg" alt="Sceptre" width="240"> | [**Sceptre**](themes/sceptre/README.md) | Crystals standing alone on black: potassium dichromate sceptres, ammonium nitrate needles, sugar, methylene violet, potato starch, a star of sea minerals; flame orange and ice cyan |
 | <img src="docs/images/seahorse-valley.jpg" alt="Seahorse Valley" width="240"> | [**Seahorse Valley**](themes/seahorse-valley/README.md) | Nine fractals, each in the colours of one of Omarchy's own themes; Tokyo Night |
+| <img src="docs/images/sky-isles.jpg" alt="Sky Isles" width="240"> | [**Sky Isles**](themes/sky-isles/README.md) | Islands above the clouds, with a waterfall, a lighthouse, a cabin, rope bridges, ruined arches and lanterns in Everforest colours |
 | <img src="docs/images/snow-crystal.jpg" alt="Snow Crystal" width="240"> | [**Snow Crystal**](themes/snow-crystal/README.md) | Single snowflakes photographed through a microscope by Wilson Bentley, 1890s–1920s; plate black, print cream and icy blue |
 | <img src="docs/images/solar-max.jpg" alt="Solar Max" width="240"> | [**Solar Max**](themes/solar-max/README.md) | The Sun at its most active, flares and eclipses; solar orange |
 | <img src="docs/images/stardust.jpg" alt="Stardust" width="240"> | [**Stardust**](themes/stardust/README.md) | The clearest nebula pictures of 2026 from Webb, Hubble and Euclid; rose and gold |
 | <img src="docs/images/stem-glow.jpg" alt="Stem Glow" width="240"> | [**Stem Glow**](themes/stem-glow/README.md) | Plant stems, stalks and a pine needle sliced thin, glowing gold and green under blue light or coloured by polarised light; gold and glow green |
 | <img src="docs/images/stowaway.jpg" alt="Stowaway" width="240"> | [**Stowaway**](themes/stowaway/README.md) | Parasites of fish in dark-field light, laid on their side like slides: flukes stained red, pink and gold, blue gill worms; fluke magenta and womb gold |
+| <img src="docs/images/sundown-drive.jpg" alt="Sundown Drive" width="240"> | [**Sundown Drive**](themes/sundown-drive/README.md) | A striped sunset over a grid, palms by the sea, chrome mountains and roads into the night in the orange and teal of Retro '82 |
 | <img src="docs/images/surface-tension.jpg" alt="Surface Tension" width="240"> | [**Surface Tension**](themes/surface-tension/README.md) | Bubbles under the microscope: soap islands on a soap film, air bubbles in a melting and drying plastic, a foam, packed soap bubbles; foam blue and soap-film magenta |
 | <img src="docs/images/traceroute.jpg" alt="Traceroute" width="240"> | [**Traceroute**](themes/traceroute/README.md) | A circuit board at night, one signal traced hop by hop like `traceroute`; copper and ice blue |
 | <img src="docs/images/thunderhead.jpg" alt="Thunderhead" width="240"> | [**Thunderhead**](themes/thunderhead/README.md) | Lightning at night and the clouds of big thunderstorms: shelf clouds, mammatus, a glowing anvil; lightning violet and electric blue |
@@ -146,9 +152,10 @@ Each theme's page shows its picture. To undo, delete the two files; the picture 
 
 ## Making the wallpapers
 
-The scripts that made every wallpaper are in [src/](src/README.md): photos are downloaded from their source and
-cut and labelled by `src/photowall.py`, the fractals are drawn by `src/fractal.c`, and the turning Earth by
-`src/earthspin.py`. `src/build <theme>` remakes a theme from its `wallpapers.json`.
+The scripts that made every wallpaper are in [src/](src/README.md). `src/photowall.py` crops and labels photos,
+`src/fractal.c` draws the fractals and `src/earthspin.py` draws the turning Earth. Pixel Rain, Mainframe,
+Sundown Drive, Quicksilver, Sky Isles and Alien Worlds each have a `src/<theme>/build.sh` that draws the pictures in the
+colours of one stock Omarchy theme. `src/build <theme>` remakes a theme from its `wallpapers.json`.
 
 ## Contributing
 
@@ -161,15 +168,17 @@ Copyright 2026 CompilingThings.
 
 - Code and theme files (`install`, `src/`, `tools/`, each theme's `colors.toml`, `hyprland.lua`, `foot.ini`,
   `shell.*.toml`): [MIT](LICENSE).
-- Pictures made for this repository (Boardroom, Traceroute, Seahorse Valley's fractals, Low Orbit's turning Earth, Good Trip's
-  patterns):
-  [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Each `preview.png` and the pictures in `docs/images/` are small copies of
+- [CC BY 4.0](LICENSES/CC-BY-4.0.txt) covers the pictures made for this repository, including Boardroom, Traceroute,
+  Seahorse Valley's fractals, Low Orbit's turning Earth, Good Trip's patterns, Pixel Rain, Mainframe, Sundown Drive,
+  Quicksilver, Sky Isles and Alien Worlds. Each `preview.png` and the pictures in `docs/images/` are small copies of
   wallpapers and keep the licence of the wallpaper they show.
 - Photos: each under its own licence, printed on the picture and listed in [CREDITS.md](CREDITS.md): NASA's media
   guidelines, CC BY, CC BY-SA, CC0, and CC BY-NC-SA for three of Grand Tour's Juno pictures, which may not be used
   commercially. A wallpaper made from a share-alike photo is shared under that photo's licence.
 - The boot screen logo is Omarchy's (MIT, copyright David Heinemeier Hansson). Seahorse Valley uses Omarchy's Tokyo
-  Night files and Good Trip its Catppuccin files for Neovim, VS Code and icons, unchanged (MIT).
+  Night files and Good Trip its Catppuccin files for Neovim, VS Code and icons, unchanged (MIT). Pixel Rain,
+  Mainframe, Sundown Drive, Quicksilver, Sky Isles and Alien Worlds also use Omarchy's stock Neovim and VS Code
+  files. Their theme pages name the source palettes and icon themes.
 
 [REUSE.toml](REUSE.toml) gives the copyright and licence of every file in the
 [REUSE](https://reuse.software/) format.

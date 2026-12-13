@@ -1,0 +1,38 @@
+mode = "dark"
+
+# Quicksilver uses the colours of Omarchy's Matte Black theme.
+# For 4.5:1 contrast on black the five darkest reds use Matte Black's amber, gold and lighter red.
+
+accent = "#e68e0d"
+selection = "#2a2a2a"
+muted = "#333333"
+
+background = "#121212"
+dark_background = "#0d0d0d"
+darker_background = "#090909"
+lighter_background = "#1e1e1e"
+
+foreground = "#bebebe"
+dark_foreground = "#555555"
+light_foreground = "#8a8a8d"
+bright_foreground = "#bebebe"
+
+# The focused window: amber fading into silver
+hyprland_active_border = "rgba(e68e0dff) rgba(eaeaeaff) 45deg"
+hyprland_inactive_border = "rgba(1e1e1ecc)"
+
+red = "#D35F5F"
+orange = "#e68e0d"
+yellow = "#FFC107"
+green = "#FFC107"
+cyan = "#bebebe"
+blue = "#e68e0d"
+magenta = "#D35F5F"
+brown = "#631e1e"
+
+bright_red = "#D35F5F"
+bright_yellow = "#FFC107"
+bright_green = "#FFC107"
+bright_cyan = "#eaeaea"
+bright_blue = "#f59e0b"
+bright_magenta = "#D35F5F"

@@ -43,6 +43,29 @@ fractals() {  # <theme>
   photos "$t"
 }
 
+scenes() {  # <theme>
+  local t=$1 src="$cache_root/$1/src" files png fd
+  local lock="${OMARCHY_RENDER_LOCK:-$src/cpu.lock}"
+  needs PIL
+  # The renderers take their own lock. Avoid taking a caller's lock twice.
+  for fd in /proc/self/fd/*; do
+    if [[ $fd -ef $lock ]]; then
+      lock="$src/cpu.lock"
+      break
+    fi
+  done
+  # Each PNG's number selects its scene, so one missing picture only costs one render.
+  files=$("$python" -I -c 'import json, sys
+for picture in json.load(sys.stdin)["wallpapers"]:
+    print(picture["local"])' < "$root/themes/$t/wallpapers.json")
+  while IFS= read -r png; do
+    if [[ ! -s $src/$png ]]; then
+      OMARCHY_RENDER_LOCK="$lock" SCENE="${png%%-*}" "$here/$t/build.sh" "$src"
+    fi
+  done <<< "$files"
+  photos "$t"
+}
+
 trippy() {  # <theme>
   local t=$1
   command -v gcc >/dev/null || die "$t needs gcc (and EGL with OpenGL ES 3.1) to draw its patterns"
@@ -72,6 +95,7 @@ build() {  # <theme>
   case $t in
     boardroom | traceroute) boards "$t" ;;
     seahorse-valley) fractals "$t" ;;
+    pixel-rain | mainframe | sundown-drive | quicksilver | sky-isles | alien-worlds) scenes "$t" ;;
     good-trip) trippy "$t" ;;
     astra-6-3) pages "$t" astra ;;
     grok-5) pages "$t" grok ;;

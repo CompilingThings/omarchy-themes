@@ -22,6 +22,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 - `LicenseRef-USGS-Public-Domain`: [USGS, U.S. public domain](https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits), full text in [LICENSES/LicenseRef-USGS-Public-Domain.txt](LICENSES/LicenseRef-USGS-Public-Domain.txt)
 - `MIT`: MIT, full text in [LICENSES/MIT.txt](LICENSES/MIT.txt)
 
+## Alien Worlds
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-ringed-giant.jpg` | CompilingThings | CC BY 4.0 | made with `src/alien-worlds/build.sh` |
+| `2-ice-canyon.jpg` | CompilingThings | CC BY 4.0 | made with `src/alien-worlds/build.sh` |
+| `3-crystal-field.jpg` | CompilingThings | CC BY 4.0 | made with `src/alien-worlds/build.sh` |
+| `4-two-sun-desert.jpg` | CompilingThings | CC BY 4.0 | made with `src/alien-worlds/build.sh` |
+| `5-mushroom-forest.jpg` | CompilingThings | CC BY 4.0 | made with `src/alien-worlds/build.sh` |
+| `6-ocean-world.jpg` | CompilingThings | CC BY 4.0 | made with `src/alien-worlds/build.sh` |
+
+`screensaver.txt`: text art of `1-ringed-giant` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`: from Omarchy's Tokyo Night theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
+
 ## Animalcule
 
 | Wallpaper | By | Licence | Source |
@@ -507,6 +522,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `1-space-station` (`src/asciiart.py`), so by NASA/Roscosmos, NASA media guidelines, like that wallpaper.
 
+## Mainframe
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-data-city.jpg` | CompilingThings | CC BY 4.0 | made with `src/mainframe/build.sh` |
+| `2-circuit-valley.jpg` | CompilingThings | CC BY 4.0 | made with `src/mainframe/build.sh` |
+| `3-server-hall.jpg` | CompilingThings | CC BY 4.0 | made with `src/mainframe/build.sh` |
+| `4-orbital-network.jpg` | CompilingThings | CC BY 4.0 | made with `src/mainframe/build.sh` |
+| `5-data-tunnel.jpg` | CompilingThings | CC BY 4.0 | made with `src/mainframe/build.sh` |
+| `6-terminal-monolith.jpg` | CompilingThings | CC BY 4.0 | made with `src/mainframe/build.sh` |
+
+`screensaver.txt`: text art of `4-orbital-network` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`: from Omarchy's Hackerman theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
+
 ## Mother Lode
 
 | Wallpaper | By | Licence | Source |
@@ -578,6 +608,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 | `06-gonads.jpg` | Nandaro | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:California_Sea_Urchin_02_(Redondo_Beach_CA_20140215-0173).JPG) |
 
 `screensaver.txt`: text art of `02-long-spined` (`src/asciiart.py`), so by Diego Delso, CC BY-SA 4.0, like that wallpaper.
+
+## Pixel Rain
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-rain-market.jpg` | CompilingThings | CC BY 4.0 | made with `src/pixel-rain/build.sh` |
+| `2-high-wires.jpg` | CompilingThings | CC BY 4.0 | made with `src/pixel-rain/build.sh` |
+| `3-night-express.jpg` | CompilingThings | CC BY 4.0 | made with `src/pixel-rain/build.sh` |
+| `4-still-tide.jpg` | CompilingThings | CC BY 4.0 | made with `src/pixel-rain/build.sh` |
+| `5-fire-escape.jpg` | CompilingThings | CC BY 4.0 | made with `src/pixel-rain/build.sh` |
+| `6-lamplight.jpg` | CompilingThings | CC BY 4.0 | made with `src/pixel-rain/build.sh` |
+
+`screensaver.txt`: text art of `1-rain-market` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`: from Omarchy's Tokyo Night theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
 
 ## Plumage
 
@@ -658,6 +703,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 | `14-blue-flame.jpg` | SergRussu | CC BY 4.0 | [source](https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B8%D0%BD%D0%B8%D0%B5_%D0%BF%D0%BB%D0%B0%D0%BC%D1%8F.jpg) |
 
 `screensaver.txt`: text art of `08-citric-acid-star` (`src/asciiart.py`), so by Alexander Klepnev, CC BY 4.0, like that wallpaper.
+
+## Quicksilver
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-quicksilver.jpg` | CompilingThings | CC BY 4.0 | made with `src/quicksilver/build.sh` |
+| `2-refraction.jpg` | CompilingThings | CC BY 4.0 | made with `src/quicksilver/build.sh` |
+| `3-gyroid.jpg` | CompilingThings | CC BY 4.0 | made with `src/quicksilver/build.sh` |
+| `4-silk.jpg` | CompilingThings | CC BY 4.0 | made with `src/quicksilver/build.sh` |
+| `5-balance.jpg` | CompilingThings | CC BY 4.0 | made with `src/quicksilver/build.sh` |
+| `6-fission.jpg` | CompilingThings | CC BY 4.0 | made with `src/quicksilver/build.sh` |
+
+`screensaver.txt`: text art of `5-balance` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`, `icons.theme`: from Omarchy's Matte Black theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
 
 ## Radiolaria
 
@@ -801,6 +861,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `03-venus-comb` (`src/asciiart.py`), so by H. Zell, CC BY-SA 3.0, like that wallpaper.
 
+## Sky Isles
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-silverfall.jpg` | CompilingThings | CC BY 4.0 | made with `src/sky-isles/build.sh` |
+| `2-last-watch.jpg` | CompilingThings | CC BY 4.0 | made with `src/sky-isles/build.sh` |
+| `3-first-light.jpg` | CompilingThings | CC BY 4.0 | made with `src/sky-isles/build.sh` |
+| `4-high-road.jpg` | CompilingThings | CC BY 4.0 | made with `src/sky-isles/build.sh` |
+| `5-the-garden.jpg` | CompilingThings | CC BY 4.0 | made with `src/sky-isles/build.sh` |
+| `6-sky-lanterns.jpg` | CompilingThings | CC BY 4.0 | made with `src/sky-isles/build.sh` |
+
+`screensaver.txt`: text art of `3-first-light` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`, `icons.theme`: from Omarchy's Everforest theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
+
 ## Slime Mould
 
 | Wallpaper | By | Licence | Source |
@@ -933,6 +1008,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 | `06-steganoderma.jpg` | Brandon Antonio Segura Torres & Priscilla Vieto Bonilla | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Par%C3%A1sito_Steganoderma_szidati.jpg) |
 
 `screensaver.txt`: text art of `03-dactylogyrus` (`src/asciiart.py`), so by Brandon Antonio Segura Torres & Priscilla Vieto Bonilla, CC BY-SA 4.0, like that wallpaper.
+
+## Sundown Drive
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-neon-grid-valley.jpg` | CompilingThings | CC BY 4.0 | made with `src/sundown-drive/build.sh` |
+| `2-sunset-sea.jpg` | CompilingThings | CC BY 4.0 | made with `src/sundown-drive/build.sh` |
+| `3-chrome-mountains.jpg` | CompilingThings | CC BY 4.0 | made with `src/sundown-drive/build.sh` |
+| `4-night-highway.jpg` | CompilingThings | CC BY 4.0 | made with `src/sundown-drive/build.sh` |
+| `5-city-on-the-horizon.jpg` | CompilingThings | CC BY 4.0 | made with `src/sundown-drive/build.sh` |
+| `6-road-into-the-stars.jpg` | CompilingThings | CC BY 4.0 | made with `src/sundown-drive/build.sh` |
+
+`screensaver.txt`: text art of `1-neon-grid-valley` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`, `icons.theme`: from Omarchy's Retro '82 theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
 
 ## Surface Tension
 

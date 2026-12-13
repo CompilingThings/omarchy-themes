@@ -31,7 +31,17 @@ LICENCE_NAMES = {
                                       "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"),
 }
 # Files a theme took unchanged from Omarchy's own themes (MIT); see the theme's README.
-FROM_OMARCHY = {"seahorse-valley": ["neovim.lua", "vscode.json", "icons.theme"]}
+EDITORS = ("neovim.lua", "vscode.json")
+WITH_ICONS = (*EDITORS, "icons.theme")
+FROM_OMARCHY = {
+    "alien-worlds": ("Tokyo Night", EDITORS),
+    "mainframe": ("Hackerman", EDITORS),
+    "pixel-rain": ("Tokyo Night", EDITORS),
+    "quicksilver": ("Matte Black", WITH_ICONS),
+    "seahorse-valley": ("Tokyo Night", WITH_ICONS),
+    "sky-isles": ("Everforest", WITH_ICONS),
+    "sundown-drive": ("Retro '82", WITH_ICONS),
+}
 
 
 def entries(slug):
@@ -82,10 +92,14 @@ def reuse():
                     f"SPDX-FileCopyrightText = {value(who)}", f"SPDX-License-Identifier = {toml_str(lic)}", ""])
 
     ann("**", OWNER, "MIT", "closest")      # code, theme files, docs; the pictures below override it
+    # The render scripts also print SPDX headers into temporary C/C++ files.
+    # Give their own licence here so the closing awk quote isn't read as part of it.
+    ann("src/*/build.sh", OWNER, "MIT")
     ann(["themes/*/unlock.png", "themes/*/preview-unlock.png"], [OWNER, OMARCHY], "MIT")
     for slug in T.themes():
-        for name in FROM_OMARCHY.get(slug, []):
-            ann(f"themes/{slug}/{name}", OMARCHY, "MIT")
+        if slug in FROM_OMARCHY:
+            for name in FROM_OMARCHY[slug][1]:
+                ann(f"themes/{slug}/{name}", OMARCHY, "MIT")
         for name, w in entries(slug):
             ann(f"themes/{slug}/backgrounds/{name}", holder(w), w["licence"])
         w = screensaver_source(slug)
@@ -132,8 +146,9 @@ def credits():
             out += ["", f"`screensaver.txt`: text art of `{w['file']}` (`src/asciiart.py`), so by {w['by']}, "
                         f"{LICENCE_NAMES.get(w['licence'], (w['licence'],))[0]}, like that wallpaper."]
         if slug in FROM_OMARCHY:
-            files = ", ".join(f"`{n}`" for n in FROM_OMARCHY[slug])
-            out += ["", f"{files}: from Omarchy's Tokyo Night theme, unchanged, MIT, copyright {OMARCHY}."]
+            palette, names = FROM_OMARCHY[slug]
+            files = ", ".join(f"`{n}`" for n in names)
+            out += ["", f"{files}: from Omarchy's {palette} theme, unchanged, MIT, copyright {OMARCHY}."]
         out.append("")
     out += ["## Boot screen", "",
             "Each theme's `unlock.png` is Omarchy's logo (`default/plymouth/logo.png`, MIT, copyright "

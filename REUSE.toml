@@ -9,10 +9,82 @@ SPDX-FileCopyrightText = "2026 CompilingThings"
 SPDX-License-Identifier = "MIT"
 
 [[annotations]]
+path = "src/*/build.sh"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
 path = ["themes/*/unlock.png", "themes/*/preview-unlock.png"]
 precedence = "override"
 SPDX-FileCopyrightText = ["2026 CompilingThings", "David Heinemeier Hansson (Omarchy)"]
 SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/alien-worlds/neovim.lua"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/alien-worlds/vscode.json"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/alien-worlds/backgrounds/1-ringed-giant.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/alien-worlds/backgrounds/2-ice-canyon.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/alien-worlds/backgrounds/3-crystal-field.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/alien-worlds/backgrounds/4-two-sun-desert.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/alien-worlds/backgrounds/5-mushroom-forest.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/alien-worlds/backgrounds/6-ocean-world.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["themes/alien-worlds/screensaver.txt", "docs/images/screensavers/alien-worlds.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/alien-worlds/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/images/alien-worlds.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
 path = "themes/animalcule/backgrounds/01-volvox.jpg"
@@ -2157,6 +2229,72 @@ SPDX-FileCopyrightText = "NASA/Roscosmos"
 SPDX-License-Identifier = "LicenseRef-NASA-Media"
 
 [[annotations]]
+path = "themes/mainframe/neovim.lua"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/mainframe/vscode.json"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/mainframe/backgrounds/1-data-city.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/mainframe/backgrounds/2-circuit-valley.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/mainframe/backgrounds/3-server-hall.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/mainframe/backgrounds/4-orbital-network.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/mainframe/backgrounds/5-data-tunnel.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/mainframe/backgrounds/6-terminal-monolith.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["themes/mainframe/screensaver.txt", "docs/images/screensavers/mainframe.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/mainframe/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/images/mainframe.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
 path = "themes/mother-lode/backgrounds/01-azurite.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "Ivar Leidus"
@@ -2467,6 +2605,72 @@ path = "docs/images/pincushion.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "prilfish"
 SPDX-License-Identifier = "CC-BY-2.0"
+
+[[annotations]]
+path = "themes/pixel-rain/neovim.lua"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/pixel-rain/vscode.json"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/pixel-rain/backgrounds/1-rain-market.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/pixel-rain/backgrounds/2-high-wires.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/pixel-rain/backgrounds/3-night-express.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/pixel-rain/backgrounds/4-still-tide.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/pixel-rain/backgrounds/5-fire-escape.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/pixel-rain/backgrounds/6-lamplight.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["themes/pixel-rain/screensaver.txt", "docs/images/screensavers/pixel-rain.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/pixel-rain/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/images/pixel-rain.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
 path = "themes/plumage/backgrounds/01-peacock.jpg"
@@ -2826,6 +3030,78 @@ SPDX-License-Identifier = "CC-BY-4.0"
 path = "docs/images/prism.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "Alexander Klepnev"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/quicksilver/neovim.lua"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/quicksilver/vscode.json"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/quicksilver/icons.theme"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/quicksilver/backgrounds/1-quicksilver.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/quicksilver/backgrounds/2-refraction.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/quicksilver/backgrounds/3-gyroid.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/quicksilver/backgrounds/4-silk.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/quicksilver/backgrounds/5-balance.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/quicksilver/backgrounds/6-fission.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["themes/quicksilver/screensaver.txt", "docs/images/screensavers/quicksilver.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/quicksilver/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/images/quicksilver.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
 SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
@@ -3447,6 +3723,78 @@ SPDX-FileCopyrightText = "H. Zell"
 SPDX-License-Identifier = "CC-BY-SA-3.0"
 
 [[annotations]]
+path = "themes/sky-isles/neovim.lua"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/sky-isles/vscode.json"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/sky-isles/icons.theme"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/sky-isles/backgrounds/1-silverfall.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/sky-isles/backgrounds/2-last-watch.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/sky-isles/backgrounds/3-first-light.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/sky-isles/backgrounds/4-high-road.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/sky-isles/backgrounds/5-the-garden.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/sky-isles/backgrounds/6-sky-lanterns.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["themes/sky-isles/screensaver.txt", "docs/images/screensavers/sky-isles.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/sky-isles/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/images/sky-isles.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
 path = "themes/slime-mould/backgrounds/01-hemitrichia.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "USGS Bee Inventory and Monitoring Lab"
@@ -4027,6 +4375,78 @@ path = "docs/images/stowaway.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/sundown-drive/neovim.lua"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/sundown-drive/vscode.json"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/sundown-drive/icons.theme"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/sundown-drive/backgrounds/1-neon-grid-valley.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/sundown-drive/backgrounds/2-sunset-sea.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/sundown-drive/backgrounds/3-chrome-mountains.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/sundown-drive/backgrounds/4-night-highway.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/sundown-drive/backgrounds/5-city-on-the-horizon.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/sundown-drive/backgrounds/6-road-into-the-stars.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["themes/sundown-drive/screensaver.txt", "docs/images/screensavers/sundown-drive.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/sundown-drive/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/images/sundown-drive.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
 path = "themes/surface-tension/backgrounds/01-soap-film.jpg"

@@ -1,0 +1,89 @@
+{
+ "accent": "#faa968",
+ "screensaver": {
+  "from": "1-neon-grid-valley",
+  "args": [
+   "--box",
+   "0.245,0.16,1,0.86",
+   "--detail",
+   "3.4",
+   "--mean",
+   "0.22",
+   "--edges",
+   "0.09",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-neon-grid-valley",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/sundown-drive/build.sh",
+   "local": "1-neon-grid-valley.png",
+   "colours": "Omarchy's Retro '82 theme (/usr/share/omarchy/themes)",
+   "title": "NEON GRID VALLEY",
+   "line1": "A blue grid stretches between dark peaks to a striped sun.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Retro '82 colours",
+   "panel": 0.76
+  },
+  {
+   "file": "2-sunset-sea",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/sundown-drive/build.sh",
+   "local": "2-sunset-sea.png",
+   "colours": "Omarchy's Retro '82 theme (/usr/share/omarchy/themes)",
+   "title": "SUNSET SEA",
+   "line1": "Palm trees lean over the sea beside a long reflection of the sun.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Retro '82 colours"
+  },
+  {
+   "file": "3-chrome-mountains",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/sundown-drive/build.sh",
+   "local": "3-chrome-mountains.png",
+   "colours": "Omarchy's Retro '82 theme (/usr/share/omarchy/themes)",
+   "title": "CHROME MOUNTAINS",
+   "line1": "Peaks of polished metal catch the last light on their slopes.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Retro '82 colours",
+   "panel": 0.76
+  },
+  {
+   "file": "4-night-highway",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/sundown-drive/build.sh",
+   "local": "4-night-highway.png",
+   "colours": "Omarchy's Retro '82 theme (/usr/share/omarchy/themes)",
+   "title": "NIGHT HIGHWAY",
+   "line1": "Red and white light trails wind through the desert at dusk.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Retro '82 colours"
+  },
+  {
+   "file": "5-city-on-the-horizon",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/sundown-drive/build.sh",
+   "local": "5-city-on-the-horizon.png",
+   "colours": "Omarchy's Retro '82 theme (/usr/share/omarchy/themes)",
+   "title": "CITY ON THE HORIZON",
+   "line1": "A suspension bridge leads across the water to a city at dusk.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Retro '82 colours"
+  },
+  {
+   "file": "6-road-into-the-stars",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/sundown-drive/build.sh",
+   "local": "6-road-into-the-stars.png",
+   "colours": "Omarchy's Retro '82 theme (/usr/share/omarchy/themes)",
+   "title": "ROAD INTO THE STARS",
+   "line1": "An empty road climbs towards two crescent moons under an aurora.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Retro '82 colours",
+   "panel": 0.76
+  }
+ ]
+}

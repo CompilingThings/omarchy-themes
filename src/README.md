@@ -8,6 +8,12 @@ scripts that made them, so every picture can be made again and checked.
 | [`build`](build) | Remakes a theme's wallpapers and preview: `src/build <theme>...` or `src/build --all` |
 | [`photowall.py`](photowall.py) | Photo wallpapers: downloads each photo once, cuts it to 16:9 at 3840 x 2160, draws the label bottom right inside the 3:2 view; for Snow Crystal it first cuts the round plate out of each museum scan; with `fit` it sets a whole photo of one animal on a field of its own background colour (Pond Drop) |
 | [`fractalwall.py`](fractalwall.py), [`fractal.c`](fractal.c) | Seahorse Valley's fractals, drawn from their formulas |
+| [`pixel-rain/`](pixel-rain/) | Pixel Rain draws a city at night on a 640 × 360 grid, then enlarges each pixel to a 6 × 6 square |
+| [`mainframe/`](mainframe/) | Mainframe traces the lights of a city, a circuit board, a server hall and a globe in Hackerman green |
+| [`sundown-drive/`](sundown-drive/) | Sundown Drive draws striped sunsets, chrome peaks and winding roads in the colours of Retro '82 |
+| [`quicksilver/`](quicksilver/) | Quicksilver traces light through glass and across metal, silk and molten rock |
+| [`sky-isles/`](sky-isles/) | Sky Isles builds floating cliffs, trees and houses above a sea of clouds |
+| [`alien-worlds/`](alien-worlds/) | Alien Worlds draws a ringed planet, an ice canyon, a crystal field, a desert with two suns, glowing mushrooms and a storm at sea |
 | [`termfractal.py`](termfractal.py) | One of those fractals drawn inside a terminal |
 | [`earthspin.py`](earthspin.py) | Low Orbit's turning Earth video |
 | [`trippyvid.py`](trippyvid.py), [`trippy.frag`](trippy.frag), [`trippygl.c`](trippygl.c) | Good Trip's moving patterns: the shader runs on the graphics chip without a window and ffmpeg makes each seamless loop |
@@ -27,6 +33,15 @@ scripts that made them, so every picture can be made again and checked.
   `rsvg-convert` for the board themes.
 - The labels use Nimbus Sans (`/usr/share/fonts/gsfonts`, package `gsfonts`) and the board themes JetBrains Mono Nerd
   Font, both installed with Omarchy.
+
+Pixel Rain, Mainframe, Sundown Drive, Quicksilver, Sky Isles and Alien Worlds use the stock palettes in
+`/usr/share/omarchy/themes/`, GCC with OpenMP (GNU C11 for Alien Worlds, C++17 for the others),
+GNU awk, libpng and `flock`. Their `build.sh` scripts also use ImageMagick 7 for contact sheets.
+`src/build` draws only missing PNGs in
+`${XDG_CACHE_HOME:-~/.cache}/omarchy-themes/<theme>/src/`, then `photowall.py` adds the labels and saves the JPEGs.
+To redraw a picture after changing its source, remove that PNG from the cache and run `src/build <theme>` again.
+Each renderer takes `cpu.lock` in the PNG output folder, so only one picture draws at a time; set
+`OMARCHY_RENDER_LOCK` to share one lock file between builds.
 
 ## Examples
 

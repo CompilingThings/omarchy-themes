@@ -1,0 +1,90 @@
+{
+ "accent": "#7d82d9",
+ "screensaver": {
+  "from": "1-ringed-giant",
+  "args": [
+   "--box",
+   "0.2,0.05,1,0.61",
+   "--detail",
+   "4",
+   "--mean",
+   "0.30",
+   "--edges",
+   "0.04",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-ringed-giant",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/alien-worlds/build.sh",
+   "local": "1-ringed-giant.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "RINGED GIANT",
+   "line1": "Two sets of rings cross above wind-rippled dunes.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours",
+   "panel": 0.78
+  },
+  {
+   "file": "2-ice-canyon",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/alien-worlds/build.sh",
+   "local": "2-ice-canyon.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "ICE CANYON",
+   "line1": "A frozen river winds between walls of blue ice.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours",
+   "panel": 0.76
+  },
+  {
+   "file": "3-crystal-field",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/alien-worlds/build.sh",
+   "local": "3-crystal-field.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "CRYSTAL FIELD",
+   "line1": "Two moons hang above spires of quartz.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours",
+   "panel": 0.76
+  },
+  {
+   "file": "4-two-sun-desert",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/alien-worlds/build.sh",
+   "local": "4-two-sun-desert.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "TWO-SUN DESERT",
+   "line1": "A sandstone arch frames the paler of two suns.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours",
+   "panel": 0.76
+  },
+  {
+   "file": "5-mushroom-forest",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/alien-worlds/build.sh",
+   "local": "5-mushroom-forest.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "MUSHROOM FOREST",
+   "line1": "Giant mushrooms light the banks of a winding stream.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours"
+  },
+  {
+   "file": "6-ocean-world",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/alien-worlds/build.sh",
+   "local": "6-ocean-world.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "OCEAN WORLD",
+   "line1": "Moonlight catches the waves between dark sea stacks.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours"
+  }
+ ]
+}

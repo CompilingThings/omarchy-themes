@@ -1,0 +1,90 @@
+{
+ "accent": "#7aa2f7",
+ "screensaver": {
+  "from": "1-rain-market",
+  "args": [
+   "--box",
+   "0.45,0.31,0.843,0.823",
+   "--detail",
+   "2.5",
+   "--mean",
+   "0.28",
+   "--edges",
+   "0.05",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-rain-market",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/pixel-rain/build.sh",
+   "local": "1-rain-market.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "RAIN MARKET",
+   "line1": "A red umbrella passes a row of lanterns reflected in the wet street.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours",
+   "panel": 0.76
+  },
+  {
+   "file": "2-high-wires",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/pixel-rain/build.sh",
+   "local": "2-high-wires.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "HIGH WIRES",
+   "line1": "Laundry hangs between the rooftops under a full moon.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours"
+  },
+  {
+   "file": "3-night-express",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/pixel-rain/build.sh",
+   "local": "3-night-express.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "NIGHT EXPRESS",
+   "line1": "A train crosses the river above a little boat with lighted windows.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours",
+   "panel": 0.76
+  },
+  {
+   "file": "4-still-tide",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/pixel-rain/build.sh",
+   "local": "4-still-tide.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "STILL TIDE",
+   "line1": "A trawler lies moored across the harbour from the cranes.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours",
+   "panel": 0.76
+  },
+  {
+   "file": "5-fire-escape",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/pixel-rain/build.sh",
+   "local": "5-fire-escape.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "FIRE ESCAPE",
+   "line1": "A cat on the railing watches a moth above a plume of steam.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours"
+  },
+  {
+   "file": "6-lamplight",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/pixel-rain/build.sh",
+   "local": "6-lamplight.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "LAMPLIGHT",
+   "line1": "A desk lamp lights an open book beside a rain-streaked window.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours",
+   "panel": 0.76
+  }
+ ]
+}
