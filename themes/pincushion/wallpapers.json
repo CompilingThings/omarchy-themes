@@ -1,0 +1,117 @@
+{
+ "accent": "#7C88FF",
+ "screensaver": {
+  "from": "02-long-spined",
+  "args": [
+   "--hide",
+   "0.40,0.84,1,1",
+   "--box",
+   "0.27,0.04,0.73,0.88",
+   "--detail",
+   "3",
+   "--mean",
+   "0.15",
+   "--edges",
+   "0.7",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "01-fire-urchin",
+   "by": "prilfish",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Pygmy_Cuttlefish_on_Fire_Seaurchin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pygmy_Cuttlefish_on_Fire_Seaurchin.jpg",
+   "title": "FIRE URCHIN",
+   "line1": "A fire urchin, its stinging spines in candy stripes, with a pygmy cuttlefish resting on it.",
+   "line2": "25 July 2010  ·  Photo: prilfish  ·  CC BY 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "02-long-spined",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Erizo_diadema_%28Diadema_setosum%29%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-01%2C_DD_153.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erizo_diadema_(Diadema_setosum),_Zanz%C3%ADbar,_Tanzania,_2024-06-01,_DD_153.jpg",
+   "title": "LONG-SPINED SEA URCHIN",
+   "line1": "A long-spined sea urchin from above at Zanzibar; the orange ring in the middle is its vent.",
+   "line2": "1 June 2024  ·  Photo: Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ]
+  },
+  {
+   "file": "03-collector-urchin",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Erizo_de_mar_%28Tripneustes_gratilla%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_80.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erizo_de_mar_(Tripneustes_gratilla),_Anilao,_Filipinas,_2023-08-24,_DD_80.jpg",
+   "title": "COLLECTOR URCHIN",
+   "line1": "A collector urchin at Anilao, Philippines: a deep blue body set with orange spines.",
+   "line2": "24 August 2023  ·  Photo: Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "04-flower-urchin",
+   "by": "Diego Delso",
+   "licence": "CC-BY-SA-4.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Erizo_de_flor_%28Toxopneustes_pileolus%29%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-01%2C_DD_133.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erizo_de_flor_(Toxopneustes_pileolus),_Zanz%C3%ADbar,_Tanzania,_2024-06-01,_DD_133.jpg",
+   "title": "FLOWER URCHIN",
+   "line1": "A flower urchin at Zanzibar; each little flower is a tiny venomous pincer.",
+   "line2": "1 June 2024  ·  Photo: Diego Delso  ·  CC BY-SA 4.0",
+   "crop": [
+    0.5,
+    0.5,
+    1.15
+   ],
+   "panel": true
+  },
+  {
+   "file": "05-radiant-urchin",
+   "by": "Q. Phia",
+   "licence": "CC-BY-2.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Astropyga_radiata_Q_Phia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Astropyga_radiata_Q_Phia.jpg",
+   "title": "RADIANT SEA URCHIN",
+   "line1": "A radiant sea urchin, Philippines: long red spines banded in cream and rows of blue spots.",
+   "line2": "28 February 2014  ·  Photo: Q. Phia  ·  CC BY 2.0",
+   "crop": [
+    0.5,
+    0.5,
+    1
+   ],
+   "panel": true
+  },
+  {
+   "file": "06-gonads",
+   "by": "Nandaro",
+   "licence": "CC-BY-SA-3.0",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/California_Sea_Urchin_02_%28Redondo_Beach_CA_20140215-0173%29.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:California_Sea_Urchin_02_(Redondo_Beach_CA_20140215-0173).JPG",
+   "title": "GONADS (UNI)",
+   "line1": "Inside an opened red sea urchin: its five orange gonads, the part eaten as uni.",
+   "line2": "15 February 2014  ·  Photo: Nandaro  ·  CC BY-SA 3.0",
+   "crop": [
+    0.5,
+    0.47,
+    1
+   ],
+   "panel": true
+  }
+ ]
+}

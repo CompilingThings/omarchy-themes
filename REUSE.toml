@@ -2415,6 +2415,60 @@ SPDX-FileCopyrightText = "MarekMiś"
 SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
+path = "themes/pincushion/backgrounds/01-fire-urchin.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "prilfish"
+SPDX-License-Identifier = "CC-BY-2.0"
+
+[[annotations]]
+path = "themes/pincushion/backgrounds/02-long-spined.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/pincushion/backgrounds/03-collector-urchin.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/pincushion/backgrounds/04-flower-urchin.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/pincushion/backgrounds/05-radiant-urchin.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Q. Phia"
+SPDX-License-Identifier = "CC-BY-2.0"
+
+[[annotations]]
+path = "themes/pincushion/backgrounds/06-gonads.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "Nandaro"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = ["themes/pincushion/screensaver.txt", "docs/images/screensavers/pincushion.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Diego Delso"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "themes/pincushion/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "prilfish"
+SPDX-License-Identifier = "CC-BY-2.0"
+
+[[annotations]]
+path = "docs/images/pincushion.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "prilfish"
+SPDX-License-Identifier = "CC-BY-2.0"
+
+[[annotations]]
 path = "themes/plumage/backgrounds/01-peacock.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "Ermell"
@@ -4373,5 +4427,5 @@ SPDX-License-Identifier = "CC-BY-2.0 AND CC-BY-4.0 AND CC-BY-SA-2.0 AND CC-BY-SA
 [[annotations]]
 path = "docs/images/gallery.jpg"
 precedence = "override"
-SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Anitava Roy", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "Brian Gratwicke", "Bruno C. Vellutini", "David Linstead", "Didier Descouens", "Diego Delso", "ESA & NASA/Solar Orbiter/EUI Team, E. Kraaikamp (ROB)", "Ermell", "Fernando Losada Rodríguez", "H. Zell", "Irina Klimova, Microcosmos lab", "Ivar Leidus", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Luisa Demarchi, Ilaria Bertocchi, Alessandra Oberto", "MarekMiś", "Massimo Brizzi", "Mikron86", "NASA", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, A. Pagan (STScI)", "NASA/JPL-Caltech/MSSS", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NIAID", "Picturepest", "Rollingskyphoto", "Ryan Hodnett", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Sylke Rohrlach", "Sándor Bancsó", "Tero Karppinen", "U.S. Forest Service, Alaska Region", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)"]
+SPDX-FileCopyrightText = ["2026 CompilingThings", "Alexander Klepnev", "Anatoly Mikhaltsov", "Andrei Savitsky", "Anitava Roy", "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla", "Brian Gratwicke", "Bruno C. Vellutini", "David Linstead", "Didier Descouens", "Diego Delso", "ESA & NASA/Solar Orbiter/EUI Team, E. Kraaikamp (ROB)", "Ermell", "Fernando Losada Rodríguez", "H. Zell", "Irina Klimova, Microcosmos lab", "Ivar Leidus", "Johannes Groll (Unsplash)", "KarlGaff", "Korinna", "Lobastov BM", "Luisa Demarchi, Ilaria Bertocchi, Alessandra Oberto", "MarekMiś", "Massimo Brizzi", "Mikron86", "NASA", "NASA, ESA, CSA, STScI", "NASA, ESA, CSA, STScI, A. Pagan (STScI)", "NASA/JPL-Caltech/MSSS", "NASA/JPL/Space Science Institute", "NASA/Roscosmos", "NIAID", "Picturepest", "Rollingskyphoto", "Ryan Hodnett", "Sergio Bertazzo", "Steve Jurvetson", "Strekeisen", "Sylke Rohrlach", "Sándor Bancsó", "Tero Karppinen", "U.S. Forest Service, Alaska Region", "USGS Bee Inventory and Monitoring Lab", "VektorF", "Wilson A. Bentley (The Met)", "prilfish"]
 SPDX-License-Identifier = "CC-BY-2.0 AND CC-BY-4.0 AND CC-BY-SA-2.0 AND CC-BY-SA-3.0 AND CC-BY-SA-3.0-IGO AND CC-BY-SA-4.0 AND CC0-1.0 AND LicenseRef-NASA-Media AND LicenseRef-USGS-Public-Domain"

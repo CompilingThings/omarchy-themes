@@ -566,6 +566,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `04-plantain` (`src/asciiart.py`), so by Sylwiaxak, CC BY 4.0, like that wallpaper.
 
+## Pincushion
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `01-fire-urchin.jpg` | prilfish | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Pygmy_Cuttlefish_on_Fire_Seaurchin.jpg) |
+| `02-long-spined.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Erizo_diadema_(Diadema_setosum),_Zanz%C3%ADbar,_Tanzania,_2024-06-01,_DD_153.jpg) |
+| `03-collector-urchin.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Erizo_de_mar_(Tripneustes_gratilla),_Anilao,_Filipinas,_2023-08-24,_DD_80.jpg) |
+| `04-flower-urchin.jpg` | Diego Delso | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Erizo_de_flor_(Toxopneustes_pileolus),_Zanz%C3%ADbar,_Tanzania,_2024-06-01,_DD_133.jpg) |
+| `05-radiant-urchin.jpg` | Q. Phia | CC BY 2.0 | [source](https://commons.wikimedia.org/wiki/File:Astropyga_radiata_Q_Phia.jpg) |
+| `06-gonads.jpg` | Nandaro | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:California_Sea_Urchin_02_(Redondo_Beach_CA_20140215-0173).JPG) |
+
+`screensaver.txt`: text art of `02-long-spined` (`src/asciiart.py`), so by Diego Delso, CC BY-SA 4.0, like that wallpaper.
+
 ## Plumage
 
 | Wallpaper | By | Licence | Source |

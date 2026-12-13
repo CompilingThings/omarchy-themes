@@ -1,0 +1,48 @@
+mode = "dark"
+
+# Pincushion: living sea urchins up close: a fire urchin with a pygmy cuttlefish resting on it, a long-spined urchin
+# from above, a blue and orange collector urchin, a flower urchin, a radiant urchin in red, and the five orange
+# gonads inside an opened red sea urchin. A deep sea-floor black background, cool white text, collector-urchin blue
+# as the accent and the window border turning from it into fire-urchin orange.
+
+accent = "#7C88FF"
+selection = "#1C2040"
+muted = "#565C78"
+
+background = "#08090F"
+dark_background = "#06070B"
+darker_background = "#020204"
+lighter_background = "#171A2A"
+
+foreground = "#EEF0F8"
+dark_foreground = "#9498B0"
+light_foreground = "#D2D6E6"
+bright_foreground = "#FFFFFF"
+
+# The focused window: collector-urchin blue turning to fire-urchin orange
+hyprland_active_border = "rgba(7c88ffff) rgba(f28c3cff) 45deg"
+hyprland_inactive_border = "rgba(171a2acc)"
+
+# red: the red spines of the radiant urchin, wallpaper 05
+red = "#F0585A"
+# orange: the glowing orange of the fire urchin and of the gonads, wallpapers 01 and 06
+orange = "#F28C3C"
+# yellow: the orange-gold spines of the collector urchin, wallpaper 03
+yellow = "#F2C24E"
+# green: a sea-grass green, kept in the same clear range
+green = "#9CCB7A"
+# cyan: a sea-water teal, kept in the same clear range
+cyan = "#62C6D6"
+# blue: the deep blue body of the collector urchin, wallpaper 03
+blue = "#7C88FF"
+# magenta: the violet tips of the fire urchin's spines, wallpaper 01
+magenta = "#C890F2"
+# brown: the brown of the reef rock, kept in the same clear range
+brown = "#B07A4A"
+
+bright_red = "#F7AEAE"
+bright_yellow = "#F8E2A8"
+bright_green = "#CDE6BA"
+bright_cyan = "#B2E4EC"
+bright_blue = "#C0C6FF"
+bright_magenta = "#E4C8F8"

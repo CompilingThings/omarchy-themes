@@ -8,6 +8,10 @@ picture or colour a patch).
 
 ### Added
 
+- Pincushion: living sea urchins up close: a fire urchin with a pygmy cuttlefish, a long-spined urchin from above, a
+  blue collector urchin, a flower urchin, a red radiant urchin, and the five orange gonads inside an opened red sea
+  urchin (Diego Delso, prilfish, Q. Phia, Nandaro); collector-urchin blue and fire-urchin orange, with its own
+  screensaver
 - Grok 5: a parody of xAI's Grok 5, promised "before the end of this year" in August 2025 and given four more
   dates since: six pages drawn here with headless Chromium (src/grok): crushingly good, a launch countdown that scrubs
   at zero (a 4 s loop), approaching 5, new name same Grok, nutrition facts and the mission board; black and launch
