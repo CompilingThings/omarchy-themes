@@ -35,6 +35,7 @@ EDITORS = ("neovim.lua", "vscode.json")
 WITH_ICONS = (*EDITORS, "icons.theme")
 FROM_OMARCHY = {
     "alien-worlds": ("Tokyo Night", EDITORS),
+    "labzero": ("Nord", EDITORS),
     "mainframe": ("Hackerman", EDITORS),
     "pixel-rain": ("Tokyo Night", EDITORS),
     "quicksilver": ("Matte Black", WITH_ICONS),

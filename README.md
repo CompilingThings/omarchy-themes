@@ -3,7 +3,7 @@
 [![check](https://github.com/CompilingThings/omarchy-themes/actions/workflows/check.yml/badge.svg)](https://github.com/CompilingThings/omarchy-themes/actions/workflows/check.yml)
 [![MIT licence](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
 
-**Seventy-three themes for [Omarchy](https://omarchy.org), each with its own animated screensaver:** the planets, the Sun and the Moon in real spacecraft photos,
+**Seventy-four themes for [Omarchy](https://omarchy.org), each with its own animated screensaver:** the planets, the Sun and the Moon in real spacecraft photos,
 the northern lights over Norway, mushrooms from forests round the world, slime moulds, pond algae, Victorian dyed microscope slides, bird feathers, sea slugs on coral reefs, insect eggs, meteorites, lichens, sea anemones, seashells, carnivorous plants, chrysalises, corals, ocean drifters, tube worms, sea stars, living sea urchins and the gonads inside one, octopus and squid, radiolarians, insects up close, and under the microscope the animals in a drop of pond water, single cells, rotifers, a tardigrade and a hydra from the pond in dark-field light, the same animals glowing in colour on black, crystals and slices of rock in polarised light, crystals standing alone on black, bubbles and soap films, mineral specimens in the studio, animal skulls on black, bacteria colonies through the eyepiece, the cells of leaves, parasites of fish, mineral growing in the heart and in kidney stones, a sea urchin's teeth and shell, jeans, a face mask, stockings, sand and painkillers from around the house, the stamens of flowers heavy with pollen, the skin of their petals, the bare silicon inside old chips, plant stems sliced thin and glowing, brains, eyes and cells lit with glowing dyes, viruses coloured in from the electron microscope, the immune cells that fight them, butterfly wings scale by scale, and insects glowing under violet light, frog and reptile eyes, glowing jellyfish, single snowflakes photographed a century ago, lightning and thunderstorms, fractals drawn from their formulas, happy moving patterns that never stop, a rainy city in pixel art, glowing circuits and server halls, roads into the sunset, sculptures in glass and metal, islands floating above the clouds, six imaginary worlds under alien skies, the circuit boards of a homemade computer, and two parodies: OpenAI's GPT-6.3 Astra, still coming soon, and xAI's Grok 5, still crushingly good, eventually.
 Every still wallpaper is 4K and carries a small label saying what it shows and who made it.
 
@@ -12,6 +12,7 @@ Every still wallpaper is 4K and carries a small label saying what it shows and w
 | | Theme | What it is |
 |---|---|---|
 | <img src="docs/images/alien-worlds.jpg" alt="Alien Worlds" width="240"> | [**Alien Worlds**](themes/alien-worlds/README.md) | A ringed planet above dunes, a frozen canyon, quartz spires, two suns, glowing mushrooms and a storm at sea in Ethereal colours |
+| <img src="docs/images/labzero.jpg" alt="LabZero" width="240"> | [**LabZero**](themes/labzero/README.md) | A robot rabbit scientist dives through a circuit board into an archive of datasets, in the ice blue and cream of the LabZero website |
 | <img src="docs/images/animalcule.jpg" alt="Animalcule" width="240"> | [**Animalcule**](themes/animalcule/README.md) | Pond life in dark-field light: a volvox ball carrying its young, a green alga, bell animalcules, a rotifer colony, a tardigrade, a hydra; volvox lime and hydra blue |
 | <img src="docs/images/astra-6-3.jpg" alt="Astra 6.3" width="240"> | [**Astra 6.3**](themes/astra-6-3/README.md) | A parody of OpenAI's GPT-6.3 Astra, the model that was everywhere except released: six fake launch pages (coming soon, an off-the-chart benchmark, a dot that thinks for 3 weeks and moves, the road of leaks, the roadmap, at capacity); black and hype pink |
 | <img src="docs/images/bedrock.jpg" alt="Bedrock" width="240"> | [**Bedrock**](themes/bedrock/README.md) | Rock sliced thin and seen between crossed polarisers: olivine, kyanite, serpentine veins, myrmekite; gold and cyan |
@@ -155,7 +156,8 @@ Each theme's page shows its picture. To undo, delete the two files; the picture 
 The scripts that made every wallpaper are in [src/](src/README.md). `src/photowall.py` crops and labels photos,
 `src/fractal.c` draws the fractals and `src/earthspin.py` draws the turning Earth. Pixel Rain, Mainframe,
 Sundown Drive, Quicksilver, Sky Isles and Alien Worlds each have a `src/<theme>/build.sh` that draws the pictures in the
-colours of one stock Omarchy theme. `src/build <theme>` remakes a theme from its `wallpapers.json`.
+colours of one stock Omarchy theme. [LabZero](src/labzero/README.md) draws its six scenes in a palette derived
+from the lab's website. `src/build <theme>` remakes a theme from its `wallpapers.json`.
 
 ## Contributing
 
@@ -170,7 +172,7 @@ Copyright 2026 CompilingThings.
   `shell.*.toml`): [MIT](LICENSE).
 - [CC BY 4.0](LICENSES/CC-BY-4.0.txt) covers the pictures made for this repository, including Boardroom, Traceroute,
   Seahorse Valley's fractals, Low Orbit's turning Earth, Good Trip's patterns, Pixel Rain, Mainframe, Sundown Drive,
-  Quicksilver, Sky Isles and Alien Worlds. Each `preview.png` and the pictures in `docs/images/` are small copies of
+  Quicksilver, Sky Isles, Alien Worlds and LabZero. Each `preview.png` and the pictures in `docs/images/` are small copies of
   wallpapers and keep the licence of the wallpaper they show.
 - Photos: each under its own licence, printed on the picture and listed in [CREDITS.md](CREDITS.md): NASA's media
   guidelines, CC BY, CC BY-SA, CC0, and CC BY-NC-SA for three of Grand Tour's Juno pictures, which may not be used
@@ -178,7 +180,7 @@ Copyright 2026 CompilingThings.
 - The boot screen logo is Omarchy's (MIT, copyright David Heinemeier Hansson). Seahorse Valley uses Omarchy's Tokyo
   Night files and Good Trip its Catppuccin files for Neovim, VS Code and icons, unchanged (MIT). Pixel Rain,
   Mainframe, Sundown Drive, Quicksilver, Sky Isles and Alien Worlds also use Omarchy's stock Neovim and VS Code
-  files. Their theme pages name the source palettes and icon themes.
+  files; LabZero uses the stock Nord ones. Their theme pages name the source palettes and icon themes.
 
 [REUSE.toml](REUSE.toml) gives the copyright and licence of every file in the
 [REUSE](https://reuse.software/) format.

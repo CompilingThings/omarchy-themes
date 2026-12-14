@@ -486,6 +486,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `02-nucleation` (`src/asciiart.py`), so by KarlGaff, CC BY 4.0, like that wallpaper.
 
+## LabZero
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-chase.jpg` | CompilingThings | CC BY 4.0 | made with `src/labzero/build.sh` |
+| `2-rabbit-hole.jpg` | CompilingThings | CC BY 4.0 | made with `src/labzero/build.sh` |
+| `3-down-the-hole.jpg` | CompilingThings | CC BY 4.0 | made with `src/labzero/build.sh` |
+| `4-warren.jpg` | CompilingThings | CC BY 4.0 | made with `src/labzero/build.sh` |
+| `5-lab.jpg` | CompilingThings | CC BY 4.0 | made with `src/labzero/build.sh` |
+| `6-from-zero.jpg` | CompilingThings | CC BY 4.0 | made with `src/labzero/build.sh` |
+
+`screensaver.txt`: text art of `5-lab` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`: from Omarchy's Nord theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
+
 ## Lantern
 
 | Wallpaper | By | Licence | Source |

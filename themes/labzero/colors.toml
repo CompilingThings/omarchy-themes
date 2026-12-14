@@ -1,0 +1,38 @@
+mode = "dark"
+
+# LabZero
+# Silkscreen, blue traces and a rabbit in the via.
+
+accent = "#8fd3ff"
+selection = "#2d404e"
+muted = "#687e8c"
+
+background = "#0b0d10"
+dark_background = "#08090b"
+darker_background = "#060709"
+lighter_background = "#161d23"
+
+foreground = "#f2efe8"
+dark_foreground = "#6f8695"
+light_foreground = "#a4c7dd"
+bright_foreground = "#f8f7f3"
+
+# The focused window: a trace fading into cream silkscreen
+hyprland_active_border = "rgba(8fd3ffff) rgba(f2efe8ff) 45deg"
+hyprland_inactive_border = "rgba(161d23cc)"
+
+red = "#dd8e8e"
+orange = "#dab499"
+yellow = "#e1d4af"
+green = "#9cccad"
+cyan = "#96d8db"
+blue = "#8cbcf4"
+magenta = "#dbabce"
+brown = "#a88b76"
+
+bright_red = "#e4b1ad"
+bright_yellow = "#e7dec4"
+bright_green = "#bbd9c2"
+bright_cyan = "#b8e1e0"
+bright_blue = "#8fd3ff"
+bright_magenta = "#e4c4d8"

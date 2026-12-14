@@ -8,6 +8,9 @@ picture or colour a patch).
 
 ### Added
 
+- LabZero: a robot rabbit scientist follows a glowing trace into a circuit board, down to an archive of datasets and
+  back to the lab bench. Six wallpapers in the colours of the LabZero website and a braille screensaver of the rabbit
+  at the terminal
 - Alien Worlds: six imaginary landscapes drawn in Ethereal colours, from dunes under a ringed giant to a moonlit
   ocean, with a braille screensaver of the planet and its rings
 - Sky Isles: six views of islands floating above the clouds, with a waterfall, a lighthouse, a cabin, rope bridges,

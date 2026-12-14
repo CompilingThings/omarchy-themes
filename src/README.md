@@ -14,6 +14,7 @@ scripts that made them, so every picture can be made again and checked.
 | [`quicksilver/`](quicksilver/) | Quicksilver traces light through glass and across metal, silk and molten rock |
 | [`sky-isles/`](sky-isles/) | Sky Isles builds floating cliffs, trees and houses above a sea of clouds |
 | [`alien-worlds/`](alien-worlds/) | Alien Worlds draws a ringed planet, an ice canyon, a crystal field, a desert with two suns, glowing mushrooms and a storm at sea |
+| [`labzero/`](labzero/) | LabZero follows a robot rabbit scientist down a via into an archive of datasets and back to the lab bench |
 | [`termfractal.py`](termfractal.py) | One of those fractals drawn inside a terminal |
 | [`earthspin.py`](earthspin.py) | Low Orbit's turning Earth video |
 | [`trippyvid.py`](trippyvid.py), [`trippy.frag`](trippy.frag), [`trippygl.c`](trippygl.c) | Good Trip's moving patterns: the shader runs on the graphics chip without a window and ffmpeg makes each seamless loop |
@@ -37,6 +38,9 @@ scripts that made them, so every picture can be made again and checked.
 Pixel Rain, Mainframe, Sundown Drive, Quicksilver, Sky Isles and Alien Worlds use the stock palettes in
 `/usr/share/omarchy/themes/`, GCC with OpenMP (GNU C11 for Alien Worlds, C++17 for the others),
 GNU awk, libpng and `flock`. Their `build.sh` scripts also use ImageMagick 7 for contact sheets.
+
+LabZero uses its own palette derived from the LabZero website. Its [renderer](labzero/README.md) needs GCC
+with C++20 and OpenMP, pkg-config, Cairo 1.18, libpng, JetBrains Mono Nerd Font, `flock` and ImageMagick 7.
 `src/build` draws only missing PNGs in
 `${XDG_CACHE_HOME:-~/.cache}/omarchy-themes/<theme>/src/`, then `photowall.py` adds the labels and saves the JPEGs.
 To redraw a picture after changing its source, remove that PNG from the cache and run `src/build <theme>` again.

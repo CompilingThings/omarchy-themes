@@ -2061,6 +2061,72 @@ SPDX-FileCopyrightText = "MarekMiś"
 SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
+path = "themes/labzero/neovim.lua"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/labzero/vscode.json"
+precedence = "override"
+SPDX-FileCopyrightText = "David Heinemeier Hansson (Omarchy)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "themes/labzero/backgrounds/1-chase.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/labzero/backgrounds/2-rabbit-hole.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/labzero/backgrounds/3-down-the-hole.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/labzero/backgrounds/4-warren.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/labzero/backgrounds/5-lab.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/labzero/backgrounds/6-from-zero.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["themes/labzero/screensaver.txt", "docs/images/screensavers/labzero.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "themes/labzero/preview.png"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = "docs/images/labzero.jpg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 CompilingThings"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
 path = "themes/lantern/backgrounds/01-moth.jpg"
 precedence = "override"
 SPDX-FileCopyrightText = "Alexander Klepnev"

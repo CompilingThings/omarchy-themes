@@ -1,0 +1,92 @@
+{
+ "accent": "#8fd3ff",
+ "screensaver": {
+  "from": "5-lab",
+  "args": [
+   "--box",
+   "0.17,0.03,0.83,0.61",
+   "--cols",
+   "106",
+   "--rows",
+   "25",
+   "--detail",
+   "1.0",
+   "--mean",
+   "0.201",
+   "--edges",
+   "0.1",
+   "--level",
+   "0.45",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-chase",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/labzero/build.sh",
+   "local": "1-chase.png",
+   "colours": "own LabZero palette, from the LabZero site colours",
+   "title": "THE CHASE",
+   "line1": "A rabbit scientist sprints along a glowing trace toward a via.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  LabZero colours"
+  },
+  {
+   "file": "2-rabbit-hole",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/labzero/build.sh",
+   "local": "2-rabbit-hole.png",
+   "colours": "own LabZero palette, from the LabZero site colours",
+   "title": "THE RABBIT HOLE",
+   "line1": "The rabbit dives into the via, past rings of blue light.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  LabZero colours"
+  },
+  {
+   "file": "3-down-the-hole",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/labzero/build.sh",
+   "local": "3-down-the-hole.png",
+   "colours": "own LabZero palette, from the LabZero site colours",
+   "title": "DOWN THE HOLE",
+   "line1": "The rabbit holds a clipboard as rows of data spiral past.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  LabZero colours"
+  },
+  {
+   "file": "4-warren",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/labzero/build.sh",
+   "local": "4-warren.png",
+   "colours": "own LabZero palette, from the LabZero site colours",
+   "title": "THE WARREN",
+   "line1": "Tunnels link stacks of glass plates, each marked with a dataset ID.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  LabZero colours"
+  },
+  {
+   "file": "5-lab",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/labzero/build.sh",
+   "local": "5-lab.png",
+   "colours": "own LabZero palette, from the LabZero site colours",
+   "title": "THE LAB",
+   "line1": "The rabbit checks the datasets at a terminal.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  LabZero colours"
+  },
+  {
+   "file": "6-from-zero",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/labzero/build.sh",
+   "local": "6-from-zero.png",
+   "colours": "own LabZero palette, from the LabZero site colours",
+   "title": "FROM ZERO",
+   "line1": "A line of stars climbs from a glowing ring on the lake.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  LabZero colours"
+  }
+ ]
+}
