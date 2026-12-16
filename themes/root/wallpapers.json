@@ -1,0 +1,92 @@
+{
+ "accent": "#7daea3",
+ "screensaver": {
+  "from": "1-tree",
+  "args": [
+   "--hide",
+   "0.15,0.80,0.337,0.88",
+   "--box",
+   "0.158,0.006,0.85,0.878",
+   "--cols",
+   "106",
+   "--rows",
+   "25",
+   "--detail",
+   "3.8",
+   "--mean",
+   "0.21",
+   "--edges",
+   "0",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-tree",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/root/build.sh",
+   "local": "1-tree.png",
+   "colours": "Omarchy's Gruvbox theme (/usr/share/omarchy/themes)",
+   "title": "TREE",
+   "line1": "Every file and folder on Linux hangs from one root.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Gruvbox colours"
+  },
+  {
+   "file": "2-slash",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/root/build.sh",
+   "local": "2-slash.png",
+   "colours": "Omarchy's Gruvbox theme (/usr/share/omarchy/themes)",
+   "title": "SLASH",
+   "line1": "The slash / names the top folder of the whole tree.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Gruvbox colours"
+  },
+  {
+   "file": "3-home",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/root/build.sh",
+   "local": "3-home.png",
+   "colours": "Omarchy's Gruvbox theme (/usr/share/omarchy/themes)",
+   "title": "HOME",
+   "line1": "Each person has a folder here for their own files.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Gruvbox colours"
+  },
+  {
+   "file": "4-dev",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/root/build.sh",
+   "local": "4-dev.png",
+   "colours": "Omarchy's Gruvbox theme (/usr/share/omarchy/themes)",
+   "title": "DEV",
+   "line1": "Device files. null swallows everything, tty is a terminal, sda is a disk.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Gruvbox colours"
+  },
+  {
+   "file": "5-tmp",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/root/build.sh",
+   "local": "5-tmp.png",
+   "colours": "Omarchy's Gruvbox theme (/usr/share/omarchy/themes)",
+   "title": "TMP",
+   "line1": "Temporary files stay here for a short time.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Gruvbox colours"
+  },
+  {
+   "file": "6-mount",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/root/build.sh",
+   "local": "6-mount.png",
+   "colours": "Omarchy's Gruvbox theme (/usr/share/omarchy/themes)",
+   "title": "MOUNT",
+   "line1": "A second disk joins the tree. sdb1 is its first partition.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Gruvbox colours"
+  }
+ ]
+}

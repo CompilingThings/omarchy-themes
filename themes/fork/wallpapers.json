@@ -1,0 +1,92 @@
+{
+ "accent": "#7aa2f7",
+ "screensaver": {
+  "from": "1-fork",
+  "args": [
+   "--hide",
+   "0.58,0.866,0.92,0.98",
+   "--box",
+   "0.026,0.21,0.974,0.936",
+   "--cols",
+   "106",
+   "--rows",
+   "25",
+   "--detail",
+   "3.6",
+   "--mean",
+   "0.092",
+   "--edges",
+   "0",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-fork",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/fork/build.sh",
+   "local": "1-fork.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "FORK",
+   "line1": "A running program makes a copy. Parent and child run side by side.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours"
+  },
+  {
+   "file": "2-split",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/fork/build.sh",
+   "local": "2-split.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "SPLIT",
+   "line1": "One stream splits in two. Each can take its own path.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours"
+  },
+  {
+   "file": "3-child",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/fork/build.sh",
+   "local": "3-child.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "CHILD",
+   "line1": "The child is the copy. It starts with the same bends as its parent.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours"
+  },
+  {
+   "file": "4-zombie",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/fork/build.sh",
+   "local": "4-zombie.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "ZOMBIE",
+   "line1": "The program has finished. Its entry stays until the parent collects it.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours"
+  },
+  {
+   "file": "5-wait",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/fork/build.sh",
+   "local": "5-wait.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "WAIT",
+   "line1": "The parent waits for its children to finish.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours"
+  },
+  {
+   "file": "6-bomb",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/fork/build.sh",
+   "local": "6-bomb.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "BOMB",
+   "line1": "A fork bomb keeps making copies until the computer is full.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours"
+  }
+ ]
+}

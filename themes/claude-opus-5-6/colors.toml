@@ -1,0 +1,47 @@
+mode = "dark"
+
+# Claude Opus 5.6: a parody of Anthropic and Claude, made by Claude: the model that is paused, the weekly limit,
+# "You're absolutely right!", the shop, Mt. Moon and the poem names. Six pages in their style: warm black, ivory type
+# and a clay glow. Black background, neutral greys, Claude clay as the accent and the window border from sand into clay.
+
+accent = "#D97757"
+selection = "#3D2A22"
+muted = "#4A4A4A"
+
+background = "#0A0A0A"
+dark_background = "#050505"
+darker_background = "#000000"
+lighter_background = "#1A1A1A"
+
+foreground = "#F5F5F5"
+dark_foreground = "#8A8A8A"
+light_foreground = "#D0D0D0"
+bright_foreground = "#FFFFFF"
+
+# The focused window: sand into clay
+hyprland_active_border = "rgba(e8c9a0ff) rgba(d97757ff) 45deg"
+hyprland_inactive_border = "rgba(1a1a1acc)"
+
+# red: the "weekly limit" red
+red = "#FF3B30"
+# orange: a warm orange
+orange = "#FF8C42"
+# yellow: a warm amber
+yellow = "#FFB020"
+# green: a mint, the colour of a profit (unused so far)
+green = "#6FD08C"
+# cyan: a pale sky blue
+cyan = "#7FC8E0"
+# blue: a soft blue
+blue = "#7FA8FF"
+# magenta: a soft violet
+magenta = "#C08CFF"
+# brown: a burnt bronze
+brown = "#A0703F"
+
+bright_red = "#FF8A80"
+bright_yellow = "#FFD27A"
+bright_green = "#B0EBC2"
+bright_cyan = "#C0E6F2"
+bright_blue = "#C4D6FF"
+bright_magenta = "#E2CCFF"

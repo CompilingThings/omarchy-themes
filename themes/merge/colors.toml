@@ -1,0 +1,40 @@
+mode = "dark"
+
+# Merge uses the colours of Omarchy's Kanagawa theme.
+# Three stock colours are too dim for small text on the background (4.5:1 needed), so each takes the closest
+# colour of the Kanagawa palette (rebelot/kanagawa.nvim) that passes: red waveRed for autumnRed (3.2:1),
+# bright_red peachRed for samuraiRed (3.7:1), orange dragonRed for #c17158 (4.49:1).
+
+accent = "#dcd7ba"
+selection = "#363646"
+muted = "#54546D"
+
+background = "#1f1f28"
+dark_background = "#17171e"
+darker_background = "#111116"
+lighter_background = "#223249"
+
+foreground = "#dcd7ba"
+dark_foreground = "#727169"
+light_foreground = "#c8c093"
+bright_foreground = "#dcd7ba"
+
+# The focused window: platform lamp light fading into the blue of the main line
+hyprland_active_border = "rgba(dcd7baff) rgba(7e9cd8ff) 45deg"
+hyprland_inactive_border = "rgba(54546dcc)"
+
+red = "#e46876"
+orange = "#c4746e"
+yellow = "#c0a36e"
+green = "#76946a"
+cyan = "#6a9589"
+blue = "#7e9cd8"
+magenta = "#957fb8"
+brown = "#60382c"
+
+bright_red = "#ff5d62"
+bright_yellow = "#e6c384"
+bright_green = "#98bb6c"
+bright_cyan = "#7aa89f"
+bright_blue = "#7fb4ca"
+bright_magenta = "#938aa9"

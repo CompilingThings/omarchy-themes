@@ -1,0 +1,47 @@
+mode = "dark"
+
+# Gemini 4 Argon: a parody of Google's AI years: the names, the speed and the graveyard (its newest top model was
+# deprecated seven weeks after launch). Six pages in their style: black, white type and the blue-violet-rose Gemini
+# glow. Black background, neutral greys, Google blue as the accent and the window border in Google's four colours.
+
+accent = "#4285F4"
+selection = "#12264F"
+muted = "#4A4A4A"
+
+background = "#0A0A0A"
+dark_background = "#050505"
+darker_background = "#000000"
+lighter_background = "#1A1A1A"
+
+foreground = "#F5F5F5"
+dark_foreground = "#8A8A8A"
+light_foreground = "#D0D0D0"
+bright_foreground = "#FFFFFF"
+
+# The focused window: blue, red, yellow and green
+hyprland_active_border = "rgba(4285f4ff) rgba(ea4335ff) rgba(fbbc05ff) rgba(34a853ff) 45deg"
+hyprland_inactive_border = "rgba(1a1a1acc)"
+
+# red: the "DEPRECATED" stamp red
+red = "#FF3B30"
+# orange: a warm orange
+orange = "#FF8C42"
+# yellow: a banana yellow
+yellow = "#FFB020"
+# green: a mint
+green = "#6FD08C"
+# cyan: a pale sky blue
+cyan = "#7FC8E0"
+# blue: a soft blue
+blue = "#7FA8FF"
+# magenta: a soft violet
+magenta = "#C08CFF"
+# brown: a burnt bronze
+brown = "#A0703F"
+
+bright_red = "#FF8A80"
+bright_yellow = "#FFD27A"
+bright_green = "#B0EBC2"
+bright_cyan = "#C0E6F2"
+bright_blue = "#C4D6FF"
+bright_magenta = "#E2CCFF"

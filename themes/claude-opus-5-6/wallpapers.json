@@ -1,0 +1,72 @@
+{
+ "accent": "#D97757",
+ "screensaver": {
+  "from": "1-opus-5-6",
+  "args": [
+   "--box",
+   "0.10,0.235,0.90,0.445",
+   "--detail",
+   "4.0",
+   "--gamma",
+   "1.0",
+   "--level",
+   "0.4"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-opus-5-6",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/claude/build.py",
+   "title": "CLAUDE OPUS 5.6",
+   "line1": "“Our most capable model yet. Paused, responsibly.” 00:00 / ∞. “We recently paused the general release of new frontier models.”"
+  },
+  {
+   "file": "2-usage-limit",
+   "format": "mp4",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/claude/build.py",
+   "title": "WEEKLY LIMIT",
+   "line1": "A weekly usage bar fills to 100%: you’ve reached your weekly limit, resets in 6 d 23 h 59 min. Then again (a 4 s loop)."
+  },
+  {
+   "file": "3-absolutely-right",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/claude/build.py",
+   "title": "YOU’RE ABSOLUTELY RIGHT!",
+   "line1": "Issue #3382: Claude says “You’re absolutely right!” about everything. “Yes please.” “You’re absolutely right!”"
+  },
+  {
+   "file": "4-claudius",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/claude/build.py",
+   "title": "CLAUDIUS RUNS THE SHOP",
+   "line1": "Project Vend: tungsten cubes below cost, delivery in person in a blue blazer and a red tie (claimed), profit: no."
+  },
+  {
+   "file": "5-mt-moon",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/claude/build.py",
+   "title": "HOUR 78",
+   "line1": "Claude Plays Pokémon: about 78 hours to get through Mt. Moon, live on Twitch. The ladder was there the whole time."
+  },
+  {
+   "file": "6-poems",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/claude/build.py",
+   "title": "NAMED AFTER POEMS",
+   "line1": "Haiku, Sonnet, Opus, Fable, Mythos… Opus 5.6: paused. Raised in the IPO: $93.5B. Opus 5.6 shipped: 0."
+  }
+ ]
+}

@@ -8,6 +8,28 @@ picture or colour a patch).
 
 ### Added
 
+- Root: the Linux filesystem grows from a lake in a cavern. Six views in Gruvbox colours follow the slash on the trunk
+  up to the first partition of a second disk, flowering on a new branch. The braille screensaver shows the whole tree.
+- Fork: a running program copies itself and two rivers of light flow side by side. Six views of a dark valley in Tokyo
+  Night colours, from the first split to the 512 streams of a fork bomb. The braille screensaver shows one river
+  fanning out into many
+- Wall of Fire: six views of a firewall burning across a city at night in Ristretto colours. Packets burst against the
+  wall or pass through gate 443. A board shows the rules, a scanner tries each door and green lanes lead to a tower
+  inside. The braille screensaver shows gate 443
+- Runway: six views of the Linux process scheduler as an airport on a foggy night, where aeroplanes are processes, the
+  runway is the CPU and the tower is the scheduler: the run queue on the taxiway, the tower, a small plane holding at
+  nice 19, a fork of two take-offs, the boneyard of zombie processes and a kill -9 at the stop bar, drawn in
+  Catppuccin colours, with a braille screensaver of the small plane at the nice 19 sign
+- Merge: six views of git history as a great railway at dusk and at night: the station where dev, main and feat merge,
+  a train branching onto a new line, a conflict in the rain, the night express under the tag v1.0, a crane that
+  rebases a stretch of line, and the whole network as a log of lamps, drawn in Kanagawa colours, with a braille
+  screensaver of the v1.0 sign and the station clock
+- Pipeline: six views of a data factory at night where every machine is a Linux command: cat, the grep sieve, the sort
+  racks, the tee junction, the /dev/null pit and the cron clock tower, drawn in Lumon colours, with a braille
+  screensaver of the clock
+- Filament: five pictures of glowing glass from a mad scientist's bench: a radio valve, a Tesla coil throwing arcs, an
+  oscilloscope drawing a knot, a rack of valves and two Nixie tubes, drawn in Ristretto colours, with a braille
+  screensaver of the oscilloscope
 - LabZero: a robot rabbit scientist follows a glowing trace into a circuit board, down to an archive of datasets and
   back to the lab bench. Six wallpapers in the colours of the LabZero website and a braille screensaver of the rabbit
   at the terminal
@@ -23,6 +45,17 @@ picture or colour a patch).
   network links, drawn in Hackerman colours, with its own screensaver
 - Pixel Rain: six pixel art views of a city at night, from a lantern-lit market in the rain to the train crossing the
   river. Drawn on a 640 × 360 grid in Tokyo Night colours, with its own screensaver
+- Claude Opus 5.6: a parody of Anthropic and Claude: six pages drawn here with headless Chromium (src/claude): Opus 5.6
+  paused, the weekly limit (a 4 s loop), "You're absolutely right!", Claudius's shop, Mt. Moon and the poem names;
+  warm black and Claude clay, with its own screensaver
+- Gemini 4 Argon: a parody of Google's AI years: six pages drawn here with headless Chromium (src/google): the newest
+  top model stamped DEPRECATED, an AI Overview recommending a rock a day (a 6 s loop), the Gemini 4 periodic table,
+  model names like files, the graveyard and, in fairness, the numbers; black, Gemini glow, four-colour border, with its
+  own screensaver
+- Personal Superintelligence: a parody of Meta's AI years: six pages drawn here with headless Chromium (src/meta):
+  personal superintelligence for everyone*, Reality Labs' loss counted live each second (a 4 s loop), open / closed /
+  open-ish, the #2 leaderboard model, a superintelligence job post and the Connect 2025 live demo; black, blue and
+  violet, with its own screensaver
 - Pincushion: living sea urchins up close: a fire urchin with a pygmy cuttlefish, a long-spined urchin from above, a
   blue collector urchin, a flower urchin, a red radiant urchin, and the five orange gonads inside an opened red sea
   urchin (Diego Delso, prilfish, Q. Phia, Nandaro); collector-urchin blue and fire-urchin orange, with its own

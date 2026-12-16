@@ -1,0 +1,90 @@
+{
+ "accent": "#dcd7ba",
+ "screensaver": {
+  "from": "4-tag",
+  "args": [
+   "--box",
+   "0.45,0.215,0.915,0.49",
+   "--cols",
+   "106",
+   "--rows",
+   "25",
+   "--detail",
+   "1",
+   "--mean",
+   "0.2",
+   "--edges",
+   "0.95",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-merge",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/merge/build.sh",
+   "local": "1-merge.png",
+   "colours": "Omarchy's Kanagawa theme (/usr/share/omarchy/themes)",
+   "title": "THE STATION",
+   "line1": "merge joins lines of work into one: dev, main and feat run together here.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Kanagawa colours"
+  },
+  {
+   "file": "2-branch",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/merge/build.sh",
+   "local": "2-branch.png",
+   "colours": "Omarchy's Kanagawa theme (/usr/share/omarchy/themes)",
+   "title": "THE POINTS",
+   "line1": "branch starts a new line of work beside main: a train swings onto feat.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Kanagawa colours"
+  },
+  {
+   "file": "3-conflict",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/merge/build.sh",
+   "local": "3-conflict.png",
+   "colours": "Omarchy's Kanagawa theme (/usr/share/omarchy/themes)",
+   "title": "THE STANDOFF",
+   "line1": "conflict: two lines changed the same place, and git waits for a person to decide.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Kanagawa colours"
+  },
+  {
+   "file": "4-tag",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/merge/build.sh",
+   "local": "4-tag.png",
+   "colours": "Omarchy's Kanagawa theme (/usr/share/omarchy/themes)",
+   "title": "THE EXPRESS",
+   "line1": "tag gives one point in history a name: the night express stands under v1.0.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Kanagawa colours"
+  },
+  {
+   "file": "5-rebase",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/merge/build.sh",
+   "local": "5-rebase.png",
+   "colours": "Omarchy's Kanagawa theme (/usr/share/omarchy/themes)",
+   "title": "THE CRANE",
+   "line1": "rebase lifts your work off its old base and sets it down on a newer one.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Kanagawa colours"
+  },
+  {
+   "file": "6-log",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/merge/build.sh",
+   "local": "6-log.png",
+   "colours": "Omarchy's Kanagawa theme (/usr/share/omarchy/themes)",
+   "title": "THE NETWORK",
+   "line1": "log shows the whole history: every lamp a commit, every colour a branch.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Kanagawa colours"
+  }
+ ]
+}

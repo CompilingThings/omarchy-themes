@@ -1,0 +1,72 @@
+{
+ "accent": "#4285F4",
+ "screensaver": {
+  "from": "1-gemini-4-argon",
+  "args": [
+   "--box",
+   "0.10,0.27,0.90,0.455",
+   "--detail",
+   "4.0",
+   "--gamma",
+   "1.0",
+   "--level",
+   "0.4"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-gemini-4-argon",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/google/build.py",
+   "title": "GEMINI 4 ARGON",
+   "line1": "“Our newest advanced model, for complex tasks.” Released 13 October 2026. Deprecated 1 December 2026."
+  },
+  {
+   "file": "2-ai-overview",
+   "format": "mp4",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/google/build.py",
+   "title": "AI OVERVIEW",
+   "line1": "“how many rocks should I eat”: at least one small rock per day, says the AI Overview, citing The Onion (a 6 s loop)."
+  },
+  {
+   "file": "3-periodic-table",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/google/build.py",
+   "title": "THE PERIODIC TABLE",
+   "line1": "Gemini 4 Hydrogen, Carbon, Neon and Argon: four models in 36 days. Collect them all before they decay."
+  },
+  {
+   "file": "4-model-names",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/google/build.py",
+   "title": "NAME IT LIKE A FILE",
+   "line1": "gemini-exp-1114, gemini-2.5-pro-preview-05-06, gemini-3.1-pro-preview-customtools… and then a banana."
+  },
+  {
+   "file": "5-graveyard",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/google/build.py",
+   "title": "THE GRAVEYARD",
+   "line1": "Google Reader, Google+, Stadia, Bard, Gemini CLI, Gemini 4 Argon. Killed by Google so far: 312."
+  },
+  {
+   "file": "6-in-fairness",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/google/build.py",
+   "title": "IN FAIRNESS",
+   "line1": "“is google losing the ai race” — No. Annoyingly, no. 950 million Gemini users a month; the transformer was invented at Google."
+  }
+ ]
+}

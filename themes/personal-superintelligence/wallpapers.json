@@ -1,0 +1,72 @@
+{
+ "accent": "#2D7FF9",
+ "screensaver": {
+  "from": "1-personal-superintelligence",
+  "args": [
+   "--box",
+   "0.18,0.235,0.82,0.62",
+   "--detail",
+   "4.0",
+   "--gamma",
+   "1.0",
+   "--level",
+   "0.4"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-personal-superintelligence",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/meta/build.py",
+   "title": "PERSONAL SUPERINTELLIGENCE",
+   "line1": "“Personal superintelligence. For everyone.*” From the people who brought you the metaverse. *The best model: paid subscribers only."
+  },
+  {
+   "file": "2-reality-labs",
+   "format": "mp4",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/meta/build.py",
+   "title": "REALITY LABS, LIVE",
+   "line1": "What Reality Labs loses on the metaverse each second at its 2025 rate (~$608), counted live, again and again (a 4 s loop)."
+  },
+  {
+   "file": "3-open-closed",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/meta/build.py",
+   "title": "OPEN. CLOSED. OPEN-ISH.",
+   "line1": "“Open Source AI Is the Path Forward” (2024), then closed, open, closed again: Meta's open-source position by date."
+  },
+  {
+   "file": "4-leaderboard",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/meta/build.py",
+   "title": "LEADERBOARD*",
+   "line1": "Llama 4 Maverick: #2 on LMArena, as an “experimental” chat-tuned version. The one you could download: #32."
+  },
+  {
+   "file": "5-careers",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/meta/build.py",
+   "title": "WE'RE HIRING",
+   "line1": "Research scientist, superintelligence: up to $300M over 4 years (reported), offers up to $1B+ (declined), free lunch."
+  },
+  {
+   "file": "6-live-demo",
+   "format": "png",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/meta/build.py",
+   "title": "LIVE DEMO",
+   "line1": "Connect 2025: “Hey Meta, start Live AI” woke every pair of glasses in the room. Blamed: the Wi-Fi. “We DDoS’d ourselves.”"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+mode = "dark"
+
+# Personal Superintelligence: a parody of Meta's AI years: personal superintelligence from the people who brought
+# you the metaverse. Six pages in their style: black, white type and a blue-to-violet glow. Black background, neutral
+# greys, Meta-ish blue as the accent and the window border running from violet into blue.
+
+accent = "#2D7FF9"
+selection = "#0F2347"
+muted = "#4A4A4A"
+
+background = "#0A0A0A"
+dark_background = "#050505"
+darker_background = "#000000"
+lighter_background = "#1A1A1A"
+
+foreground = "#F5F5F5"
+dark_foreground = "#8A8A8A"
+light_foreground = "#D0D0D0"
+bright_foreground = "#FFFFFF"
+
+# The focused window: violet into blue
+hyprland_active_border = "rgba(a855f7ff) rgba(2d7ff9ff) 45deg"
+hyprland_inactive_border = "rgba(1a1a1acc)"
+
+# red: the "CLOSED" red
+red = "#FF3B30"
+# orange: a warm orange
+orange = "#FF8C42"
+# yellow: the "CLOSING" amber
+yellow = "#FFB020"
+# green: the "OPEN" mint, and the legs
+green = "#6FD08C"
+# cyan: a pale sky blue
+cyan = "#7FC8E0"
+# blue: a soft blue
+blue = "#7FA8FF"
+# magenta: a soft violet
+magenta = "#C08CFF"
+# brown: a burnt bronze
+brown = "#A0703F"
+
+bright_red = "#FF8A80"
+bright_yellow = "#FFD27A"
+bright_green = "#B0EBC2"
+bright_cyan = "#C0E6F2"
+bright_blue = "#C4D6FF"
+bright_magenta = "#E2CCFF"

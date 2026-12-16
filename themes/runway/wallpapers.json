@@ -1,0 +1,90 @@
+{
+ "accent": "#89b4fa",
+ "screensaver": {
+  "from": "3-nice",
+  "args": [
+   "--box",
+   "0.46,0.462,0.85,0.74",
+   "--cols",
+   "106",
+   "--rows",
+   "25",
+   "--detail",
+   "2",
+   "--mean",
+   "0.3",
+   "--edges",
+   "0.5",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-queue",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/runway/build.sh",
+   "local": "1-queue.png",
+   "colours": "Omarchy's Catppuccin theme (/usr/share/omarchy/themes)",
+   "title": "THE QUEUE",
+   "line1": "run queue: the line of programs that are ready and wait for their turn on the CPU.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin colours"
+  },
+  {
+   "file": "2-tower",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/runway/build.sh",
+   "local": "2-tower.png",
+   "colours": "Omarchy's Catppuccin theme (/usr/share/omarchy/themes)",
+   "title": "THE TOWER",
+   "line1": "the scheduler decides which program runs next, as the tower decides who gets the runway.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin colours"
+  },
+  {
+   "file": "3-nice",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/runway/build.sh",
+   "local": "3-nice.png",
+   "colours": "Omarchy's Catppuccin theme (/usr/share/omarchy/themes)",
+   "title": "THE HOLD",
+   "line1": "nice sets how polite a program is: at nice 19 it lets every other one go first.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin colours"
+  },
+  {
+   "file": "4-fork",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/runway/build.sh",
+   "local": "4-fork.png",
+   "colours": "Omarchy's Catppuccin theme (/usr/share/omarchy/themes)",
+   "title": "THE TAKE-OFF",
+   "line1": "fork makes a copy of a running program: one process becomes two.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin colours"
+  },
+  {
+   "file": "5-zombies",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/runway/build.sh",
+   "local": "5-zombies.png",
+   "colours": "Omarchy's Catppuccin theme (/usr/share/omarchy/themes)",
+   "title": "THE BONEYARD",
+   "line1": "zombie: a program that has ended but stays on the list until its parent collects it.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin colours"
+  },
+  {
+   "file": "6-kill",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/runway/build.sh",
+   "local": "6-kill.png",
+   "colours": "Omarchy's Catppuccin theme (/usr/share/omarchy/themes)",
+   "title": "THE STOP BAR",
+   "line1": "kill -9 stops a program at once: it is not asked and cannot say no.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin colours"
+  }
+ ]
+}

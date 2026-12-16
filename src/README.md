@@ -14,12 +14,22 @@ scripts that made them, so every picture can be made again and checked.
 | [`quicksilver/`](quicksilver/) | Quicksilver traces light through glass and across metal, silk and molten rock |
 | [`sky-isles/`](sky-isles/) | Sky Isles builds floating cliffs, trees and houses above a sea of clouds |
 | [`alien-worlds/`](alien-worlds/) | Alien Worlds draws a ringed planet, an ice canyon, a crystal field, a desert with two suns, glowing mushrooms and a storm at sea |
+| [`filament/`](filament/) | Filament traces light through the glass of radio valves, Nixie tubes and an oscilloscope, and draws the arcs of a Tesla coil |
+| [`pipeline/`](pipeline/) | Pipeline builds a night factory from plain solids and traces its lamps through fog: every machine is a Linux command |
+| [`merge/`](merge/) | Merge builds a railway at night from plain solids and traces its lamps through fog and rain: git history as tracks, trains and signals |
+| [`runway/`](runway/) | Runway builds an airport on a foggy night from plain solids and traces its lamps through fog and rain: the Linux scheduler as aeroplanes, a runway and a tower |
+| [`wall-of-fire/`](wall-of-fire/) | Wall of Fire builds a city around a firewall, folds three layers of flame across the skyline and traces the light of gate 443 in the wet street |
+| [`fork/`](fork/) | Fork cuts branching river beds into a dark valley and traces the light from the water through the mist |
+| [`root/`](root/) | Root draws the Linux filesystem as a glowing tree and traces its reflection in a cavern lake |
 | [`labzero/`](labzero/) | LabZero follows a robot rabbit scientist down a via into an archive of datasets and back to the lab bench |
 | [`termfractal.py`](termfractal.py) | One of those fractals drawn inside a terminal |
 | [`earthspin.py`](earthspin.py) | Low Orbit's turning Earth video |
 | [`trippyvid.py`](trippyvid.py), [`trippy.frag`](trippy.frag), [`trippygl.c`](trippygl.c) | Good Trip's moving patterns: the shader runs on the graphics chip without a window and ffmpeg makes each seamless loop |
 | [`astra/`](astra/) | Astra 6.3's six parody launch pages: HTML + CSS drawn at 3840 x 2160 by headless Chromium (needs `chromium` and the Adwaita Sans font) |
 | [`grok/`](grok/) | Grok 5's six parody pages, the same way (uses astra/build.py's renderer); `2-launch` is a 4 s moving loop |
+| [`meta/`](meta/) | Personal Superintelligence's six parody pages, the same way (uses astra/build.py's renderer); `2-reality-labs` is a 4 s moving loop |
+| [`google/`](google/) | Gemini 4 Argon's six parody pages, the same way (uses astra/build.py's renderer); `2-ai-overview` is a 6 s moving loop |
+| [`claude/`](claude/) | Claude Opus 5.6's six parody pages, the same way (uses astra/build.py's renderer); `2-usage-limit` is a 4 s moving loop |
 | [`boardroom/`](boardroom/), [`traceroute/`](traceroute/) | The two board themes, from KiCad board files |
 | [`asciiart.py`](asciiart.py) | A wallpaper as braille text art for a theme's `screensaver.txt` (see [`extras/screensaver`](../extras/screensaver/README.md)) |
 | [`grain.py`](grain.py) | Measures a photo's grain at screen size, to check it before it goes in |
@@ -35,17 +45,17 @@ scripts that made them, so every picture can be made again and checked.
 - The labels use Nimbus Sans (`/usr/share/fonts/gsfonts`, package `gsfonts`) and the board themes JetBrains Mono Nerd
   Font, both installed with Omarchy.
 
-Pixel Rain, Mainframe, Sundown Drive, Quicksilver, Sky Isles and Alien Worlds use the stock palettes in
-`/usr/share/omarchy/themes/`, GCC with OpenMP (GNU C11 for Alien Worlds, C++17 for the others),
+Pixel Rain, Mainframe, Sundown Drive, Quicksilver, Sky Isles, Alien Worlds, Filament, Pipeline, Merge, Runway, Wall of Fire, Fork and Root use the stock
+palettes in `/usr/share/omarchy/themes/`, GCC with OpenMP (GNU C11 for Alien Worlds and Filament, C++17 for the others),
 GNU awk, libpng and `flock`. Their `build.sh` scripts also use ImageMagick 7 for contact sheets.
-
 LabZero uses its own palette derived from the LabZero website. Its [renderer](labzero/README.md) needs GCC
 with C++20 and OpenMP, pkg-config, Cairo 1.18, libpng, JetBrains Mono Nerd Font, `flock` and ImageMagick 7.
-`src/build` draws only missing PNGs in
+
+For these fourteen themes, `src/build` draws only missing PNGs in
 `${XDG_CACHE_HOME:-~/.cache}/omarchy-themes/<theme>/src/`, then `photowall.py` adds the labels and saves the JPEGs.
 To redraw a picture after changing its source, remove that PNG from the cache and run `src/build <theme>` again.
-Each renderer takes `cpu.lock` in the PNG output folder, so only one picture draws at a time; set
-`OMARCHY_RENDER_LOCK` to share one lock file between builds.
+Each renderer takes `cpu.lock` in the PNG output folder, so only one picture draws at a time.
+Set `OMARCHY_RENDER_LOCK` to share one lock file between builds.
 
 ## Examples
 

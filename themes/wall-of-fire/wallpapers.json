@@ -1,0 +1,90 @@
+{
+ "accent": "#f38d70",
+ "screensaver": {
+  "from": "3-allowed",
+  "args": [
+   "--box",
+   "0.03,0.115,0.84,0.81",
+   "--cols",
+   "106",
+   "--rows",
+   "25",
+   "--detail",
+   "3.2",
+   "--mean",
+   "0.17",
+   "--edges",
+   "0",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-wall",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/wall-of-fire/build.sh",
+   "local": "1-wall.png",
+   "colours": "Omarchy's Ristretto theme (/usr/share/omarchy/themes)",
+   "title": "THE WALL",
+   "line1": "A firewall decides which network traffic may come in.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ristretto colours"
+  },
+  {
+   "file": "2-dropped",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/wall-of-fire/build.sh",
+   "local": "2-dropped.png",
+   "colours": "Omarchy's Ristretto theme (/usr/share/omarchy/themes)",
+   "title": "DROPPED",
+   "line1": "At door 23 the firewall discards a packet of data without replying.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ristretto colours"
+  },
+  {
+   "file": "3-allowed",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/wall-of-fire/build.sh",
+   "local": "3-allowed.png",
+   "colours": "Omarchy's Ristretto theme (/usr/share/omarchy/themes)",
+   "title": "ALLOWED",
+   "line1": "Traffic gets through port 443, the numbered door for secure web pages.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ristretto colours"
+  },
+  {
+   "file": "4-rules",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/wall-of-fire/build.sh",
+   "local": "4-rules.png",
+   "colours": "Omarchy's Ristretto theme (/usr/share/omarchy/themes)",
+   "title": "RULES",
+   "line1": "The first matching rule tells the firewall to let traffic in or drop it.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ristretto colours"
+  },
+  {
+   "file": "5-scan",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/wall-of-fire/build.sh",
+   "local": "5-scan.png",
+   "colours": "Omarchy's Ristretto theme (/usr/share/omarchy/themes)",
+   "title": "SCAN",
+   "line1": "A port scan knocks on every numbered door in turn to see which ones open.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ristretto colours"
+  },
+  {
+   "file": "6-inside",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/wall-of-fire/build.sh",
+   "local": "6-inside.png",
+   "colours": "Omarchy's Ristretto theme (/usr/share/omarchy/themes)",
+   "title": "INSIDE",
+   "line1": "Inside the firewall, green lanes carry traffic to the tower.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ristretto colours"
+  }
+ ]
+}

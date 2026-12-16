@@ -1,0 +1,81 @@
+{
+ "accent": "#f38d70",
+ "screensaver": {
+  "from": "3-oscilloscope",
+  "args": [
+   "--hide",
+   "0.58,0.85,1,0.97",
+   "--box",
+   "0.07,0.03,0.92,1.0",
+   "--cols",
+   "106",
+   "--rows",
+   "25",
+   "--detail",
+   "2.5",
+   "--mean",
+   "0.26",
+   "--edges",
+   "0.6",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-valve",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/filament/build.sh",
+   "local": "1-valve.png",
+   "colours": "Omarchy's Ristretto theme (/usr/share/omarchy/themes)",
+   "title": "THE VALVE",
+   "line1": "A radio valve close up: the hot cathode glows through a slot in the anode.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ristretto colours"
+  },
+  {
+   "file": "2-tesla-coil",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/filament/build.sh",
+   "local": "2-tesla-coil.png",
+   "colours": "Omarchy's Ristretto theme (/usr/share/omarchy/themes)",
+   "title": "THE COIL",
+   "line1": "Arcs branch from a Tesla coil to a brass ball inside a wire cage.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ristretto colours"
+  },
+  {
+   "file": "3-oscilloscope",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/filament/build.sh",
+   "local": "3-oscilloscope.png",
+   "colours": "Omarchy's Ristretto theme (/usr/share/omarchy/themes)",
+   "title": "THE KNOT",
+   "line1": "A round green oscilloscope screen draws a 3:2 Lissajous figure.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ristretto colours"
+  },
+  {
+   "file": "4-valve-rack",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/filament/build.sh",
+   "local": "4-valve-rack.png",
+   "colours": "Omarchy's Ristretto theme (/usr/share/omarchy/themes)",
+   "title": "THE RACK",
+   "line1": "Rows of numbered valves glow on a long chassis.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ristretto colours"
+  },
+  {
+   "file": "5-bench",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/filament/build.sh",
+   "local": "5-bench.png",
+   "colours": "Omarchy's Ristretto theme (/usr/share/omarchy/themes)",
+   "title": "THE BENCH",
+   "line1": "Two Nixie tubes show 26 beside a valve, a coil and a knife switch.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ristretto colours"
+  }
+ ]
+}

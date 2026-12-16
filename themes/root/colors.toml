@@ -1,0 +1,37 @@
+mode = "dark"
+
+# Root uses the colours of Omarchy's Gruvbox theme, unchanged.
+
+accent = "#7daea3"
+selection = "#504945"
+muted = "#665c54"
+
+background = "#282828"
+dark_background = "#1e1e1e"
+darker_background = "#161616"
+lighter_background = "#3c3836"
+
+foreground = "#d4be98"
+dark_foreground = "#7c6f64"
+light_foreground = "#bdae93"
+bright_foreground = "#d4be98"
+
+# The focused window: the blue-green of the lake shading into the gold of the sap
+hyprland_active_border = "rgba(7daea3ff) rgba(d8a657ff) 45deg"
+hyprland_inactive_border = "rgba(3c3836cc)"
+
+red = "#ea6962"
+orange = "#e1875c"
+yellow = "#d8a657"
+green = "#a9b665"
+cyan = "#89b482"
+blue = "#7daea3"
+magenta = "#d3869b"
+brown = "#70432e"
+
+bright_red = "#ea6962"
+bright_yellow = "#d8a657"
+bright_green = "#a9b665"
+bright_cyan = "#89b482"
+bright_blue = "#7daea3"
+bright_magenta = "#d3869b"

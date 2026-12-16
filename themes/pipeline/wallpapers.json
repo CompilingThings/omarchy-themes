@@ -1,0 +1,90 @@
+{
+ "accent": "#8bc9eb",
+ "screensaver": {
+  "from": "6-cron",
+  "args": [
+   "--box",
+   "0.395,0.095,0.565,0.425",
+   "--cols",
+   "106",
+   "--rows",
+   "25",
+   "--detail",
+   "2.5",
+   "--mean",
+   "0.36",
+   "--edges",
+   "0.5",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-pipeline",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/pipeline/build.sh",
+   "local": "1-pipeline.png",
+   "colours": "Omarchy's Lumon theme (/usr/share/omarchy/themes)",
+   "title": "THE LINE",
+   "line1": "cat puts files on the belt; each machine after it is one Linux command.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Lumon colours"
+  },
+  {
+   "file": "2-grep",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/pipeline/build.sh",
+   "local": "2-grep.png",
+   "colours": "Omarchy's Lumon theme (/usr/share/omarchy/themes)",
+   "title": "THE SIEVE",
+   "line1": "grep keeps only the lines that match: they fall through the holes of the drum.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Lumon colours"
+  },
+  {
+   "file": "3-sort",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/pipeline/build.sh",
+   "local": "3-sort.png",
+   "colours": "Omarchy's Lumon theme (/usr/share/omarchy/themes)",
+   "title": "THE RACKS",
+   "line1": "sort puts lines in order: a crane files each block in its place.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Lumon colours"
+  },
+  {
+   "file": "4-tee",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/pipeline/build.sh",
+   "local": "4-tee.png",
+   "colours": "Omarchy's Lumon theme (/usr/share/omarchy/themes)",
+   "title": "THE JUNCTION",
+   "line1": "tee makes a copy: one stream goes on, its twin goes up to the out.log tanks.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Lumon colours"
+  },
+  {
+   "file": "5-dev-null",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/pipeline/build.sh",
+   "local": "5-dev-null.png",
+   "colours": "Omarchy's Lumon theme (/usr/share/omarchy/themes)",
+   "title": "THE PIT",
+   "line1": "/dev/null is where unwanted output goes: blocks fall in and are gone.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Lumon colours"
+  },
+  {
+   "file": "6-cron",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/pipeline/build.sh",
+   "local": "6-cron.png",
+   "colours": "Omarchy's Lumon theme (/usr/share/omarchy/themes)",
+   "title": "THE CLOCK",
+   "line1": "cron starts jobs on a timetable: at three at night, job 0300 wakes up.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Lumon colours"
+  }
+ ]
+}
