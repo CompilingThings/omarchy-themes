@@ -1,0 +1,92 @@
+{
+ "accent": "#faa968",
+ "screensaver": {
+  "from": "4-error",
+  "args": [
+   "--hide",
+   "0.49,0.5,0.559,0.81",
+   "--box",
+   "0.513,0.25,0.68,0.85",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "0.45",
+   "--mean",
+   "0.26",
+   "--edges",
+   "0",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-compile",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/compile/build.sh",
+   "local": "1-compile.png",
+   "colours": "Omarchy's Retro '82 theme (/usr/share/omarchy/themes)",
+   "title": "COMPILE",
+   "line1": "Turn your code into a program the computer can run.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Retro '82 colours"
+  },
+  {
+   "file": "2-source",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/compile/build.sh",
+   "local": "2-source.png",
+   "colours": "Omarchy's Retro '82 theme (/usr/share/omarchy/themes)",
+   "title": "SOURCE",
+   "line1": "The code as you wrote it, before the compiler gets to work.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Retro '82 colours"
+  },
+  {
+   "file": "3-parse",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/compile/build.sh",
+   "local": "3-parse.png",
+   "colours": "Omarchy's Retro '82 theme (/usr/share/omarchy/themes)",
+   "title": "PARSE",
+   "line1": "The compiler reads the code into a tree of operations.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Retro '82 colours"
+  },
+  {
+   "file": "4-error",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/compile/build.sh",
+   "local": "4-error.png",
+   "colours": "Omarchy's Retro '82 theme (/usr/share/omarchy/themes)",
+   "title": "ERROR",
+   "line1": "One missing semicolon stops the whole yard.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Retro '82 colours"
+  },
+  {
+   "file": "5-link",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/compile/build.sh",
+   "local": "5-link.png",
+   "colours": "Omarchy's Retro '82 theme (/usr/share/omarchy/themes)",
+   "title": "LINK",
+   "line1": "The linker joins parts built separately into one program.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Retro '82 colours"
+  },
+  {
+   "file": "6-run",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/compile/build.sh",
+   "local": "6-run.png",
+   "colours": "Omarchy's Retro '82 theme (/usr/share/omarchy/themes)",
+   "title": "RUN",
+   "line1": "Linux runs the code in an ELF file, its usual format for programs.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Retro '82 colours"
+  }
+ ]
+}

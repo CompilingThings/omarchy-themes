@@ -120,6 +120,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `01-babirusa` (`src/asciiart.py`), so by Didier Descouens, CC BY-SA 4.0, like that wallpaper.
 
+## Buffer
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-buffer.jpg` | CompilingThings | CC BY 4.0 | made with `src/buffer/build.sh` |
+| `2-write.jpg` | CompilingThings | CC BY 4.0 | made with `src/buffer/build.sh` |
+| `3-queue.jpg` | CompilingThings | CC BY 4.0 | made with `src/buffer/build.sh` |
+| `4-flush.jpg` | CompilingThings | CC BY 4.0 | made with `src/buffer/build.sh` |
+| `5-overflow.jpg` | CompilingThings | CC BY 4.0 | made with `src/buffer/build.sh` |
+| `6-empty.jpg` | CompilingThings | CC BY 4.0 | made with `src/buffer/build.sh` |
+
+`screensaver.txt`: text art of `3-queue` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`, `icons.theme`: from Omarchy's Nord theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
+
 ## Carmine
 
 | Wallpaper | By | Licence | Source |
@@ -206,6 +221,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `01-fractal` (`src/asciiart.py`), so by Korinna, CC BY 4.0, like that wallpaper.
 
+## Compile
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-compile.jpg` | CompilingThings | CC BY 4.0 | made with `src/compile/build.sh` |
+| `2-source.jpg` | CompilingThings | CC BY 4.0 | made with `src/compile/build.sh` |
+| `3-parse.jpg` | CompilingThings | CC BY 4.0 | made with `src/compile/build.sh` |
+| `4-error.jpg` | CompilingThings | CC BY 4.0 | made with `src/compile/build.sh` |
+| `5-link.jpg` | CompilingThings | CC BY 4.0 | made with `src/compile/build.sh` |
+| `6-run.jpg` | CompilingThings | CC BY 4.0 | made with `src/compile/build.sh` |
+
+`screensaver.txt`: text art of `4-error` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`, `icons.theme`: from Omarchy's Retro '82 theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
+
 ## Compound Eye
 
 | Wallpaper | By | Licence | Source |
@@ -226,6 +256,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 | `14-badlands-sweat-bee.jpg` | Wayne Boo, USGS Bee Inventory and Monitoring Lab | USGS, U.S. public domain | [source](https://commons.wikimedia.org/wiki/File:Agapostemon_coloradinus,_F,_face,_Shannon_Co.,_S._Dakota_2014-01-09-14.31.48_ZS_PMax_(12229924934).jpg) |
 
 `screensaver.txt`: text art of `06-green-sweat-bee` (`src/asciiart.py`), so by USGS Bee Inventory and Monitoring Lab, USGS, U.S. public domain, like that wallpaper.
+
+## Daemon
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-daemon.jpg` | CompilingThings | CC BY 4.0 | made with `src/daemon/build.sh` |
+| `2-listen.jpg` | CompilingThings | CC BY 4.0 | made with `src/daemon/build.sh` |
+| `3-cron.jpg` | CompilingThings | CC BY 4.0 | made with `src/daemon/build.sh` |
+| `4-log.jpg` | CompilingThings | CC BY 4.0 | made with `src/daemon/build.sh` |
+| `5-spawn.jpg` | CompilingThings | CC BY 4.0 | made with `src/daemon/build.sh` |
+| `6-idle.jpg` | CompilingThings | CC BY 4.0 | made with `src/daemon/build.sh` |
+
+`screensaver.txt`: text art of `1-daemon` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`: from Omarchy's Tokyo Night theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
 
 ## Deep Field
 
@@ -706,6 +751,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 | `06-gonads.jpg` | Nandaro | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:California_Sea_Urchin_02_(Redondo_Beach_CA_20140215-0173).JPG) |
 
 `screensaver.txt`: text art of `02-long-spined` (`src/asciiart.py`), so by Diego Delso, CC BY-SA 4.0, like that wallpaper.
+
+## Ping
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-ping.jpg` | CompilingThings | CC BY 4.0 | made with `src/ping/build.sh` |
+| `2-echo.jpg` | CompilingThings | CC BY 4.0 | made with `src/ping/build.sh` |
+| `3-hops.jpg` | CompilingThings | CC BY 4.0 | made with `src/ping/build.sh` |
+| `4-flood.jpg` | CompilingThings | CC BY 4.0 | made with `src/ping/build.sh` |
+| `5-timeout.jpg` | CompilingThings | CC BY 4.0 | made with `src/ping/build.sh` |
+| `6-localhost.jpg` | CompilingThings | CC BY 4.0 | made with `src/ping/build.sh` |
+
+`screensaver.txt`: text art of `1-ping` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`: from Omarchy's Hackerman theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
 
 ## Pipeline
 

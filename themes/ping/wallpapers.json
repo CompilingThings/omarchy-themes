@@ -1,0 +1,90 @@
+{
+ "accent": "#82FB9C",
+ "screensaver": {
+  "from": "1-ping",
+  "args": [
+   "--box",
+   "0.01,0.175,0.947,0.89",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "4.6",
+   "--mean",
+   "0.205",
+   "--edges",
+   "0",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-ping",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/ping/build.sh",
+   "local": "1-ping.png",
+   "colours": "Omarchy's Hackerman theme (/usr/share/omarchy/themes)",
+   "title": "PING",
+   "line1": "A tiny “Are you there?” sent to another computer.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Hackerman colours"
+  },
+  {
+   "file": "2-echo",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/ping/build.sh",
+   "local": "2-echo.png",
+   "colours": "Omarchy's Hackerman theme (/usr/share/omarchy/themes)",
+   "title": "ECHO",
+   "line1": "The answer comes back in blue.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Hackerman colours"
+  },
+  {
+   "file": "3-hops",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/ping/build.sh",
+   "local": "3-hops.png",
+   "colours": "Omarchy's Hackerman theme (/usr/share/omarchy/themes)",
+   "title": "HOPS",
+   "line1": "Each machine along the way lowers the TTL by one, starting at 64.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Hackerman colours"
+  },
+  {
+   "file": "4-flood",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/ping/build.sh",
+   "local": "4-flood.png",
+   "colours": "Omarchy's Hackerman theme (/usr/share/omarchy/themes)",
+   "title": "FLOOD",
+   "line1": "Far too many pings arrive at once.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Hackerman colours"
+  },
+  {
+   "file": "5-timeout",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/ping/build.sh",
+   "local": "5-timeout.png",
+   "colours": "Omarchy's Hackerman theme (/usr/share/omarchy/themes)",
+   "title": "TIMEOUT",
+   "line1": "Time ran out before an answer came.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Hackerman colours"
+  },
+  {
+   "file": "6-localhost",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/ping/build.sh",
+   "local": "6-localhost.png",
+   "colours": "Omarchy's Hackerman theme (/usr/share/omarchy/themes)",
+   "title": "LOCALHOST",
+   "line1": "Your own computer answers at 127.0.0.1.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Hackerman colours"
+  }
+ ]
+}

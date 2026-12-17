@@ -35,11 +35,15 @@ EDITORS = ("neovim.lua", "vscode.json")
 WITH_ICONS = (*EDITORS, "icons.theme")
 FROM_OMARCHY = {
     "alien-worlds": ("Tokyo Night", EDITORS),
+    "buffer": ("Nord", WITH_ICONS),
+    "compile": ("Retro '82", WITH_ICONS),
+    "daemon": ("Tokyo Night", EDITORS),
     "filament": ("Gruvbox", EDITORS),
     "fork": ("Tokyo Night", EDITORS),
     "labzero": ("Nord", EDITORS),
     "mainframe": ("Hackerman", EDITORS),
     "merge": ("Kanagawa", EDITORS),
+    "ping": ("Hackerman", EDITORS),
     "pipeline": ("Lumon", EDITORS),
     "pixel-rain": ("Tokyo Night", EDITORS),
     "quicksilver": ("Matte Black", WITH_ICONS),

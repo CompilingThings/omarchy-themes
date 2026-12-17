@@ -1,0 +1,90 @@
+{
+ "accent": "#81a1c1",
+ "screensaver": {
+  "from": "3-queue",
+  "args": [
+   "--box",
+   "0.07,0.224,0.937,0.884",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "3.4",
+   "--mean",
+   "0.213",
+   "--edges",
+   "0",
+   "--color",
+   "photo"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-buffer",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/buffer/build.sh",
+   "local": "1-buffer.png",
+   "colours": "Omarchy's Nord theme (/usr/share/omarchy/themes)",
+   "title": "BUFFER",
+   "line1": "Data arrives too fast and waits here. 0xFF is 255, a byte’s limit.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Nord colours"
+  },
+  {
+   "file": "2-write",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/buffer/build.sh",
+   "local": "2-write.png",
+   "colours": "Omarchy's Nord theme (/usr/share/omarchy/themes)",
+   "title": "WRITE",
+   "line1": "New data pours into the buffer.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Nord colours"
+  },
+  {
+   "file": "3-queue",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/buffer/build.sh",
+   "local": "3-queue.png",
+   "colours": "Omarchy's Nord theme (/usr/share/omarchy/themes)",
+   "title": "QUEUE",
+   "line1": "Data waits in line. First in, first out.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Nord colours"
+  },
+  {
+   "file": "4-flush",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/buffer/build.sh",
+   "local": "4-flush.png",
+   "colours": "Omarchy's Nord theme (/usr/share/omarchy/themes)",
+   "title": "FLUSH",
+   "line1": "The gates open and all the data flows out at once.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Nord colours"
+  },
+  {
+   "file": "5-overflow",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/buffer/build.sh",
+   "local": "5-overflow.png",
+   "colours": "Omarchy's Nord theme (/usr/share/omarchy/themes)",
+   "title": "OVERFLOW",
+   "line1": "More data came in than the buffer could hold.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Nord colours"
+  },
+  {
+   "file": "6-empty",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/buffer/build.sh",
+   "local": "6-empty.png",
+   "colours": "Omarchy's Nord theme (/usr/share/omarchy/themes)",
+   "title": "EMPTY",
+   "line1": "No data left. The gauge reads 0x00, or zero.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Nord colours"
+  }
+ ]
+}

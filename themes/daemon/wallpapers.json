@@ -1,0 +1,92 @@
+{
+ "accent": "#7d82d9",
+ "screensaver": {
+  "from": "1-daemon",
+  "args": [
+   "--hide",
+   "0.70,0.18,0.76,0.34",
+   "--box",
+   "0.014,0.01,0.745,0.574",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "1.6",
+   "--mean",
+   "0.185",
+   "--edges",
+   "0",
+   "--color",
+   "theme"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-daemon",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/daemon/build.sh",
+   "local": "1-daemon.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "DAEMON",
+   "line1": "A program works quietly in the background while nobody looks.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours"
+  },
+  {
+   "file": "2-listen",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/daemon/build.sh",
+   "local": "2-listen.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "LISTEN",
+   "line1": "A program waits for a call at a port, a numbered door.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours"
+  },
+  {
+   "file": "3-cron",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/daemon/build.sh",
+   "local": "3-cron.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "CRON",
+   "line1": "Cron runs jobs at set times.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours"
+  },
+  {
+   "file": "4-log",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/daemon/build.sh",
+   "local": "4-log.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "LOG",
+   "line1": "A log is a written record of what happened.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours"
+  },
+  {
+   "file": "5-spawn",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/daemon/build.sh",
+   "local": "5-spawn.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "SPAWN",
+   "line1": "One program starts others to help with the work.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours"
+  },
+  {
+   "file": "6-idle",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/daemon/build.sh",
+   "local": "6-idle.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "IDLE",
+   "line1": "The program is running but has nothing to do.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours"
+  }
+ ]
+}

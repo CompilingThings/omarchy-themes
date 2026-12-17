@@ -8,6 +8,13 @@ picture or colour a patch).
 
 ### Added
 
+- Buffer: a giant dam holds back a lake of light. Six scenes in Nord colours follow data into a buffer and out again.
+- Ping: a green wave asks whether anyone is there and blue waves answer. Six views of an ocean planet in Hackerman
+  colours follow a ping home. The braille screensaver shows the rings crossing at sea.
+- Compile: an orbital shipyard weaves code into a starship. Six scenes in Retro '82 colours follow the build from
+  source to launch. The missing semicolon that stops the yard lights up the braille screensaver.
+- Daemon: guardians woven from golden light keep watch over a sleeping harbour. Six scenes in Ethereal colours show
+  how a program works quietly in the background. The whale that lights the beacon returns in the braille screensaver.
 - Root: the Linux filesystem grows from a lake in a cavern. Six views in Gruvbox colours follow the slash on the trunk
   up to the first partition of a second disk, flowering on a new branch. The braille screensaver shows the whole tree.
 - Fork: a running program copies itself and two rivers of light flow side by side. Six views of a dark valley in Tokyo

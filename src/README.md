@@ -21,6 +21,10 @@ scripts that made them, so every picture can be made again and checked.
 | [`wall-of-fire/`](wall-of-fire/) | Wall of Fire builds a city around a firewall, folds three layers of flame across the skyline and traces the light of gate 443 in the wet street |
 | [`fork/`](fork/) | Fork cuts branching river beds into a dark valley and traces the light from the water through the mist |
 | [`root/`](root/) | Root draws the Linux filesystem as a glowing tree and traces its reflection in a cavern lake |
+| [`daemon/`](daemon/) | Daemon draws six guardians from threads of golden light above a sleeping harbour |
+| [`compile/`](compile/) | Compile traces welding sparks and guide beams as an orbital shipyard weaves code into a starship |
+| [`ping/`](ping/) | Ping traces green questions and blue replies as waves of light across a dark ocean planet |
+| [`buffer/`](buffer/) | Buffer shows a dam holding back a lake of light, from the first spill to the town on the lake bed |
 | [`labzero/`](labzero/) | LabZero follows a robot rabbit scientist down a via into an archive of datasets and back to the lab bench |
 | [`termfractal.py`](termfractal.py) | One of those fractals drawn inside a terminal |
 | [`earthspin.py`](earthspin.py) | Low Orbit's turning Earth video |
@@ -45,13 +49,13 @@ scripts that made them, so every picture can be made again and checked.
 - The labels use Nimbus Sans (`/usr/share/fonts/gsfonts`, package `gsfonts`) and the board themes JetBrains Mono Nerd
   Font, both installed with Omarchy.
 
-Pixel Rain, Mainframe, Sundown Drive, Quicksilver, Sky Isles, Alien Worlds, Filament, Pipeline, Merge, Runway, Wall of Fire, Fork and Root use the stock
+Pixel Rain, Mainframe, Sundown Drive, Quicksilver, Sky Isles, Alien Worlds, Filament, Pipeline, Merge, Runway, Wall of Fire, Fork, Root, Daemon, Compile, Ping and Buffer use the stock
 palettes in `/usr/share/omarchy/themes/`, GCC with OpenMP (GNU C11 for Alien Worlds and Filament, C++17 for the others),
 GNU awk, libpng and `flock`. Their `build.sh` scripts also use ImageMagick 7 for contact sheets.
 LabZero uses its own palette derived from the LabZero website. Its [renderer](labzero/README.md) needs GCC
 with C++20 and OpenMP, pkg-config, Cairo 1.18, libpng, JetBrains Mono Nerd Font, `flock` and ImageMagick 7.
 
-For these fourteen themes, `src/build` draws only missing PNGs in
+For these eighteen themes, `src/build` draws only missing PNGs in
 `${XDG_CACHE_HOME:-~/.cache}/omarchy-themes/<theme>/src/`, then `photowall.py` adds the labels and saves the JPEGs.
 To redraw a picture after changing its source, remove that PNG from the cache and run `src/build <theme>` again.
 Each renderer takes `cpu.lock` in the PNG output folder, so only one picture draws at a time.

@@ -96,7 +96,7 @@ build() {  # <theme>
   case $t in
     boardroom | traceroute) boards "$t" ;;
     seahorse-valley) fractals "$t" ;;
-    pixel-rain | mainframe | sundown-drive | quicksilver | sky-isles | alien-worlds | labzero | filament | pipeline | merge | runway | wall-of-fire | fork | root) scenes "$t" ;;
+    pixel-rain | mainframe | sundown-drive | quicksilver | sky-isles | alien-worlds | labzero | filament | pipeline | merge | runway | wall-of-fire | fork | root | daemon | compile | ping | buffer) scenes "$t" ;;
     good-trip) trippy "$t" ;;
     astra-6-3) pages "$t" astra ;;
     grok-5) pages "$t" grok ;;
