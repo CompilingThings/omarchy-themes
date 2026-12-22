@@ -1,0 +1,98 @@
+{
+ "accent": "#179299",
+ "screensaver": {
+  "from": "1-the-arch",
+  "args": [
+   "--box",
+   "0.10,0.12,1.0,0.80",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "2.8",
+   "--mean",
+   "0.38",
+   "--edges",
+   "0.4",
+   "--invert",
+   "--color",
+   "photo",
+   "--lift",
+   "235"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-the-arch",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/tidewall/build.sh",
+   "local": "1-the-arch.png",
+   "colours": "Omarchy's Catppuccin Latte theme (/usr/share/omarchy/themes)",
+   "title": "THE ARCH",
+   "line1": "Surf pours through a great rock arch beside a tall sea stack.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin Latte colours",
+   "panel": 0.76
+  },
+  {
+   "file": "2-needle-stack",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/tidewall/build.sh",
+   "local": "2-needle-stack.png",
+   "colours": "Omarchy's Catppuccin Latte theme (/usr/share/omarchy/themes)",
+   "title": "NEEDLE STACK",
+   "line1": "A tall stack with a small tree on its top stands alone in the swell.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin Latte colours",
+   "panel": 0.76
+  },
+  {
+   "file": "3-surf-burst",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/tidewall/build.sh",
+   "local": "3-surf-burst.png",
+   "colours": "Omarchy's Catppuccin Latte theme (/usr/share/omarchy/themes)",
+   "title": "SURF BURST",
+   "line1": "A wave bursts white on dark slabs and runs back off the ledges.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin Latte colours",
+   "panel": 0.76
+  },
+  {
+   "file": "4-tide-pool",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/tidewall/build.sh",
+   "local": "4-tide-pool.png",
+   "colours": "Omarchy's Catppuccin Latte theme (/usr/share/omarchy/themes)",
+   "title": "TIDE POOL",
+   "line1": "A still pool in the rock shelf mirrors the stack beyond it.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin Latte colours",
+   "panel": 0.76
+  },
+  {
+   "file": "5-cliff-top",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/tidewall/build.sh",
+   "local": "5-cliff-top.png",
+   "colours": "Omarchy's Catppuccin Latte theme (/usr/share/omarchy/themes)",
+   "title": "CLIFF TOP",
+   "line1": "The view down from the cliff top, over sea pinks, to the stacks below.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin Latte colours",
+   "panel": 0.76
+  },
+  {
+   "file": "6-last-light",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/tidewall/build.sh",
+   "local": "6-last-light.png",
+   "colours": "Omarchy's Catppuccin Latte theme (/usr/share/omarchy/themes)",
+   "title": "LAST LIGHT",
+   "line1": "The stacks stand dark against the setting sun across the wet sand.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin Latte colours"
+  }
+ ]
+}

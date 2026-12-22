@@ -1,0 +1,100 @@
+{
+ "accent": "#7d82d9",
+ "screensaver": {
+  "from": "2-butterfly",
+  "args": [
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--hide",
+   "0.62,0.83,0.95,0.99",
+   "--box",
+   "0.05,0.0,0.95,1.0",
+   "--detail",
+   "2.0",
+   "--mean",
+   "0.34",
+   "--edges",
+   "0.2",
+   "--color",
+   "photo",
+   "--lift",
+   "235"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-silk",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/attractor/build.sh",
+   "local": "1-silk.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "SILK",
+   "line1": "x' = sin(-1.7 y) - 1.9 cos(-1.7 x),  y' = sin(1.8 x) - 0.4 cos(1.8 y)",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours",
+   "panel": 0.76
+  },
+  {
+   "file": "2-butterfly",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/attractor/build.sh",
+   "local": "2-butterfly.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "BUTTERFLY",
+   "line1": "dx = 10 (y - x),  dy = x (28 - z) - y,  dz = x y - 8/3 z",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours",
+   "panel": 0.76
+  },
+  {
+   "file": "3-bloom",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/attractor/build.sh",
+   "local": "3-bloom.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "BLOOM",
+   "line1": "Chaos with seven equal sides",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours",
+   "panel": 0.76
+  },
+  {
+   "file": "4-coil",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/attractor/build.sh",
+   "local": "4-coil.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "COIL",
+   "line1": "One long thread, wound into a ball",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours",
+   "panel": 0.76
+  },
+  {
+   "file": "5-veil",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/attractor/build.sh",
+   "local": "5-veil.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "VEIL",
+   "line1": "x' = sin(1.4 y) - cos(-2.3 x),  y' = sin(2.4 x) - cos(-2.1 y)",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours",
+   "panel": 0.76
+  },
+  {
+   "file": "6-propeller",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/attractor/build.sh",
+   "local": "6-propeller.png",
+   "colours": "Omarchy's Ethereal theme (/usr/share/omarchy/themes)",
+   "title": "PROPELLER",
+   "line1": "Three speeds that take turns",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Ethereal colours",
+   "panel": 0.76
+  }
+ ]
+}

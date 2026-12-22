@@ -1,0 +1,98 @@
+{
+ "accent": "#7aa2f7",
+ "screensaver": {
+  "from": "4-bridge",
+  "args": [
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--box",
+   "0.0,0.0,1.0,0.84",
+   "--detail",
+   "2.5",
+   "--mean",
+   "0.30",
+   "--edges",
+   "0.3",
+   "--color",
+   "photo",
+   "--lift",
+   "235"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-crossing",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/lidar/build.sh",
+   "local": "1-crossing.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "CROSSING",
+   "line1": "A street as a self-driving car sees it",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours",
+   "panel": 0.76
+  },
+  {
+   "file": "2-cathedral",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/lidar/build.sh",
+   "local": "2-cathedral.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "CATHEDRAL",
+   "line1": "A cathedral measured from seven spots on its floor",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours",
+   "panel": 0.76
+  },
+  {
+   "file": "3-forest",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/lidar/build.sh",
+   "local": "3-forest.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "FOREST",
+   "line1": "A forest path, and a deer that heard the scanner",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours",
+   "panel": 0.76
+  },
+  {
+   "file": "4-bridge",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/lidar/build.sh",
+   "local": "4-bridge.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "BRIDGE",
+   "line1": "A suspension bridge, scanned from the air and from the water",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours",
+   "panel": 0.76
+  },
+  {
+   "file": "5-city",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/lidar/build.sh",
+   "local": "5-city.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "CITY",
+   "line1": "A city measured from a plane",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours",
+   "panel": 0.76
+  },
+  {
+   "file": "6-metro",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/lidar/build.sh",
+   "local": "6-metro.png",
+   "colours": "Omarchy's Tokyo Night theme (/usr/share/omarchy/themes)",
+   "title": "METRO",
+   "line1": "An underground station, ring after ring of laser light",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Tokyo Night colours",
+   "panel": 0.76
+  }
+ ]
+}

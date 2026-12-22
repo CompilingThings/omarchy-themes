@@ -1,0 +1,90 @@
+{
+ "accent": "#8bcbb1",
+ "screensaver": {
+  "from": "5-checksum",
+  "args": [
+   "--box",
+   "0.28,0.02,0.78,0.97",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "3.0",
+   "--mean",
+   "0.25",
+   "--edges",
+   "0.3",
+   "--color",
+   "photo"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-mirror",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/mirror/build.sh",
+   "local": "1-mirror.png",
+   "colours": "Omarchy's Jade Horse theme (/usr/share/omarchy/themes)",
+   "title": "MIRROR",
+   "line1": "A second, exact copy of a whole software library, kept in step.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Jade Horse colours"
+  },
+  {
+   "file": "2-sync",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/mirror/build.sh",
+   "local": "2-sync.png",
+   "colours": "Omarchy's Jade Horse theme (/usr/share/omarchy/themes)",
+   "title": "SYNC",
+   "line1": "Make both copies the same again.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Jade Horse colours"
+  },
+  {
+   "file": "3-delta",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/mirror/build.sh",
+   "local": "3-delta.png",
+   "colours": "Omarchy's Jade Horse theme (/usr/share/omarchy/themes)",
+   "title": "DELTA",
+   "line1": "Send only what changed, not the whole thing.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Jade Horse colours"
+  },
+  {
+   "file": "4-fetch",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/mirror/build.sh",
+   "local": "4-fetch.png",
+   "colours": "Omarchy's Jade Horse theme (/usr/share/omarchy/themes)",
+   "title": "FETCH",
+   "line1": "Bring the new files across to your side.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Jade Horse colours"
+  },
+  {
+   "file": "5-checksum",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/mirror/build.sh",
+   "local": "5-checksum.png",
+   "colours": "Omarchy's Jade Horse theme (/usr/share/omarchy/themes)",
+   "title": "CHECKSUM",
+   "line1": "A short fingerprint that proves a copy is exact.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Jade Horse colours"
+  },
+  {
+   "file": "6-restore",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/mirror/build.sh",
+   "local": "6-restore.png",
+   "colours": "Omarchy's Jade Horse theme (/usr/share/omarchy/themes)",
+   "title": "RESTORE",
+   "line1": "Bring the lost original back from its copy.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Jade Horse colours"
+  }
+ ]
+}

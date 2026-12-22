@@ -1,0 +1,39 @@
+mode = "dark"
+
+# Legacy uses the colours of Omarchy's Miasma theme.
+# Miasma's earthy colours are lifted to the first lighter shade at the same hue and saturation that
+# reads at 4.5:1 on the background, so that small text stays readable. Only cyan and the foregrounds are unchanged.
+
+accent = "#838e52"
+selection = "#383838"
+muted = "#898989"
+
+background = "#222222"
+dark_background = "#191919"
+darker_background = "#121212"
+lighter_background = "#2c2c2c"
+
+foreground = "#c2c2b0"
+dark_foreground = "#898989"
+light_foreground = "#8a8a7e"
+bright_foreground = "#c2c2b0"
+
+# The focused window: the amber of the old valves fading into moss
+hyprland_active_border = "rgba(c9a554ff) rgba(5f875fff) 45deg"
+hyprland_inactive_border = "rgba(2c2c2ccc)"
+
+red = "#9e8566"
+orange = "#b17e58"
+yellow = "#bd784e"
+green = "#679367"
+cyan = "#c9a554"
+blue = "#838e52"
+magenta = "#bc7946"
+brown = "#463121"
+
+bright_red = "#9e8566"
+bright_yellow = "#bd784e"
+bright_green = "#679367"
+bright_cyan = "#c9a554"
+bright_blue = "#838e52"
+bright_magenta = "#bc7946"

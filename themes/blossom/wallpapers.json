@@ -1,0 +1,95 @@
+{
+ "accent": "#d7827e",
+ "screensaver": {
+  "from": "5-first-sun",
+  "args": [
+   "--box",
+   "0.16,0.085,0.64,0.74",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "3.0",
+   "--mean",
+   "0.35",
+   "--edges",
+   "0.3",
+   "--invert",
+   "--color",
+   "photo"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-spilling-pools",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/blossom/build.sh",
+   "local": "1-spilling-pools.png",
+   "colours": "Omarchy's Rose Pine theme (/usr/share/omarchy/themes)",
+   "title": "SPILLING POOLS",
+   "line1": "Pools spill from terrace to terrace down a mountainside above the cloud.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Rose Pine colours",
+   "panel": 0.76
+  },
+  {
+   "file": "2-petal-fall",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/blossom/build.sh",
+   "local": "2-petal-fall.png",
+   "colours": "Omarchy's Rose Pine theme (/usr/share/omarchy/themes)",
+   "title": "PETAL FALL",
+   "line1": "An old tree sheds its petals over a still pool beside a stone cairn.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Rose Pine colours",
+   "panel": 0.76
+  },
+  {
+   "file": "3-mist-valley",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/blossom/build.sh",
+   "local": "3-mist-valley.png",
+   "colours": "Omarchy's Rose Pine theme (/usr/share/omarchy/themes)",
+   "title": "MIST VALLEY",
+   "line1": "Stone ridges stand out of a sea of cloud in the first light.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Rose Pine colours",
+   "panel": 0.76
+  },
+  {
+   "file": "4-stone-stair",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/blossom/build.sh",
+   "local": "4-stone-stair.png",
+   "colours": "Omarchy's Rose Pine theme (/usr/share/omarchy/themes)",
+   "title": "STONE STAIR",
+   "line1": "A worn stone stair climbs between two pools under blossom boughs.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Rose Pine colours",
+   "panel": 0.76
+  },
+  {
+   "file": "5-first-sun",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/blossom/build.sh",
+   "local": "5-first-sun.png",
+   "colours": "Omarchy's Rose Pine theme (/usr/share/omarchy/themes)",
+   "title": "FIRST SUN",
+   "line1": "A tree in flower stands on its rock against the rising sun.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Rose Pine colours"
+  },
+  {
+   "file": "6-moon-pool",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/blossom/build.sh",
+   "local": "6-moon-pool.png",
+   "colours": "Omarchy's Rose Pine theme (/usr/share/omarchy/themes)",
+   "title": "MOON POOL",
+   "line1": "A still pool holds the moon between two trees in flower.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Rose Pine colours"
+  }
+ ]
+}

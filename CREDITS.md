@@ -63,6 +63,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `3-thinking` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
 
+## Attractor
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-silk.jpg` | CompilingThings | CC BY 4.0 | made with `src/attractor/build.sh` |
+| `2-butterfly.jpg` | CompilingThings | CC BY 4.0 | made with `src/attractor/build.sh` |
+| `3-bloom.jpg` | CompilingThings | CC BY 4.0 | made with `src/attractor/build.sh` |
+| `4-coil.jpg` | CompilingThings | CC BY 4.0 | made with `src/attractor/build.sh` |
+| `5-veil.jpg` | CompilingThings | CC BY 4.0 | made with `src/attractor/build.sh` |
+| `6-propeller.jpg` | CompilingThings | CC BY 4.0 | made with `src/attractor/build.sh` |
+
+`screensaver.txt`: text art of `2-butterfly` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`: from Omarchy's Tokyo Night theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
+
 ## Bedrock
 
 | Wallpaper | By | Licence | Source |
@@ -79,6 +94,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 | `10-serpentine-veins.jpg` | Strekeisen | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Serpentine_veins.JPG) |
 
 `screensaver.txt`: text art of `01-olivine` (`src/asciiart.py`), so by Strekeisen, CC BY-SA 4.0, like that wallpaper.
+
+## Blossom
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-spilling-pools.jpg` | CompilingThings | CC BY 4.0 | made with `src/blossom/build.sh` |
+| `2-petal-fall.jpg` | CompilingThings | CC BY 4.0 | made with `src/blossom/build.sh` |
+| `3-mist-valley.jpg` | CompilingThings | CC BY 4.0 | made with `src/blossom/build.sh` |
+| `4-stone-stair.jpg` | CompilingThings | CC BY 4.0 | made with `src/blossom/build.sh` |
+| `5-first-sun.jpg` | CompilingThings | CC BY 4.0 | made with `src/blossom/build.sh` |
+| `6-moon-pool.jpg` | CompilingThings | CC BY 4.0 | made with `src/blossom/build.sh` |
+
+`screensaver.txt`: text art of `5-first-sun` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`: from Omarchy's Rose Pine theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
 
 ## Blue Fleet
 
@@ -306,6 +336,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `04-japanese-sea-nettle` (`src/asciiart.py`), so by Paul Harrison, CC BY-SA 4.0, like that wallpaper.
 
+## Devnull
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-devnull.jpg` | CompilingThings | CC BY 4.0 | made with `src/devnull/build.sh` |
+| `2-redirect.jpg` | CompilingThings | CC BY 4.0 | made with `src/devnull/build.sh` |
+| `3-silence.jpg` | CompilingThings | CC BY 4.0 | made with `src/devnull/build.sh` |
+| `4-horizon.jpg` | CompilingThings | CC BY 4.0 | made with `src/devnull/build.sh` |
+| `5-discard.jpg` | CompilingThings | CC BY 4.0 | made with `src/devnull/build.sh` |
+| `6-void.jpg` | CompilingThings | CC BY 4.0 | made with `src/devnull/build.sh` |
+
+`screensaver.txt`: text art of `1-devnull` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
 ## Die Shot
 
 | Wallpaper | By | Licence | Source |
@@ -464,6 +507,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `4-heptagon-sky` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
 
+## Gradient
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-gradient.jpg` | CompilingThings | CC BY 4.0 | made with `src/gradient/build.sh` |
+| `2-network.jpg` | CompilingThings | CC BY 4.0 | made with `src/gradient/build.sh` |
+| `3-embedding.jpg` | CompilingThings | CC BY 4.0 | made with `src/gradient/build.sh` |
+| `4-boundary.jpg` | CompilingThings | CC BY 4.0 | made with `src/gradient/build.sh` |
+| `5-epochs.jpg` | CompilingThings | CC BY 4.0 | made with `src/gradient/build.sh` |
+| `6-descent.jpg` | CompilingThings | CC BY 4.0 | made with `src/gradient/build.sh` |
+
+`screensaver.txt`: text art of `6-descent` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`: from Omarchy's Catppuccin theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
+
 ## Grand Tour
 
 | Wallpaper | By | Licence | Source |
@@ -518,6 +576,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `06-heart-panorama` (`src/asciiart.py`), so by Sergio Bertazzo, CC BY-SA 4.0, like that wallpaper.
 
+## Hollow
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-skylight-fall.jpg` | CompilingThings | CC BY 4.0 | made with `src/hollow/build.sh` |
+| `2-mushroom-shore.jpg` | CompilingThings | CC BY 4.0 | made with `src/hollow/build.sh` |
+| `3-root-curtain.jpg` | CompilingThings | CC BY 4.0 | made with `src/hollow/build.sh` |
+| `4-still-lake.jpg` | CompilingThings | CC BY 4.0 | made with `src/hollow/build.sh` |
+| `5-fern-island.jpg` | CompilingThings | CC BY 4.0 | made with `src/hollow/build.sh` |
+| `6-deep-passage.jpg` | CompilingThings | CC BY 4.0 | made with `src/hollow/build.sh` |
+
+`screensaver.txt`: text art of `2-mushroom-shore` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
 ## Honey Trap
 
 | Wallpaper | By | Licence | Source |
@@ -543,6 +614,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 | `06-caffeine.jpg` | Zephyris | CC BY-SA 3.0 | [source](https://commons.wikimedia.org/wiki/File:CaffeineCrystals_Fibrous_10xDarkField.jpg) |
 
 `screensaver.txt`: text art of `03-stockings` (`src/asciiart.py`), so by Alexander Klepnev, CC BY 4.0, like that wallpaper.
+
+## Icefall
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-frozen-fall.jpg` | CompilingThings | CC BY 4.0 | made with `src/icefall/build.sh` |
+| `2-ice-cave.jpg` | CompilingThings | CC BY 4.0 | made with `src/icefall/build.sh` |
+| `3-glacier-lake.jpg` | CompilingThings | CC BY 4.0 | made with `src/icefall/build.sh` |
+| `4-clear-ice.jpg` | CompilingThings | CC BY 4.0 | made with `src/icefall/build.sh` |
+| `5-snow-brook.jpg` | CompilingThings | CC BY 4.0 | made with `src/icefall/build.sh` |
+| `6-northern-lights.jpg` | CompilingThings | CC BY 4.0 | made with `src/icefall/build.sh` |
+
+`screensaver.txt`: text art of `6-northern-lights` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`, `icons.theme`: from Omarchy's Nord theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
 
 ## Ink
 
@@ -622,6 +708,34 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `10-ant-face` (`src/asciiart.py`), so by Alexander Klepnev, CC BY 4.0, like that wallpaper.
 
+## Legacy
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-legacy.jpg` | CompilingThings | CC BY 4.0 | made with `src/legacy/build.sh` |
+| `2-mount.jpg` | CompilingThings | CC BY 4.0 | made with `src/legacy/build.sh` |
+| `3-punch-card.jpg` | CompilingThings | CC BY 4.0 | made with `src/legacy/build.sh` |
+| `4-vacuum-tube.jpg` | CompilingThings | CC BY 4.0 | made with `src/legacy/build.sh` |
+| `5-patch.jpg` | CompilingThings | CC BY 4.0 | made with `src/legacy/build.sh` |
+| `6-uptime.jpg` | CompilingThings | CC BY 4.0 | made with `src/legacy/build.sh` |
+
+`screensaver.txt`: text art of `1-legacy` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+## Lidar
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-crossing.jpg` | CompilingThings | CC BY 4.0 | made with `src/lidar/build.sh` |
+| `2-cathedral.jpg` | CompilingThings | CC BY 4.0 | made with `src/lidar/build.sh` |
+| `3-forest.jpg` | CompilingThings | CC BY 4.0 | made with `src/lidar/build.sh` |
+| `4-bridge.jpg` | CompilingThings | CC BY 4.0 | made with `src/lidar/build.sh` |
+| `5-city.jpg` | CompilingThings | CC BY 4.0 | made with `src/lidar/build.sh` |
+| `6-metro.jpg` | CompilingThings | CC BY 4.0 | made with `src/lidar/build.sh` |
+
+`screensaver.txt`: text art of `4-bridge` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`: from Omarchy's Tokyo Night theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
+
 ## Low Orbit
 
 | Wallpaper | By | Licence | Source |
@@ -666,6 +780,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 `screensaver.txt`: text art of `4-tag` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
 
 `neovim.lua`, `vscode.json`: from Omarchy's Kanagawa theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
+
+## Mirror
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-mirror.jpg` | CompilingThings | CC BY 4.0 | made with `src/mirror/build.sh` |
+| `2-sync.jpg` | CompilingThings | CC BY 4.0 | made with `src/mirror/build.sh` |
+| `3-delta.jpg` | CompilingThings | CC BY 4.0 | made with `src/mirror/build.sh` |
+| `4-fetch.jpg` | CompilingThings | CC BY 4.0 | made with `src/mirror/build.sh` |
+| `5-checksum.jpg` | CompilingThings | CC BY 4.0 | made with `src/mirror/build.sh` |
+| `6-restore.jpg` | CompilingThings | CC BY 4.0 | made with `src/mirror/build.sh` |
+
+`screensaver.txt`: text art of `5-checksum` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
 
 ## Mother Lode
 
@@ -712,6 +839,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 | `8-svolvaer-lofoten.jpg` | Christoph Strässler | CC BY-SA 2.0 | [source](https://commons.wikimedia.org/wiki/File:Aurora_Borealis_(Northern_Light)_over_Svolv%C3%A6r,_Lofoten,_Norway1.jpg) |
 
 `screensaver.txt`: text art of `1-flakstad-lofoten` (`src/asciiart.py`), so by Johannes Groll (Unsplash), CC0 1.0 (public domain), like that wallpaper.
+
+## Oldwood
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-root-bridge.jpg` | CompilingThings | CC BY 4.0 | made with `src/oldwood/build.sh` |
+| `2-stream-steps.jpg` | CompilingThings | CC BY 4.0 | made with `src/oldwood/build.sh` |
+| `3-cathedral.jpg` | CompilingThings | CC BY 4.0 | made with `src/oldwood/build.sh` |
+| `4-fern-floor.jpg` | CompilingThings | CC BY 4.0 | made with `src/oldwood/build.sh` |
+| `5-fog-glade.jpg` | CompilingThings | CC BY 4.0 | made with `src/oldwood/build.sh` |
+| `6-fallen-giant.jpg` | CompilingThings | CC BY 4.0 | made with `src/oldwood/build.sh` |
+
+`screensaver.txt`: text art of `5-fog-glade` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`, `icons.theme`: from Omarchy's Everforest theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
 
 ## Personal Superintelligence
 
@@ -920,6 +1062,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `2-korolev-crater` (`src/asciiart.py`), so by ESA/DLR/FU Berlin, CC BY-SA 3.0 IGO, like that wallpaper.
 
+## Redrock
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-arch-oasis.jpg` | CompilingThings | CC BY 4.0 | made with `src/redrock/build.sh` |
+| `2-rimfall.jpg` | CompilingThings | CC BY 4.0 | made with `src/redrock/build.sh` |
+| `3-slot-canyon.jpg` | CompilingThings | CC BY 4.0 | made with `src/redrock/build.sh` |
+| `4-palm-spring.jpg` | CompilingThings | CC BY 4.0 | made with `src/redrock/build.sh` |
+| `5-mesa-dusk.jpg` | CompilingThings | CC BY 4.0 | made with `src/redrock/build.sh` |
+| `6-hanging-garden.jpg` | CompilingThings | CC BY 4.0 | made with `src/redrock/build.sh` |
+
+`screensaver.txt`: text art of `1-arch-oasis` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`: from Omarchy's Flexoki Light theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
+
 ## Rock Bloom
 
 | Wallpaper | By | Licence | Source |
@@ -932,6 +1089,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 | `06-brown-saucers.jpg` | Ryan Hodnett | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Lichen_-_Kitchener,_Ontario_08.jpg) |
 
 `screensaver.txt`: text art of `03-red-caps` (`src/asciiart.py`), so by Dmytro Leontyev, CC BY 4.0, like that wallpaper.
+
+## Rolling Release
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-rolling-release.jpg` | CompilingThings | CC BY 4.0 | made with `src/rolling-release/build.sh` |
+| `2-upstream.jpg` | CompilingThings | CC BY 4.0 | made with `src/rolling-release/build.sh` |
+| `3-sync.jpg` | CompilingThings | CC BY 4.0 | made with `src/rolling-release/build.sh` |
+| `4-unpack.jpg` | CompilingThings | CC BY 4.0 | made with `src/rolling-release/build.sh` |
+| `5-bleeding-edge.jpg` | CompilingThings | CC BY 4.0 | made with `src/rolling-release/build.sh` |
+| `6-up-to-date.jpg` | CompilingThings | CC BY 4.0 | made with `src/rolling-release/build.sh` |
+
+`screensaver.txt`: text art of `5-bleeding-edge` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`: from Omarchy's Everforest theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
 
 ## Root
 
@@ -1050,6 +1222,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 `screensaver.txt`: text art of `8-buddhabrot` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
 
 `neovim.lua`, `vscode.json`, `icons.theme`: from Omarchy's Tokyo Night theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
+
+## Segfault
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-segfault.jpg` | CompilingThings | CC BY 4.0 | made with `src/segfault/build.sh` |
+| `2-address.jpg` | CompilingThings | CC BY 4.0 | made with `src/segfault/build.sh` |
+| `3-pointer.jpg` | CompilingThings | CC BY 4.0 | made with `src/segfault/build.sh` |
+| `4-overflow.jpg` | CompilingThings | CC BY 4.0 | made with `src/segfault/build.sh` |
+| `5-core-dump.jpg` | CompilingThings | CC BY 4.0 | made with `src/segfault/build.sh` |
+| `6-recover.jpg` | CompilingThings | CC BY 4.0 | made with `src/segfault/build.sh` |
+
+`screensaver.txt`: text art of `3-pointer` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`: from Omarchy's Matte Black theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
 
 ## Shell Cabinet
 
@@ -1240,6 +1427,19 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 
 `screensaver.txt`: text art of `01-soap-film` (`src/asciiart.py`), so by KarlGaff, CC BY 4.0, like that wallpaper.
 
+## Tape-out
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-tape-out.jpg` | CompilingThings | CC BY 4.0 | made with `src/tape-out/build.sh` |
+| `2-via.jpg` | CompilingThings | CC BY 4.0 | made with `src/tape-out/build.sh` |
+| `3-transistor.jpg` | CompilingThings | CC BY 4.0 | made with `src/tape-out/build.sh` |
+| `4-memory.jpg` | CompilingThings | CC BY 4.0 | made with `src/tape-out/build.sh` |
+| `5-clock.jpg` | CompilingThings | CC BY 4.0 | made with `src/tape-out/build.sh` |
+| `6-bond.jpg` | CompilingThings | CC BY 4.0 | made with `src/tape-out/build.sh` |
+
+`screensaver.txt`: text art of `1-tape-out` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
 ## Thunderhead
 
 | Wallpaper | By | Licence | Source |
@@ -1260,6 +1460,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 | `14-thunderhead-gotland.jpg` | Bene Riobó | CC BY-SA 4.0 | [source](https://commons.wikimedia.org/wiki/File:Cumulonimbus_en_Gotland.jpg) |
 
 `screensaver.txt`: text art of `02-kitt-peak-1972` (`src/asciiart.py`), so by Gary Ladd / KPNO / NOIRLab / NSF / AURA, CC BY 4.0, like that wallpaper.
+
+## Tidewall
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-the-arch.jpg` | CompilingThings | CC BY 4.0 | made with `src/tidewall/build.sh` |
+| `2-needle-stack.jpg` | CompilingThings | CC BY 4.0 | made with `src/tidewall/build.sh` |
+| `3-surf-burst.jpg` | CompilingThings | CC BY 4.0 | made with `src/tidewall/build.sh` |
+| `4-tide-pool.jpg` | CompilingThings | CC BY 4.0 | made with `src/tidewall/build.sh` |
+| `5-cliff-top.jpg` | CompilingThings | CC BY 4.0 | made with `src/tidewall/build.sh` |
+| `6-last-light.jpg` | CompilingThings | CC BY 4.0 | made with `src/tidewall/build.sh` |
+
+`screensaver.txt`: text art of `1-the-arch` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`neovim.lua`, `vscode.json`: from Omarchy's Catppuccin Latte theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
 
 ## Traceroute
 
@@ -1330,6 +1545,21 @@ Every wallpaper prints its credit on its label (photos and fractals) or title bl
 `screensaver.txt`: text art of `3-allowed` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
 
 `neovim.lua`, `vscode.json`: from Omarchy's Gruvbox theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
+
+## Zombie
+
+| Wallpaper | By | Licence | Source |
+|---|---|---|---|
+| `1-zombie.jpg` | CompilingThings | CC BY 4.0 | made with `src/zombie/build.sh` |
+| `2-defunct.jpg` | CompilingThings | CC BY 4.0 | made with `src/zombie/build.sh` |
+| `3-orphan.jpg` | CompilingThings | CC BY 4.0 | made with `src/zombie/build.sh` |
+| `4-init.jpg` | CompilingThings | CC BY 4.0 | made with `src/zombie/build.sh` |
+| `5-reap.jpg` | CompilingThings | CC BY 4.0 | made with `src/zombie/build.sh` |
+| `6-exit.jpg` | CompilingThings | CC BY 4.0 | made with `src/zombie/build.sh` |
+
+`screensaver.txt`: text art of `4-init` (`src/asciiart.py`), so by CompilingThings, CC BY 4.0, like that wallpaper.
+
+`vscode.json`: from Omarchy's Last Horizon theme, unchanged, MIT, copyright David Heinemeier Hansson (Omarchy).
 
 ## Boot screen
 

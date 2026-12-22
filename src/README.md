@@ -25,6 +25,22 @@ scripts that made them, so every picture can be made again and checked.
 | [`compile/`](compile/) | Compile traces welding sparks and guide beams as an orbital shipyard weaves code into a starship |
 | [`ping/`](ping/) | Ping traces green questions and blue replies as waves of light across a dark ocean planet |
 | [`buffer/`](buffer/) | Buffer shows a dam holding back a lake of light, from the first spill to the town on the lake bed |
+| [`devnull/`](devnull/) | Devnull traces streams of data from the rooftops of a machine city into a black hole |
+| [`zombie/`](zombie/) | Zombie follows a walking lantern machine as it gathers the last lights of old terminals in a misty valley |
+| [`rolling-release/`](rolling-release/) | Rolling Release follows glowing packages from mountain springs to a city that lives by the tide |
+| [`redrock/`](redrock/) | Redrock stacks sandstone cliffs round a canyon oasis, with palms, still pools and falling water |
+| [`hollow/`](hollow/) | Hollow lights a limestone cavern through holes in its roof, with a mirror lake, dripstone columns and glowing toadstools |
+| [`blossom/`](blossom/) | Blossom stacks stone terraces above a sea of cloud, with blossom trees in flower, raised pools and small falls |
+| [`tidewall/`](tidewall/) | Tidewall stacks sea stacks and arches on a wild coast, with a swell that bends round them and breaks into foam and spray |
+| [`oldwood/`](oldwood/) | Oldwood grows giant trees with furrowed bark and creeping roots over a brook, with ferns, fungi, fog and shafts of sun |
+| [`icefall/`](icefall/) | Icefall freezes a waterfall rib by rib, hollows a cave through a glacier, floats icebergs and settles snow on mountains, firs and stones |
+| [`tape-out/`](tape-out/) | Tape-out follows light through the wires, posts, switches and memory stairs of a chip, with signals glowing in the copper |
+| [`gradient/`](gradient/) | Gradient trains two small neural networks and draws their real mistakes, weights and answers as landscapes, lines and clouds |
+| [`lidar/`](lidar/) | Lidar builds a street, a cathedral, a forest, a bridge, a city and a station from solid shapes and scans them with millions of rays |
+| [`attractor/`](attractor/) | Attractor follows six short rules of chaos for millions or billions of steps and draws where the points go |
+| [`mirror/`](mirror/) | Mirror builds a jade city and its rose twin, with the archive, rivers, viaduct, observatory and tower that keep them in step |
+| [`segfault/`](segfault/) | Segfault lays out a land of black memory blocks under a cold moon, cracked by molten light and mended with gold |
+| [`legacy/`](legacy/) | Legacy grows a glowing forest over old data halls, with a tape machine, a waterwheel reel, punch cards, valves and a snowy ridge |
 | [`labzero/`](labzero/) | LabZero follows a robot rabbit scientist down a via into an archive of datasets and back to the lab bench |
 | [`termfractal.py`](termfractal.py) | One of those fractals drawn inside a terminal |
 | [`earthspin.py`](earthspin.py) | Low Orbit's turning Earth video |
@@ -49,7 +65,7 @@ scripts that made them, so every picture can be made again and checked.
 - The labels use Nimbus Sans (`/usr/share/fonts/gsfonts`, package `gsfonts`) and the board themes JetBrains Mono Nerd
   Font, both installed with Omarchy.
 
-Pixel Rain, Mainframe, Sundown Drive, Quicksilver, Sky Isles, Alien Worlds, Filament, Pipeline, Merge, Runway, Wall of Fire, Fork, Root, Daemon, Compile, Ping and Buffer use the stock
+Pixel Rain, Mainframe, Sundown Drive, Quicksilver, Sky Isles, Alien Worlds, Filament, Pipeline, Merge, Runway, Wall of Fire, Fork, Root, Daemon, Compile, Ping, Buffer, Devnull, Zombie, Rolling Release, Redrock, Hollow, Blossom, Tidewall, Oldwood, Icefall, Tape-out, Gradient, Lidar, Attractor, Mirror, Segfault and Legacy use the stock
 palettes in `/usr/share/omarchy/themes/`, GCC with OpenMP (GNU C11 for Alien Worlds and Filament, C++17 for the others),
 GNU awk, libpng and `flock`. Their `build.sh` scripts also use ImageMagick 7 for contact sheets.
 LabZero uses its own palette derived from the LabZero website. Its [renderer](labzero/README.md) needs GCC

@@ -1,0 +1,39 @@
+mode = "light"
+
+# Blossom uses the colours of Omarchy's Rose Pine theme (its light Dawn variant).
+# The foreground, the dim foreground, the accent and six terminal colours are darker at the same hue and
+# saturation, so that small text stays readable on the pale dawn background.
+
+accent = "#467881"
+selection = "#dfdad9"
+muted = "#cecacd"
+
+background = "#faf4ed"
+dark_background = "#ede7e1"
+darker_background = "#e1dbd5"
+lighter_background = "#f2e9e1"
+
+foreground = "#534e74"
+dark_foreground = "#918b9f"
+light_foreground = "#6e6a86"
+bright_foreground = "#534e74"
+
+# The focused window: blossom pink fading into the blue of the pools
+hyprland_active_border = "rgba(d7827eff) rgba(56949fff) 45deg"
+hyprland_inactive_border = "rgba(dfdad9cc)"
+
+red = "#ad546d"
+yellow = "#9f6310"
+orange = "#ab5b31"
+green = "#286983"
+cyan = "#c4453f"
+blue = "#467881"
+magenta = "#7f659c"
+brown = "#67402b"
+
+bright_red = "#ad546d"
+bright_yellow = "#9f6310"
+bright_green = "#286983"
+bright_cyan = "#c4453f"
+bright_blue = "#467881"
+bright_magenta = "#7f659c"

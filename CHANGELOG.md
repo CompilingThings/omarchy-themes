@@ -8,6 +8,45 @@ picture or colour a patch).
 
 ### Added
 
+- Attractor: six short rules of chaos, each followed until it draws its own shape. Views in Ethereal colours show rings
+  of silk, the weather butterfly, a seven-sided bloom, a coil, a folded veil and a propeller.
+- Lidar: six places as a laser scanner sees them. Views in Tokyo Night colours show a street crossing, a cathedral, a
+  forest path with a deer, a suspension bridge, a city from the air and an underground station, all drawn in dots.
+- Gradient: how a neural network learns, drawn from two small networks that really train. Six views in Catppuccin
+  colours show a landscape of mistakes, a network reading a digit, digits sorted into clouds, the border between two
+  spirals, one slice of the mistakes through time and thousands of paths running downhill.
+- Tape-out: a trip inside a computer chip. Six views in Anduril Bluechip colours show copper wires in many layers, the
+  posts between them, a single switch, stacked memory cells, the clock tree and the gold wires at the chip's edge.
+- Icefall: deep winter in the mountains. Six views in Nord colours show a frozen waterfall on its cliff, a blue cave
+  inside a glacier, icebergs below the glacier's front, clear lake ice with cracks and bubbles, a brook between snow-
+  capped stones and the northern lights over a lone tent.
+- Oldwood: an ancient forest of giant trees on a quiet morning. Six views in Everforest colours show roots arching
+  over a waterfall, a brook stepping down between two old trees, the light in the crowns, a mossy log with shelf
+  fungus, a stag in a foggy glade and a fallen trunk across a ravine at dusk.
+- Tidewall: a wild coast of sea stacks and rock arches on a bright morning. Six views in Catppuccin Latte colours show
+  surf pouring through a great arch, a needle stack in the swell, a wave bursting on dark slabs, a quiet tide pool,
+  the view down from the cliff top and the stacks at last light. It is a light theme.
+- Blossom: stone terraces rise above a sea of cloud, with blossom trees in flower. Six views in Rose Pine colours show
+  pools spilling from terrace to terrace, an old tree shedding petals over a still pool, ridges standing out of the
+  cloud, a worn stone stair, a tree against the rising sun and a still pool under the moon. It is a light theme.
+- Legacy: a glowing forest has taken back the old data halls, and the machines still run inside it. Six scenes in
+  Miasma colours follow old code that nobody dares to switch off, from a tape machine among the trees to the last lamp
+  on a snowy ridge.
+- Segfault: a program reaches for memory that is not its own. Six scenes in Matte Black colours follow a segmentation
+  fault across a land of black memory blocks, from the crash to the repair mended with gold.
+- Mirror: a jade city and a rose city keep exact copies of each other. Six scenes in Jade Horse colours follow a
+  software mirror as it syncs, sends only what changed, checks its copy and brings a lost original back.
+- Hollow: a great limestone cavern hides a lake lit through holes in its roof. Six views in Anduril Bluechip colours
+  show a waterfall in a sun shaft, a shore of glowing mushrooms, roots hanging in the opening, a still mirror lake, a
+  small island with one tree and a river passage.
+- Redrock: a red sandstone canyon hides an oasis. Six views in Flexoki Light colours show a rock arch over a river, a
+  waterfall off the rim, a slot canyon, a palm pool, mesas at dusk and a dripping garden. It is the first light theme
+  here.
+- Rolling Release: a sea of glowing packages keeps a city running. Six scenes in Everforest colours follow the updates
+  from their mountain springs to the harbour.
+- Zombie: a lantern machine gathers the last lights of dead terminals. Six scenes in Last Horizon colours follow a
+  program after it ends.
+- Devnull: a machine city feeds a black hole. Six scenes in Starship colours follow data sent to `/dev/null`.
 - Buffer: a giant dam holds back a lake of light. Six scenes in Nord colours follow data into a buffer and out again.
 - Ping: a green wave asks whether anyone is there and blue waves answer. Six views of an ocean planet in Hackerman
   colours follow a ping home. The braille screensaver shows the rings crossing at sea.

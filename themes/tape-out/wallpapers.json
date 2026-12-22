@@ -1,0 +1,98 @@
+{
+ "accent": "#3d7bff",
+ "screensaver": {
+  "from": "1-tape-out",
+  "args": [
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--box",
+   "0.0,0.0,1.0,0.84",
+   "--detail",
+   "2.5",
+   "--mean",
+   "0.34",
+   "--edges",
+   "0.4",
+   "--color",
+   "photo",
+   "--lift",
+   "235"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-tape-out",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/tape-out/build.sh",
+   "local": "1-tape-out.png",
+   "colours": "Omarchy's Anduril Bluechip theme (/usr/share/omarchy/themes)",
+   "title": "TAPE-OUT",
+   "line1": "Copper wires in many layers, and signals running through them",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Anduril Bluechip colours",
+   "panel": 0.76
+  },
+  {
+   "file": "2-via",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/tape-out/build.sh",
+   "local": "2-via.png",
+   "colours": "Omarchy's Anduril Bluechip theme (/usr/share/omarchy/themes)",
+   "title": "VIA",
+   "line1": "The posts that carry a signal from one layer to the next",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Anduril Bluechip colours",
+   "panel": 0.76
+  },
+  {
+   "file": "3-transistor",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/tape-out/build.sh",
+   "local": "3-transistor.png",
+   "colours": "Omarchy's Anduril Bluechip theme (/usr/share/omarchy/themes)",
+   "title": "TRANSISTOR",
+   "line1": "One switch: the fin, the gate wrapped round it, and the current",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Anduril Bluechip colours",
+   "panel": 0.76
+  },
+  {
+   "file": "4-memory",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/tape-out/build.sh",
+   "local": "4-memory.png",
+   "colours": "Omarchy's Anduril Bluechip theme (/usr/share/omarchy/themes)",
+   "title": "MEMORY",
+   "line1": "Memory cells stacked in stairs, with a post on every step",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Anduril Bluechip colours",
+   "panel": 0.76
+  },
+  {
+   "file": "5-clock",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/tape-out/build.sh",
+   "local": "5-clock.png",
+   "colours": "Omarchy's Anduril Bluechip theme (/usr/share/omarchy/themes)",
+   "title": "CLOCK",
+   "line1": "The clock tree: every branch has the same length",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Anduril Bluechip colours",
+   "panel": 0.76
+  },
+  {
+   "file": "6-bond",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/tape-out/build.sh",
+   "local": "6-bond.png",
+   "colours": "Omarchy's Anduril Bluechip theme (/usr/share/omarchy/themes)",
+   "title": "BOND",
+   "line1": "Gold wires tie the chip to the world outside",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Anduril Bluechip colours",
+   "panel": 0.76
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "accent": "#ff9f0a",
+ "screensaver": {
+  "from": "1-devnull",
+  "args": [
+   "--box",
+   "0.19,0,0.863,0.607",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "2.6",
+   "--mean",
+   "0.183",
+   "--edges",
+   "0",
+   "--color",
+   "photo"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-devnull",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/devnull/build.sh",
+   "local": "1-devnull.png",
+   "colours": "Omarchy's Starship theme (/usr/share/omarchy/themes)",
+   "title": "DEVNULL",
+   "line1": "Anything sent to /dev/null disappears for good.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Starship colours"
+  },
+  {
+   "file": "2-redirect",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/devnull/build.sh",
+   "local": "2-redirect.png",
+   "colours": "Omarchy's Starship theme (/usr/share/omarchy/themes)",
+   "title": "REDIRECT",
+   "line1": "Use > to send a program’s output somewhere else.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Starship colours"
+  },
+  {
+   "file": "3-silence",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/devnull/build.sh",
+   "local": "3-silence.png",
+   "colours": "Omarchy's Starship theme (/usr/share/omarchy/themes)",
+   "title": "SILENCE",
+   "line1": "Nothing you send to /dev/null ever comes back.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Starship colours"
+  },
+  {
+   "file": "4-horizon",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/devnull/build.sh",
+   "local": "4-horizon.png",
+   "colours": "Omarchy's Starship theme (/usr/share/omarchy/themes)",
+   "title": "HORIZON",
+   "line1": "The last line anything can cross. Even light can’t get back.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Starship colours",
+   "panel": 0.79
+  },
+  {
+   "file": "5-discard",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/devnull/build.sh",
+   "local": "5-discard.png",
+   "colours": "Omarchy's Starship theme (/usr/share/omarchy/themes)",
+   "title": "DISCARD",
+   "line1": "The city throws this cargo away on purpose.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Starship colours"
+  },
+  {
+   "file": "6-void",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/devnull/build.sh",
+   "local": "6-void.png",
+   "colours": "Omarchy's Starship theme (/usr/share/omarchy/themes)",
+   "title": "VOID",
+   "line1": "Read from /dev/null and you get nothing, right away.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Starship colours"
+  }
+ ]
+}

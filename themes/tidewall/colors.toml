@@ -1,0 +1,39 @@
+mode = "light"
+
+# Tidewall uses the colours of Omarchy's Catppuccin Latte theme.
+# The dim foreground, the accent and six terminal colours are darker at the same hue and saturation,
+# so that small text stays readable on the pale morning background.
+
+accent = "#1962f5"
+selection = "#ccd0da"
+muted = "#acb0be"
+
+background = "#eff1f5"
+dark_background = "#e3e4e8"
+darker_background = "#d7d8dc"
+lighter_background = "#dce0e8"
+
+foreground = "#4c4f69"
+dark_foreground = "#868a9e"
+light_foreground = "#5c5f77"
+bright_foreground = "#4c4f69"
+
+# The focused window: the teal of the swell fading into the warm stone of the stacks
+hyprland_active_border = "rgba(179299ff) rgba(df8e1dff) 45deg"
+hyprland_inactive_border = "rgba(ccd0dacc)"
+
+red = "#d20f39"
+yellow = "#996214"
+orange = "#c14324"
+green = "#327d22"
+cyan = "#137a80"
+blue = "#1962f5"
+magenta = "#c81f9b"
+brown = "#6c2715"
+
+bright_red = "#d20f39"
+bright_yellow = "#996214"
+bright_green = "#327d22"
+bright_cyan = "#137a80"
+bright_blue = "#1962f5"
+bright_magenta = "#c81f9b"

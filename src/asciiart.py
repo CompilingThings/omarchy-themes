@@ -170,7 +170,7 @@ def cell_colours(im, shape, pal=None):
 
 
 def art(photo, cols=100, rows=24, box=None, hide=None, gamma=1.0, level=0.5, edges=0.0, invert=False, mean=None,
-        title=None, zoom_in=False, detail=0.0, color=None, colors_toml=None):
+        title=None, zoom_in=False, detail=0.0, color=None, colors_toml=None, lift=0.0):
     """The text art as a list of lines (with 24-bit colour codes when color is "photo" or "theme")."""
     im = load(photo, box, hide)
     if zoom_in:
@@ -197,6 +197,8 @@ def art(photo, cols=100, rows=24, box=None, hide=None, gamma=1.0, level=0.5, edg
     if color:
         pal = palette(colors_toml) if color == "theme" else None
         rgb = cell_colours(im.resize((gw, gh), Image.LANCZOS), (gh // 4, gw // 2), pal)
+        if lift:                    # thin dots need bright ink: raise dark cells, keep their hue
+            rgb = np.minimum(255, rgb * np.maximum(1, lift / np.maximum(1, np.asarray(rgb, float).max(axis=-1, keepdims=True))))
     lines = braille(on, rgb)
     if title:
         w = max(map(width, lines))
@@ -226,6 +228,7 @@ def parser():
     p.add_argument("--detail", type=float, default=0.0)
     p.add_argument("--color", choices=["photo", "theme"])
     p.add_argument("--colors-toml", dest="colors_toml")
+    p.add_argument("--lift", type=float, default=0.0)
     return p
 
 

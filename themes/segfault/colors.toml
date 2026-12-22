@@ -1,0 +1,40 @@
+mode = "dark"
+
+# Segfault uses the colours of Omarchy's Matte Black theme.
+# Five dark reds are lifted to the first lighter shade at the same hue so that small text stays readable
+# on the near-black background: orange, yellow, bright red, bright yellow and bright magenta.
+# The two dim greys (muted and dark foreground) are lifted the same way.
+
+accent = "#e68e0d"
+selection = "#2a2a2a"
+muted = "#7d7d7d"
+
+background = "#121212"
+dark_background = "#0d0d0d"
+darker_background = "#090909"
+lighter_background = "#1e1e1e"
+
+foreground = "#bebebe"
+dark_foreground = "#7d7d7d"
+light_foreground = "#8a8a8d"
+bright_foreground = "#bebebe"
+
+# The focused window: the cold silver of the moon fading into molten light
+hyprland_active_border = "rgba(eaeaeaff) rgba(e68e0dff) 45deg"
+hyprland_inactive_border = "rgba(1e1e1ecc)"
+
+red = "#d35f5f"
+orange = "#cd5656"
+yellow = "#e24141"
+green = "#ffc107"
+cyan = "#bebebe"
+blue = "#e68e0d"
+magenta = "#d35f5f"
+brown = "#631e1e"
+
+bright_red = "#e24141"
+bright_yellow = "#f32121"
+bright_green = "#ffc107"
+bright_cyan = "#eaeaea"
+bright_blue = "#f59e0b"
+bright_magenta = "#e24141"

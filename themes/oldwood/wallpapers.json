@@ -1,0 +1,99 @@
+{
+ "accent": "#a7c080",
+ "screensaver": {
+  "from": "5-fog-glade",
+  "args": [
+   "--box",
+   "0.53,0.385,0.65,0.525",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "2.0",
+   "--mean",
+   "0.40",
+   "--edges",
+   "0.3",
+   "--invert",
+   "--color",
+   "photo",
+   "--lift",
+   "235"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-root-bridge",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/oldwood/build.sh",
+   "local": "1-root-bridge.png",
+   "colours": "Omarchy's Everforest theme (/usr/share/omarchy/themes)",
+   "title": "ROOT BRIDGE",
+   "line1": "The roots of a giant tree arch over a small waterfall in the forest.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Everforest colours",
+   "panel": 0.76
+  },
+  {
+   "file": "2-stream-steps",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/oldwood/build.sh",
+   "local": "2-stream-steps.png",
+   "colours": "Omarchy's Everforest theme (/usr/share/omarchy/themes)",
+   "title": "STREAM STEPS",
+   "line1": "A brook comes down a stair of little falls between two old trees.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Everforest colours",
+   "panel": 0.76
+  },
+  {
+   "file": "3-cathedral",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/oldwood/build.sh",
+   "local": "3-cathedral.png",
+   "colours": "Omarchy's Everforest theme (/usr/share/omarchy/themes)",
+   "title": "CATHEDRAL",
+   "line1": "Morning light pours down through the crowns of the giant trees.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Everforest colours",
+   "panel": 0.76
+  },
+  {
+   "file": "4-fern-floor",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/oldwood/build.sh",
+   "local": "4-fern-floor.png",
+   "colours": "Omarchy's Everforest theme (/usr/share/omarchy/themes)",
+   "title": "FERN FLOOR",
+   "line1": "Shelf fungus grows on a mossy log above ferns and a little stream.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Everforest colours",
+   "panel": 0.76
+  },
+  {
+   "file": "5-fog-glade",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/oldwood/build.sh",
+   "local": "5-fog-glade.png",
+   "colours": "Omarchy's Everforest theme (/usr/share/omarchy/themes)",
+   "title": "FOG GLADE",
+   "line1": "A stag stands in a clearing as the low sun cuts through the fog.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Everforest colours",
+   "panel": 0.76
+  },
+  {
+   "file": "6-fallen-giant",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/oldwood/build.sh",
+   "local": "6-fallen-giant.png",
+   "colours": "Omarchy's Everforest theme (/usr/share/omarchy/themes)",
+   "title": "FALLEN GIANT",
+   "line1": "A fallen trunk bridges a ravine at dusk, with young trees on its back.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Everforest colours",
+   "panel": 0.76
+  }
+ ]
+}

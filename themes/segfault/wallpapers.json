@@ -1,0 +1,94 @@
+{
+ "accent": "#e68e0d",
+ "screensaver": {
+  "from": "3-pointer",
+  "args": [
+   "--box",
+   "0.04,0.12,0.86,0.95",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "3.5",
+   "--mean",
+   "0.12",
+   "--edges",
+   "0.6",
+   "--level",
+   "0.6",
+   "--color",
+   "photo"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-segfault",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/segfault/build.sh",
+   "local": "1-segfault.png",
+   "colours": "Omarchy's Matte Black theme (/usr/share/omarchy/themes)",
+   "title": "SEGFAULT",
+   "line1": "A program reached for memory that was not its own, and was stopped at once.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Matte Black colours",
+   "panel": 0.76
+  },
+  {
+   "file": "2-address",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/segfault/build.sh",
+   "local": "2-address.png",
+   "colours": "Omarchy's Matte Black theme (/usr/share/omarchy/themes)",
+   "title": "ADDRESS",
+   "line1": "The number of one place in memory.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Matte Black colours",
+   "panel": 0.76
+  },
+  {
+   "file": "3-pointer",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/segfault/build.sh",
+   "local": "3-pointer.png",
+   "colours": "Omarchy's Matte Black theme (/usr/share/omarchy/themes)",
+   "title": "POINTER",
+   "line1": "A value that says where something is.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Matte Black colours"
+  },
+  {
+   "file": "4-overflow",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/segfault/build.sh",
+   "local": "4-overflow.png",
+   "colours": "Omarchy's Matte Black theme (/usr/share/omarchy/themes)",
+   "title": "OVERFLOW",
+   "line1": "A stack that grew past the room it was given.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Matte Black colours"
+  },
+  {
+   "file": "5-core-dump",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/segfault/build.sh",
+   "local": "5-core-dump.png",
+   "colours": "Omarchy's Matte Black theme (/usr/share/omarchy/themes)",
+   "title": "CORE DUMP",
+   "line1": "The program's whole memory, saved the moment it stopped.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Matte Black colours"
+  },
+  {
+   "file": "6-recover",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/segfault/build.sh",
+   "local": "6-recover.png",
+   "colours": "Omarchy's Matte Black theme (/usr/share/omarchy/themes)",
+   "title": "RECOVER",
+   "line1": "Fixed, and running again.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Matte Black colours"
+  }
+ ]
+}

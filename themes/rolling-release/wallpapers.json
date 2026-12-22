@@ -1,0 +1,92 @@
+{
+ "accent": "#7fbbb3",
+ "screensaver": {
+  "from": "5-bleeding-edge",
+  "args": [
+   "--box",
+   "0.114,0.048,0.735,0.685",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "3.5",
+   "--mean",
+   "0.197",
+   "--edges",
+   "0",
+   "--level",
+   "0.55",
+   "--color",
+   "photo"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-rolling-release",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/rolling-release/build.sh",
+   "local": "1-rolling-release.png",
+   "colours": "Omarchy's Everforest theme (/usr/share/omarchy/themes)",
+   "title": "ROLLING RELEASE",
+   "line1": "Small updates keep coming. No need to wait for a big new version.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Everforest colours"
+  },
+  {
+   "file": "2-upstream",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/rolling-release/build.sh",
+   "local": "2-upstream.png",
+   "colours": "Omarchy's Everforest theme (/usr/share/omarchy/themes)",
+   "title": "UPSTREAM",
+   "line1": "Where people first make the software that reaches you.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Everforest colours"
+  },
+  {
+   "file": "3-sync",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/rolling-release/build.sh",
+   "local": "3-sync.png",
+   "colours": "Omarchy's Everforest theme (/usr/share/omarchy/themes)",
+   "title": "SYNC",
+   "line1": "Bring your list of packages in step with the server’s list.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Everforest colours"
+  },
+  {
+   "file": "4-unpack",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/rolling-release/build.sh",
+   "local": "4-unpack.png",
+   "colours": "Omarchy's Everforest theme (/usr/share/omarchy/themes)",
+   "title": "UNPACK",
+   "line1": "Open a package you downloaded and take out the files.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Everforest colours"
+  },
+  {
+   "file": "5-bleeding-edge",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/rolling-release/build.sh",
+   "local": "5-bleeding-edge.png",
+   "colours": "Omarchy's Everforest theme (/usr/share/omarchy/themes)",
+   "title": "BLEEDING EDGE",
+   "line1": "The very latest software. A few things may still go wrong.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Everforest colours"
+  },
+  {
+   "file": "6-up-to-date",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/rolling-release/build.sh",
+   "local": "6-up-to-date.png",
+   "colours": "Omarchy's Everforest theme (/usr/share/omarchy/themes)",
+   "title": "UP TO DATE",
+   "line1": "All the latest updates are in. Nothing left to do.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Everforest colours"
+  }
+ ]
+}

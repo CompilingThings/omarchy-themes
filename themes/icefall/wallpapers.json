@@ -1,0 +1,98 @@
+{
+ "accent": "#88c0d0",
+ "screensaver": {
+  "from": "6-northern-lights",
+  "args": [
+   "--box",
+   "0.345,0.775,0.535,0.945",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "1.6",
+   "--mean",
+   "0.36",
+   "--edges",
+   "0.35",
+   "--color",
+   "photo",
+   "--lift",
+   "235"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-frozen-fall",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/icefall/build.sh",
+   "local": "1-frozen-fall.png",
+   "colours": "Omarchy's Nord theme (/usr/share/omarchy/themes)",
+   "title": "FROZEN FALL",
+   "line1": "A waterfall hangs frozen on a dark cliff above a winding stream.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Nord colours",
+   "panel": 0.76
+  },
+  {
+   "file": "2-ice-cave",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/icefall/build.sh",
+   "local": "2-ice-cave.png",
+   "colours": "Omarchy's Nord theme (/usr/share/omarchy/themes)",
+   "title": "ICE CAVE",
+   "line1": "Daylight glows blue through the walls of a cave inside a glacier.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Nord colours",
+   "panel": 0.76
+  },
+  {
+   "file": "3-glacier-lake",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/icefall/build.sh",
+   "local": "3-glacier-lake.png",
+   "colours": "Omarchy's Nord theme (/usr/share/omarchy/themes)",
+   "title": "GLACIER LAKE",
+   "line1": "Icebergs drift in the still lake below the broken front of a glacier.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Nord colours",
+   "panel": 0.76
+  },
+  {
+   "file": "4-clear-ice",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/icefall/build.sh",
+   "local": "4-clear-ice.png",
+   "colours": "Omarchy's Nord theme (/usr/share/omarchy/themes)",
+   "title": "CLEAR ICE",
+   "line1": "Cracks and frozen bubbles run through the clear ice of a mountain lake.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Nord colours",
+   "panel": 0.76
+  },
+  {
+   "file": "5-snow-brook",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/icefall/build.sh",
+   "local": "5-snow-brook.png",
+   "colours": "Omarchy's Nord theme (/usr/share/omarchy/themes)",
+   "title": "SNOW BROOK",
+   "line1": "A brook drops over a small fall between stones capped with snow.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Nord colours",
+   "panel": 0.76
+  },
+  {
+   "file": "6-northern-lights",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/icefall/build.sh",
+   "local": "6-northern-lights.png",
+   "colours": "Omarchy's Nord theme (/usr/share/omarchy/themes)",
+   "title": "NORTHERN LIGHTS",
+   "line1": "The aurora moves over a frozen fall as a tent glows on the shore.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Nord colours",
+   "panel": 0.76
+  }
+ ]
+}

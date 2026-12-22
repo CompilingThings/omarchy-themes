@@ -1,0 +1,38 @@
+mode = "light"
+
+# Redrock uses the colours of Omarchy's Flexoki Light theme.
+# Seven colours take a darker Flexoki shade so that small text stays readable on the paper background.
+
+accent = "#205EA6"
+selection = "#CECDC3"
+muted = "#B7B5AC"
+
+background = "#FFFCF0"
+dark_background = "#f2efe4"
+darker_background = "#e5e2d8"
+lighter_background = "#E6E4D9"
+
+foreground = "#100F0F"
+dark_foreground = "#878580"
+light_foreground = "#403E3C"
+bright_foreground = "#100F0F"
+
+# The focused window: sandstone orange fading into the blue of the water
+hyprland_active_border = "rgba(bc5215ff) rgba(205ea6ff) 45deg"
+hyprland_inactive_border = "rgba(cecdc3cc)"
+
+red = "#AF3029"
+yellow = "#8E6B01"
+orange = "#BC5215"
+green = "#536907"
+cyan = "#1C6C66"
+blue = "#205EA6"
+magenta = "#A02F6F"
+brown = "#683b15"
+
+bright_red = "#AF3029"
+bright_yellow = "#8E6B01"
+bright_green = "#536907"
+bright_cyan = "#1C6C66"
+bright_blue = "#205EA6"
+bright_magenta = "#A02F6F"

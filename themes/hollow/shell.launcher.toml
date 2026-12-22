@@ -1,0 +1,13 @@
+[launcher]
+background                = "#0a0b0c"
+background-alpha          = 0.94
+text                      = "#d6d4cd"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#020202"
+scrim-alpha               = 0.6
+selected-background       = "#3d7bff"
+selected-background-alpha = 0.14
+selected-text             = "#3d7bff"
+selected-border           = "#3d7bff"
+selected-border-alpha     = 0.6

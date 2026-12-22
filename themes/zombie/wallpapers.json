@@ -1,0 +1,93 @@
+{
+ "accent": "#b59790",
+ "screensaver": {
+  "from": "4-init",
+  "args": [
+   "--box",
+   "0.046,0.034,0.722,0.627",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "3.7",
+   "--mean",
+   "0.17",
+   "--edges",
+   "0",
+   "--level",
+   "0.58",
+   "--color",
+   "photo"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-zombie",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/zombie/build.sh",
+   "local": "1-zombie.png",
+   "colours": "Omarchy's Last Horizon theme (/usr/share/omarchy/themes)",
+   "title": "ZOMBIE",
+   "line1": "A finished program stays on the list until its parent collects the result.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Last Horizon colours"
+  },
+  {
+   "file": "2-defunct",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/zombie/build.sh",
+   "local": "2-defunct.png",
+   "colours": "Omarchy's Last Horizon theme (/usr/share/omarchy/themes)",
+   "title": "DEFUNCT",
+   "line1": "The process list says <defunct> beside a program that ended.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Last Horizon colours"
+  },
+  {
+   "file": "3-orphan",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/zombie/build.sh",
+   "local": "3-orphan.png",
+   "colours": "Omarchy's Last Horizon theme (/usr/share/omarchy/themes)",
+   "title": "ORPHAN",
+   "line1": "This program has lost its parent.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Last Horizon colours"
+  },
+  {
+   "file": "4-init",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/zombie/build.sh",
+   "local": "4-init.png",
+   "colours": "Omarchy's Last Horizon theme (/usr/share/omarchy/themes)",
+   "title": "INIT",
+   "panel": true,
+   "line1": "Program number 1 takes in the orphans.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Last Horizon colours"
+  },
+  {
+   "file": "5-reap",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/zombie/build.sh",
+   "local": "5-reap.png",
+   "colours": "Omarchy's Last Horizon theme (/usr/share/omarchy/themes)",
+   "title": "REAP",
+   "line1": "A parent collects the result of a program that ended.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Last Horizon colours"
+  },
+  {
+   "file": "6-exit",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/zombie/build.sh",
+   "local": "6-exit.png",
+   "colours": "Omarchy's Last Horizon theme (/usr/share/omarchy/themes)",
+   "title": "EXIT",
+   "line1": "A program ends and leaves a result for its parent.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Last Horizon colours"
+  }
+ ]
+}

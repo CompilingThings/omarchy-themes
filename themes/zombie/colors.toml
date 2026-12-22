@@ -1,0 +1,38 @@
+mode = "dark"
+
+# Zombie uses the colours of Omarchy's Last Horizon theme.
+# Lighter violet and rose grey keep small text readable.
+
+accent = "#b59790"
+selection = "#584e51"
+muted = "#85757a"
+
+background = "#0c0b0c"
+dark_background = "#090809"
+darker_background = "#060606"
+lighter_background = "#0c0b0c"
+
+foreground = "#FAFCFB"
+dark_foreground = "#85757a"
+light_foreground = "#cfd3cd"
+bright_foreground = "#e2dddc"
+
+# The focused window: lantern pink fading into the pale blue of the cursors
+hyprland_active_border = "rgba(b59790ff) rgba(c4d8e2ff) 45deg"
+hyprland_inactive_border = "rgba(584e51aa)"
+
+red = "#c38b7b"
+orange = "#83748d"
+yellow = "#83748d"
+green = "#87a9b0"
+cyan = "#a5a0b6"
+blue = "#b59790"
+magenta = "#c4d8e2"
+brown = "#362f3a"
+
+bright_red = "#c38b7b"
+bright_yellow = "#83748d"
+bright_green = "#87a9b0"
+bright_cyan = "#a5a0b6"
+bright_blue = "#b59790"
+bright_magenta = "#c4d8e2"

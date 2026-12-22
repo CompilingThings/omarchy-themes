@@ -35,6 +35,7 @@ EDITORS = ("neovim.lua", "vscode.json")
 WITH_ICONS = (*EDITORS, "icons.theme")
 FROM_OMARCHY = {
     "alien-worlds": ("Tokyo Night", EDITORS),
+    "blossom": ("Rose Pine", EDITORS),
     "buffer": ("Nord", WITH_ICONS),
     "compile": ("Retro '82", WITH_ICONS),
     "daemon": ("Tokyo Night", EDITORS),
@@ -47,12 +48,22 @@ FROM_OMARCHY = {
     "pipeline": ("Lumon", EDITORS),
     "pixel-rain": ("Tokyo Night", EDITORS),
     "quicksilver": ("Matte Black", WITH_ICONS),
+    "redrock": ("Flexoki Light", EDITORS),
+    "rolling-release": ("Everforest", EDITORS),
     "root": ("Gruvbox", WITH_ICONS),
     "runway": ("Catppuccin", EDITORS),
     "seahorse-valley": ("Tokyo Night", WITH_ICONS),
+    "segfault": ("Matte Black", EDITORS),
+    "oldwood": ("Everforest", WITH_ICONS),
+    "icefall": ("Nord", WITH_ICONS),
+    "gradient": ("Catppuccin", EDITORS),
+    "lidar": ("Tokyo Night", EDITORS),
+    "attractor": ("Tokyo Night", EDITORS),
     "sky-isles": ("Everforest", WITH_ICONS),
     "sundown-drive": ("Retro '82", WITH_ICONS),
+    "tidewall": ("Catppuccin Latte", EDITORS),
     "wall-of-fire": ("Gruvbox", EDITORS),
+    "zombie": ("Last Horizon", ("vscode.json",)),
 }
 
 

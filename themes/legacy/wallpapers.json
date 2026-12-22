@@ -1,0 +1,91 @@
+{
+ "accent": "#838e52",
+ "screensaver": {
+  "from": "1-legacy",
+  "args": [
+   "--box",
+   "0.27,0.33,0.6,0.8",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "3.0",
+   "--mean",
+   "0.26",
+   "--edges",
+   "0.45",
+   "--color",
+   "photo"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-legacy",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/legacy/build.sh",
+   "local": "1-legacy.png",
+   "colours": "Omarchy's Miasma theme (/usr/share/omarchy/themes)",
+   "title": "LEGACY",
+   "line1": "Old code and old machines that nobody dares to switch off.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Miasma colours"
+  },
+  {
+   "file": "2-mount",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/legacy/build.sh",
+   "local": "2-mount.png",
+   "colours": "Omarchy's Miasma theme (/usr/share/omarchy/themes)",
+   "title": "MOUNT",
+   "line1": "Put a disk or a tape in place so it can be read.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Miasma colours"
+  },
+  {
+   "file": "3-punch-card",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/legacy/build.sh",
+   "local": "3-punch-card.png",
+   "colours": "Omarchy's Miasma theme (/usr/share/omarchy/themes)",
+   "title": "PUNCH CARD",
+   "line1": "Paper cards with holes that once held programs and data.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Miasma colours"
+  },
+  {
+   "file": "4-vacuum-tube",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/legacy/build.sh",
+   "local": "4-vacuum-tube.png",
+   "colours": "Omarchy's Miasma theme (/usr/share/omarchy/themes)",
+   "title": "VACUUM TUBE",
+   "line1": "The glowing glass switches of the first computers.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Miasma colours"
+  },
+  {
+   "file": "5-patch",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/legacy/build.sh",
+   "local": "5-patch.png",
+   "colours": "Omarchy's Miasma theme (/usr/share/omarchy/themes)",
+   "title": "PATCH",
+   "line1": "A small repair to a program that is still running.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Miasma colours"
+  },
+  {
+   "file": "6-uptime",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/legacy/build.sh",
+   "local": "6-uptime.png",
+   "colours": "Omarchy's Miasma theme (/usr/share/omarchy/themes)",
+   "title": "UPTIME",
+   "line1": "How long a machine has run without a restart.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Miasma colours",
+   "panel": 0.76
+  }
+ ]
+}

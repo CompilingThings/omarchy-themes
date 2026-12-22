@@ -1,0 +1,98 @@
+{
+ "accent": "#89b4fa",
+ "screensaver": {
+  "from": "6-descent",
+  "args": [
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--box",
+   "0.0,0.0,1.0,0.84",
+   "--detail",
+   "2.5",
+   "--mean",
+   "0.32",
+   "--edges",
+   "0.3",
+   "--color",
+   "photo",
+   "--lift",
+   "235"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-gradient",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/gradient/build.sh",
+   "local": "1-gradient.png",
+   "colours": "Omarchy's Catppuccin theme (/usr/share/omarchy/themes)",
+   "title": "GRADIENT",
+   "line1": "How wrong a small neural network is; ten paths run down to the best answer",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin colours",
+   "panel": 0.76
+  },
+  {
+   "file": "2-network",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/gradient/build.sh",
+   "local": "2-network.png",
+   "colours": "Omarchy's Catppuccin theme (/usr/share/omarchy/themes)",
+   "title": "NETWORK",
+   "line1": "A neural network reads a 3; every line is a weight at work",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin colours",
+   "panel": 0.76
+  },
+  {
+   "file": "3-embedding",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/gradient/build.sh",
+   "local": "3-embedding.png",
+   "colours": "Omarchy's Catppuccin theme (/usr/share/omarchy/themes)",
+   "title": "EMBEDDING",
+   "line1": "26,000 digits, sorted into ten clouds by how sure the network is",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin colours",
+   "panel": 0.76
+  },
+  {
+   "file": "4-boundary",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/gradient/build.sh",
+   "local": "4-boundary.png",
+   "colours": "Omarchy's Catppuccin theme (/usr/share/omarchy/themes)",
+   "title": "BOUNDARY",
+   "line1": "Two spirals, and the border a network found between them",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin colours",
+   "panel": 0.76
+  },
+  {
+   "file": "5-epochs",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/gradient/build.sh",
+   "local": "5-epochs.png",
+   "colours": "Omarchy's Catppuccin theme (/usr/share/omarchy/themes)",
+   "title": "EPOCHS",
+   "line1": "One slice of the mistakes, drawn again and again while the network learns",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin colours",
+   "panel": 0.76
+  },
+  {
+   "file": "6-descent",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/gradient/build.sh",
+   "local": "6-descent.png",
+   "colours": "Omarchy's Catppuccin theme (/usr/share/omarchy/themes)",
+   "title": "DESCENT",
+   "line1": "7,000 paths run downhill and join like rivers",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Catppuccin colours",
+   "panel": 0.76
+  }
+ ]
+}

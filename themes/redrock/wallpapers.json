@@ -1,0 +1,94 @@
+{
+ "accent": "#d0772b",
+ "screensaver": {
+  "from": "1-arch-oasis",
+  "args": [
+   "--box",
+   "0.05,0.04,0.99,0.84",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "2.8",
+   "--mean",
+   "0.55",
+   "--edges",
+   "0",
+   "--color",
+   "photo"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-arch-oasis",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/redrock/build.sh",
+   "local": "1-arch-oasis.png",
+   "colours": "Omarchy's Flexoki Light theme (/usr/share/omarchy/themes)",
+   "title": "ARCH OASIS",
+   "line1": "A sandstone arch spans the river where palms crowd the banks.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Flexoki Light colours",
+   "panel": 0.76
+  },
+  {
+   "file": "2-rimfall",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/redrock/build.sh",
+   "local": "2-rimfall.png",
+   "colours": "Omarchy's Flexoki Light theme (/usr/share/omarchy/themes)",
+   "title": "RIMFALL",
+   "line1": "A waterfall drops off the canyon rim into a pool of stepping stones.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Flexoki Light colours",
+   "panel": 0.76
+  },
+  {
+   "file": "3-slot-canyon",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/redrock/build.sh",
+   "local": "3-slot-canyon.png",
+   "colours": "Omarchy's Flexoki Light theme (/usr/share/omarchy/themes)",
+   "title": "SLOT CANYON",
+   "line1": "One small tree stands in a sunbeam at the bottom of a narrow canyon.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Flexoki Light colours"
+  },
+  {
+   "file": "4-palm-spring",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/redrock/build.sh",
+   "local": "4-palm-spring.png",
+   "colours": "Omarchy's Flexoki Light theme (/usr/share/omarchy/themes)",
+   "title": "PALM SPRING",
+   "line1": "Date palms lean over a still pool at the foot of the cliffs.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Flexoki Light colours",
+   "panel": 0.76
+  },
+  {
+   "file": "5-mesa-dusk",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/redrock/build.sh",
+   "local": "5-mesa-dusk.png",
+   "colours": "Omarchy's Flexoki Light theme (/usr/share/omarchy/themes)",
+   "title": "MESA DUSK",
+   "line1": "Mesas glow red after sunset above a hidden grove of palms.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Flexoki Light colours"
+  },
+  {
+   "file": "6-hanging-garden",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/redrock/build.sh",
+   "local": "6-hanging-garden.png",
+   "colours": "Omarchy's Flexoki Light theme (/usr/share/omarchy/themes)",
+   "title": "HANGING GARDEN",
+   "line1": "Water drips from an overhang onto ferns and a quiet pool.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Flexoki Light colours",
+   "panel": 0.76
+  }
+ ]
+}

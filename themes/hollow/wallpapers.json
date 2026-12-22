@@ -1,0 +1,91 @@
+{
+ "accent": "#3d7bff",
+ "screensaver": {
+  "from": "2-mushroom-shore",
+  "args": [
+   "--box",
+   "0.0,0.0,0.70,0.80",
+   "--cols",
+   "108",
+   "--rows",
+   "25",
+   "--detail",
+   "3.0",
+   "--mean",
+   "0.32",
+   "--edges",
+   "0.5",
+   "--color",
+   "photo"
+  ]
+ },
+ "wallpapers": [
+  {
+   "file": "1-skylight-fall",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/hollow/build.sh",
+   "local": "1-skylight-fall.png",
+   "colours": "Omarchy's Anduril Bluechip theme (/usr/share/omarchy/themes)",
+   "title": "SKYLIGHT FALL",
+   "line1": "A waterfall pours through a hole in the roof in a shaft of sun.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Anduril Bluechip colours"
+  },
+  {
+   "file": "2-mushroom-shore",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/hollow/build.sh",
+   "local": "2-mushroom-shore.png",
+   "colours": "Omarchy's Anduril Bluechip theme (/usr/share/omarchy/themes)",
+   "title": "MUSHROOM SHORE",
+   "line1": "Glowing mushrooms light a mossy shore beside the cave lake.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Anduril Bluechip colours"
+  },
+  {
+   "file": "3-root-curtain",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/hollow/build.sh",
+   "local": "3-root-curtain.png",
+   "colours": "Omarchy's Anduril Bluechip theme (/usr/share/omarchy/themes)",
+   "title": "ROOT CURTAIN",
+   "line1": "Long roots hang in the opening where the cave meets the sky.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Anduril Bluechip colours",
+   "panel": 0.76
+  },
+  {
+   "file": "4-still-lake",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/hollow/build.sh",
+   "local": "4-still-lake.png",
+   "colours": "Omarchy's Anduril Bluechip theme (/usr/share/omarchy/themes)",
+   "title": "STILL LAKE",
+   "line1": "Stone columns stand in a still lake that mirrors the cave roof.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Anduril Bluechip colours"
+  },
+  {
+   "file": "5-fern-island",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/hollow/build.sh",
+   "local": "5-fern-island.png",
+   "colours": "Omarchy's Anduril Bluechip theme (/usr/share/omarchy/themes)",
+   "title": "FERN ISLAND",
+   "line1": "One small tree grows on an island in a pool of sunlight.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Anduril Bluechip colours"
+  },
+  {
+   "file": "6-deep-passage",
+   "by": "CompilingThings",
+   "licence": "CC-BY-4.0",
+   "made_with": "src/hollow/build.sh",
+   "local": "6-deep-passage.png",
+   "colours": "Omarchy's Anduril Bluechip theme (/usr/share/omarchy/themes)",
+   "title": "DEEP PASSAGE",
+   "line1": "Mushroom lights line a quiet river that runs deeper into the cave.",
+   "line2": "CompilingThings  ·  CC BY 4.0  ·  Omarchy's Anduril Bluechip colours"
+  }
+ ]
+}
